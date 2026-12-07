@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Structured Acoustic-Phonetic Evidence for Target-Phone Substitution and Deletion Diagnosis in Prompted L2 English — Public Reproducibility & Supplementary Package"
+message: "If you use this code or derived evaluation package, please cite the accompanying manuscript."
+type: software
+version: "1.0.3"
+date-released: "2026-12-07"
+repository-code: "https://github.com/nthai-cit/tsv2026-123-Acoustic-Phonetic"
+url: "https://github.com/nthai-cit/tsv2026-123-Acoustic-Phonetic/releases/tag/v1.0.3"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+authors:
+  - family-names: "Le"
+    given-names: "Anh Khoa"
+    affiliation: "College of Information and Communication Technology, Can Tho University"
+  - family-names: "Pham"
+    given-names: "Tan"
+    affiliation: "College of Information and Communication Technology, Can Tho University"
+  - family-names: "Ho"
+    given-names: "Gia Huy"
+    affiliation: "College of Information and Communication Technology, Can Tho University"
+  - family-names: "Nguyen"
+    given-names: "Hai Thanh"
+    affiliation: "College of Information and Communication Technology, Can Tho University"
+keywords:
+  - computer-assisted pronunciation training
+  - mispronunciation detection and diagnosis
+  - L2-ARCTIC
+  - wav2vec 2.0
+  - speech attributes
+  - reproducibility
+notes: "Dual-licensed: MIT applies only to original code in code/ (LICENSES/MIT.txt); CC BY-NC 4.0 applies to all L2-ARCTIC-derived data, predictions, tables, figures, and Release v1.0.3 binary assets (LICENSES/CC-BY-NC-4.0.txt)."

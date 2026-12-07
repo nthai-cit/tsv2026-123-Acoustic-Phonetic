@@ -1,0 +1,7 @@
+protocol,baseline,spk_mean_f1_pct,spk_sd_f1_pct,tp,fp,fn,tn,prec_pct,rec_pct,f1_pct,mcc,roc_auc
+LOLO-24_ProtocolA,CTC-TargetPost (1-pi_t),30.07,11.54,10098,36432,8329,67452,21.7,54.8,31.09,0.1454,0.6483
+LOLO-24_ProtocolA,CTC-Margin (max_other-pi_t),29.67,10.67,10951,40885,7476,62999,21.13,59.43,31.17,0.1453,0.6423
+LOLO-24_ProtocolB_ZeroShot,CTC-TargetPost (1-pi_t),29.82,11.63,7863,22259,10564,81625,26.1,42.67,32.39,0.1764,0.6483
+LOLO-24_ProtocolB_ZeroShot,CTC-Margin (max_other-pi_t),28.88,9.79,9180,27609,9247,76275,24.95,49.82,33.25,0.1813,0.6423
+Vietnamese_4Fold,CTC-TargetPost (1-pi_t),50.93,5.68,2829,3097,2232,12488,47.74,55.9,51.5,0.3426,0.731
+Vietnamese_4Fold,CTC-Margin (max_other-pi_t),47.42,6.17,2791,3705,2270,11880,42.96,55.15,48.3,0.2906,0.7153

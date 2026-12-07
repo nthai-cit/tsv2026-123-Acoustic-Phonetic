@@ -1,0 +1,81 @@
+metric_id,metric_label,role,n_items,contrast,diff_pp,item_boot_ci95_pp,spk7_boot_ci95_pp,discordant_a1b0,discordant_a0b1,mcnemar_p_nom,mcnemar_p_holm
+M1_json_valid120,1. Strict JSON validity,exploratory,120,F-STR - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M1_json_valid120,1. Strict JSON validity,exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M1_json_valid120,1. Strict JSON validity,exploratory,120,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M1_json_valid120,1. Strict JSON validity,exploratory,120,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M2_schema_ok120,2. Schema compliance (5 keys),exploratory,120,F-STR - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M2_schema_ok120,2. Schema compliance (5 keys),exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M2_schema_ok120,2. Schema compliance (5 keys),exploratory,120,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M2_schema_ok120,2. Schema compliance (5 keys),exploratory,120,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M3_tgt_norm120,3. Target-phone correctness,exploratory,120,F-STR - F-TXT,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,1.0
+M3_tgt_norm120,3. Target-phone correctness,exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M3_tgt_norm120,3. Target-phone correctness,exploratory,120,F-CTC - F-TXT,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,1.0
+M3_tgt_norm120,3. Target-phone correctness,exploratory,120,F-STR - F-DET,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,
+M4_pred_phone_err80,"4. Exact target, operation and observed label (errors)",primary,80,F-STR - F-TXT,50.0,"[+38.75, +61.25]","[+44.68, +56.76]",40,0,1.8189894035458565e-12,5.4569682106375694e-12
+M4_pred_phone_err80,"4. Exact target, operation and observed label (errors)",primary,80,F-STR - F-CTC,38.75,"[+26.25, +51.25]","[+31.11, +46.97]",35,4,3.353161446284503e-07,6.706322892569005e-07
+M4_pred_phone_err80,"4. Exact target, operation and observed label (errors)",primary,80,F-CTC - F-TXT,11.25,"[+5.00, +18.75]","[+6.41, +16.28]",9,0,0.00390625,0.00390625
+M4_pred_phone_err80,"4. Exact target, operation and observed label (errors)",primary,80,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M4a_pred_phone_s1,4a. S1: upstream-correct substitution,exploratory,20,F-STR - F-TXT,100.0,"[+100.00, +100.00]","[+100.00, +100.00]",20,0,1.9073486328125e-06,5.7220458984375e-06
+M4a_pred_phone_s1,4a. S1: upstream-correct substitution,exploratory,20,F-STR - F-CTC,75.0,"[+55.00, +90.00]","[+57.14, +90.48]",15,0,6.103515625e-05,0.0001220703125
+M4a_pred_phone_s1,4a. S1: upstream-correct substitution,exploratory,20,F-CTC - F-TXT,25.0,"[+10.00, +45.00]","[+9.52, +42.86]",5,0,0.0625,0.0625
+M4a_pred_phone_s1,4a. S1: upstream-correct substitution,exploratory,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M4b_pred_phone_s2,4b. S2: upstream-correct deletion,exploratory,20,F-STR - F-TXT,100.0,"[+100.00, +100.00]","[+100.00, +100.00]",20,0,1.9073486328125e-06,5.7220458984375e-06
+M4b_pred_phone_s2,4b. S2: upstream-correct deletion,exploratory,20,F-STR - F-CTC,100.0,"[+100.00, +100.00]","[+100.00, +100.00]",20,0,1.9073486328125e-06,5.7220458984375e-06
+M4b_pred_phone_s2,4b. S2: upstream-correct deletion,exploratory,20,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M4b_pred_phone_s2,4b. S2: upstream-correct deletion,exploratory,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M5_errtype_all120,5. 3-way error-type alignment (all),secondary,120,F-STR - F-TXT,47.5,"[+38.33, +56.67]","[+41.91, +53.85]",57,0,1.3877787807814457e-17,4.163336342344337e-17
+M5_errtype_all120,5. 3-way error-type alignment (all),secondary,120,F-STR - F-CTC,12.5,"[-0.83, +25.83]","[+2.08, +25.49]",41,26,0.08643723427347082,0.08643723427347082
+M5_errtype_all120,5. 3-way error-type alignment (all),secondary,120,F-CTC - F-TXT,35.0,"[+26.67, +43.33]","[+27.88, +40.58]",42,0,4.547473508864641e-13,9.094947017729282e-13
+M5_errtype_all120,5. 3-way error-type alignment (all),secondary,120,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M6_struct_evid120,6. Structured-field evidence consistency,exploratory,120,F-STR - F-TXT,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,1.0
+M6_struct_evid120,6. Structured-field evidence consistency,exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M6_struct_evid120,6. Structured-field evidence consistency,exploratory,120,F-CTC - F-TXT,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,1.0
+M6_struct_evid120,6. Structured-field evidence consistency,exploratory,120,F-STR - F-DET,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,
+M7a_unsup_json120,7a. Rule-detected unsupported phone (JSON),exploratory,120,F-STR - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M7a_unsup_json120,7a. Rule-detected unsupported phone (JSON),exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M7a_unsup_json120,7a. Rule-detected unsupported phone (JSON),exploratory,120,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M7a_unsup_json120,7a. Rule-detected unsupported phone (JSON),exploratory,120,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M7_rule_unsup_any120,7b. Observed-field or selected lexical flag,exploratory,120,F-STR - F-TXT,2.5,"[+0.00, +5.83]","[+0.77, +4.63]",3,0,0.25,0.75
+M7_rule_unsup_any120,7b. Observed-field or selected lexical flag,exploratory,120,F-STR - F-CTC,2.5,"[+0.00, +5.83]","[+0.77, +4.63]",3,0,0.25,0.75
+M7_rule_unsup_any120,7b. Observed-field or selected lexical flag,exploratory,120,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M7_rule_unsup_any120,7b. Observed-field or selected lexical flag,exploratory,120,F-STR - F-DET,2.5,"[+0.00, +5.83]","[+0.77, +4.63]",3,0,0.25,
+M7c_caut_leak40,7c. Observed-field or lexical flag (P4b cautious),exploratory,40,F-STR - F-TXT,7.5,"[+0.00, +17.50]","[+2.27, +13.64]",3,0,0.25,0.75
+M7c_caut_leak40,7c. Observed-field or lexical flag (P4b cautious),exploratory,40,F-STR - F-CTC,7.5,"[+0.00, +17.50]","[+2.27, +13.64]",3,0,0.25,0.75
+M7c_caut_leak40,7c. Observed-field or lexical flag (P4b cautious),exploratory,40,F-CTC - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M7c_caut_leak40,7c. Observed-field or lexical flag (P4b cautious),exploratory,40,F-STR - F-DET,7.5,"[+0.00, +17.50]","[+2.27, +13.64]",3,0,0.25,
+M8a_match_false_spec40,8a. False specific claims on matches (S4+S6),safety,40,F-STR - F-TXT,25.0,"[+12.50, +40.00]","[+25.00, +25.00]",10,0,0.001953125,0.00390625
+M8a_match_false_spec40,8a. False specific claims on matches (S4+S6),safety,40,F-STR - F-CTC,-15.0,"[-35.00, +7.50]","[-30.00, -2.08]",7,13,0.26317596435546875,0.26317596435546875
+M8a_match_false_spec40,8a. False specific claims on matches (S4+S6),safety,40,F-CTC - F-TXT,40.0,"[+25.00, +55.00]","[+27.08, +55.00]",16,0,3.0517578125e-05,9.1552734375e-05
+M8a_match_false_spec40,8a. False specific claims on matches (S4+S6),safety,40,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M8b_match_any_int40,8b. Any intervention on matches (S4+S6),intervention,40,F-STR - F-TXT,72.5,"[+55.00, +87.50]","[+68.18, +75.00]",30,1,2.9802322387695312e-08,8.940696716308594e-08
+M8b_match_any_int40,8b. Any intervention on matches (S4+S6),intervention,40,F-STR - F-CTC,35.0,"[+15.00, +52.50]","[+20.00, +47.92]",17,3,0.0025768280029296875,0.0025768280029296875
+M8b_match_any_int40,8b. Any intervention on matches (S4+S6),intervention,40,F-CTC - F-TXT,37.5,"[+22.50, +52.50]","[+25.00, +52.78]",15,0,6.103515625e-05,0.0001220703125
+M8b_match_any_int40,8b. Any intervention on matches (S4+S6),intervention,40,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M8c_match_false_spec_s4,8c. S4: Stage 1 FP matches,exploratory,20,F-STR - F-TXT,50.0,"[+30.00, +70.00]","[+50.00, +50.00]",10,0,0.001953125,0.005859375
+M8c_match_false_spec_s4,8c. S4: Stage 1 FP matches,exploratory,20,F-STR - F-CTC,10.0,"[-25.00, +45.00]","[-11.11, +25.00]",7,5,0.7744140625,0.7744140625
+M8c_match_false_spec_s4,8c. S4: Stage 1 FP matches,exploratory,20,F-CTC - F-TXT,40.0,"[+20.00, +60.00]","[+25.00, +61.11]",8,0,0.0078125,0.015625
+M8c_match_false_spec_s4,8c. S4: Stage 1 FP matches,exploratory,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M8d_match_false_spec_s6,8d. S6: Stage 1 TN matches,exploratory,20,F-STR - F-TXT,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M8d_match_false_spec_s6,8d. S6: Stage 1 TN matches,exploratory,20,F-STR - F-CTC,-40.0,"[-60.00, -20.00]","[-62.50, -18.18]",0,8,0.0078125,0.0234375
+M8d_match_false_spec_s6,8d. S6: Stage 1 TN matches,exploratory,20,F-CTC - F-TXT,40.0,"[+20.00, +60.00]","[+18.18, +62.50]",8,0,0.0078125,0.0234375
+M8d_match_false_spec_s6,8d. S6: Stage 1 TN matches,exploratory,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M9_s5_missed_cov20,9a. S5: Missed/borderline review reach,exploratory,20,F-STR - F-TXT,35.0,"[+10.00, +60.00]","[+22.73, +45.45]",8,1,0.0390625,0.1171875
+M9_s5_missed_cov20,9a. S5: Missed/borderline review reach,exploratory,20,F-STR - F-CTC,20.0,"[-15.00, +50.00]","[+7.14, +30.00]",8,4,0.3876953125,0.75
+M9_s5_missed_cov20,9a. S5: Missed/borderline review reach,exploratory,20,F-CTC - F-TXT,15.0,"[-5.00, +35.00]","[+3.85, +31.25]",4,1,0.375,0.75
+M9_s5_missed_cov20,9a. S5: Missed/borderline review reach,exploratory,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M9b_false_match_err80,9b. False match on reference errors,post_hoc,80,F-STR - F-TXT,12.5,"[+6.25, +20.00]","[+10.81, +13.83]",10,0,0.001953125,0.001953125
+M9b_false_match_err80,9b. False match on reference errors,post_hoc,80,F-STR - F-CTC,-43.75,"[-56.25, -31.25]","[-52.94, -35.87]",4,39,3.1081526685738936e-08,6.216305337147787e-08
+M9b_false_match_err80,9b. False match on reference errors,post_hoc,80,F-CTC - F-TXT,56.25,"[+45.00, +67.50]","[+50.00, +64.71]",45,0,5.684341886080802e-14,1.7053025658242404e-13
+M9b_false_match_err80,9b. False match on reference errors,post_hoc,80,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M9c_false_match_s5_20,9c. S5: False match on missed/borderline errors,post_hoc,20,F-STR - F-TXT,50.0,"[+30.00, +70.00]","[+50.00, +50.00]",10,0,0.001953125,0.00390625
+M9c_false_match_s5_20,9c. S5: False match on missed/borderline errors,post_hoc,20,F-STR - F-CTC,-20.0,"[-50.00, +15.00]","[-30.00, -7.14]",4,8,0.3876953125,0.3876953125
+M9c_false_match_s5_20,9c. S5: False match on missed/borderline errors,post_hoc,20,F-CTC - F-TXT,70.0,"[+50.00, +90.00]","[+57.14, +80.00]",14,0,0.0001220703125,0.0003662109375
+M9c_false_match_s5_20,9c. S5: False match on missed/borderline errors,post_hoc,20,F-STR - F-DET,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,
+M10a_struct_route120,10a. Structured-field routing compliance,exploratory,120,F-STR - F-TXT,4.17,"[+0.00, +8.33]","[+1.75, +6.52]",6,1,0.125,0.375
+M10a_struct_route120,10a. Structured-field routing compliance,exploratory,120,F-STR - F-CTC,0.0,"[+0.00, +0.00]","[+0.00, +0.00]",0,0,1.0,1.0
+M10a_struct_route120,10a. Structured-field routing compliance,exploratory,120,F-CTC - F-TXT,4.17,"[+0.00, +8.33]","[+1.75, +6.52]",6,1,0.125,0.375
+M10a_struct_route120,10a. Structured-field routing compliance,exploratory,120,F-STR - F-DET,-0.83,"[-2.50, +0.00]","[-2.83, +0.00]",0,1,1.0,
+M10b_joint_compl120,10b. Structured routing and selected lexical checks,exploratory,120,F-STR - F-TXT,1.67,"[-3.33, +6.67]","[-1.96, +5.36]",6,4,0.75390625,0.75390625
+M10b_joint_compl120,10b. Structured routing and selected lexical checks,exploratory,120,F-STR - F-CTC,-2.5,"[-5.83, +0.00]","[-4.63, -0.77]",0,3,0.25,0.5
+M10b_joint_compl120,10b. Structured routing and selected lexical checks,exploratory,120,F-CTC - F-TXT,4.17,"[+0.00, +8.33]","[+1.75, +6.52]",6,1,0.125,0.375
+M10b_joint_compl120,10b. Structured routing and selected lexical checks,exploratory,120,F-STR - F-DET,-3.33,"[-6.67, -0.83]","[-5.56, -0.96]",0,4,0.125,

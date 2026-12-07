@@ -1,0 +1,1506 @@
+configuration,reference_operation,target,reference_observed,n_errors,detected,missed,recall
+C0,delete,aj,,1,0,1,0.0
+C0,delete,b,,1,1,0,1.0
+C0,delete,d,,275,192,83,0.6981818181818182
+C0,delete,dʒ,,9,9,0,1.0
+C0,delete,ej,,3,3,0,1.0
+C0,delete,f,,14,6,8,0.42857142857142855
+C0,delete,g,,16,15,1,0.9375
+C0,delete,h,,7,1,6,0.14285714285714285
+C0,delete,i,,7,0,7,0.0
+C0,delete,j,,7,4,3,0.5714285714285714
+C0,delete,k,,49,21,28,0.42857142857142855
+C0,delete,l,,171,111,60,0.6491228070175439
+C0,delete,m,,2,0,2,0.0
+C0,delete,n,,99,50,49,0.5050505050505051
+C0,delete,p,,16,11,5,0.6875
+C0,delete,r,,238,229,9,0.9621848739495799
+C0,delete,s,,73,53,20,0.726027397260274
+C0,delete,t,,220,129,91,0.5863636363636363
+C0,delete,tʃ,,7,7,0,1.0
+C0,delete,u,,1,0,1,0.0
+C0,delete,v,,52,52,0,1.0
+C0,delete,w,,5,4,1,0.8
+C0,delete,z,,168,168,0,1.0
+C0,delete,æ,,2,1,1,0.5
+C0,delete,ð,,17,17,0,1.0
+C0,delete,ŋ,,9,1,8,0.1111111111111111
+C0,delete,ɔ,,1,0,1,0.0
+C0,delete,ə,,71,44,27,0.6197183098591549
+C0,delete,ɛ,,1,1,0,1.0
+C0,delete,ɪ,,25,22,3,0.88
+C0,delete,θ,,9,9,0,1.0
+C0,substitute,aj,aw,1,1,0,1.0
+C0,substitute,aj,ej,1,0,1,0.0
+C0,substitute,aj,i,2,2,0,1.0
+C0,substitute,aj,ɑ,14,7,7,0.5
+C0,substitute,aj,ə,1,1,0,1.0
+C0,substitute,aj,ɛ,1,0,1,0.0
+C0,substitute,aw,aj,1,1,0,1.0
+C0,substitute,aw,aw,3,1,2,0.3333333333333333
+C0,substitute,aw,ow,5,5,0,1.0
+C0,substitute,aw,ɑ,2,1,1,0.5
+C0,substitute,aw,ɔ,2,1,1,0.5
+C0,substitute,aw,ʊ,1,1,0,1.0
+C0,substitute,b,f,3,2,1,0.6666666666666666
+C0,substitute,b,m,1,1,0,1.0
+C0,substitute,b,p,14,10,4,0.7142857142857143
+C0,substitute,b,t,1,0,1,0.0
+C0,substitute,b,v,1,1,0,1.0
+C0,substitute,d,b,2,2,0,1.0
+C0,substitute,d,d,3,3,0,1.0
+C0,substitute,d,err,1,0,1,0.0
+C0,substitute,d,f,1,0,1,0.0
+C0,substitute,d,k,3,3,0,1.0
+C0,substitute,d,n,5,5,0,1.0
+C0,substitute,d,s,22,22,0,1.0
+C0,substitute,d,t,99,34,65,0.3434343434343434
+C0,substitute,d,tʃ,1,1,0,1.0
+C0,substitute,d,v,1,1,0,1.0
+C0,substitute,d,z,7,7,0,1.0
+C0,substitute,d,ð,3,0,3,0.0
+C0,substitute,d,ə,4,4,0,1.0
+C0,substitute,d,ɪ,1,0,1,0.0
+C0,substitute,d,ʃ,1,1,0,1.0
+C0,substitute,d,ʒ,1,1,0,1.0
+C0,substitute,d,θ,1,1,0,1.0
+C0,substitute,dʒ,d,3,3,0,1.0
+C0,substitute,dʒ,g,3,3,0,1.0
+C0,substitute,dʒ,k,2,2,0,1.0
+C0,substitute,dʒ,s,9,9,0,1.0
+C0,substitute,dʒ,t,1,1,0,1.0
+C0,substitute,dʒ,tʃ,22,22,0,1.0
+C0,substitute,dʒ,z,1,1,0,1.0
+C0,substitute,dʒ,ʃ,15,15,0,1.0
+C0,substitute,dʒ,ʒ,19,19,0,1.0
+C0,substitute,ej,aj,1,1,0,1.0
+C0,substitute,ej,ej,6,3,3,0.5
+C0,substitute,ej,i,1,1,0,1.0
+C0,substitute,ej,æ,15,12,3,0.8
+C0,substitute,ej,ɑ,1,1,0,1.0
+C0,substitute,ej,ɛ,29,18,11,0.6206896551724138
+C0,substitute,f,b,4,1,3,0.25
+C0,substitute,f,p,16,5,11,0.3125
+C0,substitute,f,t,2,1,1,0.5
+C0,substitute,f,v,5,1,4,0.2
+C0,substitute,g,dʒ,1,1,0,1.0
+C0,substitute,g,g,2,0,2,0.0
+C0,substitute,g,k,24,13,11,0.5416666666666666
+C0,substitute,g,t,1,1,0,1.0
+C0,substitute,g,v,1,0,1,0.0
+C0,substitute,g,ŋ,1,0,1,0.0
+C0,substitute,h,p,1,1,0,1.0
+C0,substitute,h,r,1,1,0,1.0
+C0,substitute,h,s,2,2,0,1.0
+C0,substitute,h,t,1,0,1,0.0
+C0,substitute,h,tʃ,1,1,0,1.0
+C0,substitute,h,ð,1,1,0,1.0
+C0,substitute,i,aj,2,0,2,0.0
+C0,substitute,i,aw,1,0,1,0.0
+C0,substitute,i,ej,1,0,1,0.0
+C0,substitute,i,j,1,0,1,0.0
+C0,substitute,i,ow,3,2,1,0.6666666666666666
+C0,substitute,i,u,1,0,1,0.0
+C0,substitute,i,ŋ,1,0,1,0.0
+C0,substitute,i,ɛ,3,0,3,0.0
+C0,substitute,i,ɪ,33,0,33,0.0
+C0,substitute,j,dʒ,1,0,1,0.0
+C0,substitute,j,i,1,0,1,0.0
+C0,substitute,j,tʃ,1,1,0,1.0
+C0,substitute,j,ə,1,1,0,1.0
+C0,substitute,j,ɪ,1,1,0,1.0
+C0,substitute,k,b,1,1,0,1.0
+C0,substitute,k,d,1,0,1,0.0
+C0,substitute,k,g,17,6,11,0.35294117647058826
+C0,substitute,k,k,3,0,3,0.0
+C0,substitute,k,s,2,1,1,0.5
+C0,substitute,k,t,2,2,0,1.0
+C0,substitute,k,tʃ,1,0,1,0.0
+C0,substitute,l,err,1,0,1,0.0
+C0,substitute,l,i,1,0,1,0.0
+C0,substitute,l,l,3,1,2,0.3333333333333333
+C0,substitute,l,m,1,1,0,1.0
+C0,substitute,l,n,28,22,6,0.7857142857142857
+C0,substitute,l,r,2,2,0,1.0
+C0,substitute,l,u,1,1,0,1.0
+C0,substitute,l,w,121,34,87,0.2809917355371901
+C0,substitute,l,z,1,1,0,1.0
+C0,substitute,l,ŋ,3,1,2,0.3333333333333333
+C0,substitute,l,ə,4,3,1,0.75
+C0,substitute,l,ɪ,2,2,0,1.0
+C0,substitute,m,n,3,1,2,0.3333333333333333
+C0,substitute,m,ŋ,1,0,1,0.0
+C0,substitute,n,d,5,1,4,0.2
+C0,substitute,n,dʒ,1,0,1,0.0
+C0,substitute,n,f,2,1,1,0.5
+C0,substitute,n,j,1,0,1,0.0
+C0,substitute,n,l,1,0,1,0.0
+C0,substitute,n,m,1,0,1,0.0
+C0,substitute,n,w,1,1,0,1.0
+C0,substitute,n,z,2,1,1,0.5
+C0,substitute,n,ŋ,12,8,4,0.6666666666666666
+C0,substitute,ow,aw,11,11,0,1.0
+C0,substitute,ow,u,1,1,0,1.0
+C0,substitute,ow,ɑ,4,4,0,1.0
+C0,substitute,ow,ɔ,32,32,0,1.0
+C0,substitute,p,b,75,43,32,0.5733333333333334
+C0,substitute,p,f,16,9,7,0.5625
+C0,substitute,p,p,1,0,1,0.0
+C0,substitute,p,t,1,1,0,1.0
+C0,substitute,p,v,7,7,0,1.0
+C0,substitute,r,ej,1,1,0,1.0
+C0,substitute,r,i,2,2,0,1.0
+C0,substitute,r,l,1,1,0,1.0
+C0,substitute,r,r,12,9,3,0.75
+C0,substitute,r,u,3,3,0,1.0
+C0,substitute,r,w,6,4,2,0.6666666666666666
+C0,substitute,r,z,1,1,0,1.0
+C0,substitute,r,æ,1,1,0,1.0
+C0,substitute,r,ɔ,10,8,2,0.8
+C0,substitute,r,ə,316,313,3,0.990506329113924
+C0,substitute,r,ɛ,1,1,0,1.0
+C0,substitute,r,ɪ,4,3,1,0.75
+C0,substitute,r,ʊ,53,53,0,1.0
+C0,substitute,s,d,1,0,1,0.0
+C0,substitute,s,k,2,2,0,1.0
+C0,substitute,s,n,1,1,0,1.0
+C0,substitute,s,r,1,1,0,1.0
+C0,substitute,s,t,8,5,3,0.625
+C0,substitute,s,tʃ,2,2,0,1.0
+C0,substitute,s,z,40,7,33,0.175
+C0,substitute,s,ʃ,27,14,13,0.5185185185185185
+C0,substitute,s,ʒ,1,1,0,1.0
+C0,substitute,t,d,5,3,2,0.6
+C0,substitute,t,f,3,1,2,0.3333333333333333
+C0,substitute,t,k,5,4,1,0.8
+C0,substitute,t,p,1,0,1,0.0
+C0,substitute,t,r,1,1,0,1.0
+C0,substitute,t,s,60,54,6,0.9
+C0,substitute,t,t,6,2,4,0.3333333333333333
+C0,substitute,t,tʃ,10,2,8,0.2
+C0,substitute,t,u,1,0,1,0.0
+C0,substitute,t,v,1,1,0,1.0
+C0,substitute,t,z,9,8,1,0.8888888888888888
+C0,substitute,t,ɪ,2,2,0,1.0
+C0,substitute,t,ʃ,1,1,0,1.0
+C0,substitute,t,θ,14,6,8,0.42857142857142855
+C0,substitute,tʃ,dʒ,2,0,2,0.0
+C0,substitute,tʃ,s,7,6,1,0.8571428571428571
+C0,substitute,tʃ,t,4,4,0,1.0
+C0,substitute,tʃ,ð,1,0,1,0.0
+C0,substitute,tʃ,ʃ,9,3,6,0.3333333333333333
+C0,substitute,tʃ,θ,1,1,0,1.0
+C0,substitute,u,i,2,1,1,0.5
+C0,substitute,u,n,1,0,1,0.0
+C0,substitute,u,ow,1,1,0,1.0
+C0,substitute,u,ɑ,1,1,0,1.0
+C0,substitute,u,ə,6,2,4,0.3333333333333333
+C0,substitute,u,ɪ,1,0,1,0.0
+C0,substitute,u,ʊ,6,0,6,0.0
+C0,substitute,v,b,44,43,1,0.9772727272727273
+C0,substitute,v,f,25,21,4,0.84
+C0,substitute,v,p,34,34,0,1.0
+C0,substitute,v,r,1,1,0,1.0
+C0,substitute,v,s,1,1,0,1.0
+C0,substitute,v,v,1,1,0,1.0
+C0,substitute,v,w,5,5,0,1.0
+C0,substitute,w,g,1,1,0,1.0
+C0,substitute,w,h,1,1,0,1.0
+C0,substitute,w,j,1,1,0,1.0
+C0,substitute,w,w,1,0,1,0.0
+C0,substitute,z,d,2,2,0,1.0
+C0,substitute,z,dʒ,1,1,0,1.0
+C0,substitute,z,g,1,1,0,1.0
+C0,substitute,z,j,3,3,0,1.0
+C0,substitute,z,n,1,1,0,1.0
+C0,substitute,z,r,2,2,0,1.0
+C0,substitute,z,s,158,158,0,1.0
+C0,substitute,z,t,7,7,0,1.0
+C0,substitute,z,z,1,1,0,1.0
+C0,substitute,z,ʃ,1,1,0,1.0
+C0,substitute,z,ʒ,4,4,0,1.0
+C0,substitute,z,θ,4,4,0,1.0
+C0,substitute,æ,ej,19,9,10,0.47368421052631576
+C0,substitute,æ,i,1,0,1,0.0
+C0,substitute,æ,t,1,1,0,1.0
+C0,substitute,æ,æ,3,0,3,0.0
+C0,substitute,æ,ɑ,20,7,13,0.35
+C0,substitute,æ,ə,3,3,0,1.0
+C0,substitute,æ,ɛ,88,11,77,0.125
+C0,substitute,æ,ɪ,1,0,1,0.0
+C0,substitute,ð,d,388,388,0,1.0
+C0,substitute,ð,j,1,1,0,1.0
+C0,substitute,ð,l,6,6,0,1.0
+C0,substitute,ð,n,1,1,0,1.0
+C0,substitute,ð,s,1,1,0,1.0
+C0,substitute,ð,t,6,6,0,1.0
+C0,substitute,ð,z,2,2,0,1.0
+C0,substitute,ð,θ,5,5,0,1.0
+C0,substitute,ŋ,k,1,1,0,1.0
+C0,substitute,ŋ,n,23,11,12,0.4782608695652174
+C0,substitute,ɑ,aw,3,1,2,0.3333333333333333
+C0,substitute,ɑ,ej,1,1,0,1.0
+C0,substitute,ɑ,ow,7,6,1,0.8571428571428571
+C0,substitute,ɑ,æ,5,4,1,0.8
+C0,substitute,ɑ,ɑ,5,0,5,0.0
+C0,substitute,ɑ,ɔ,29,9,20,0.3103448275862069
+C0,substitute,ɑ,ə,22,12,10,0.5454545454545454
+C0,substitute,ɑ,ɛ,2,2,0,1.0
+C0,substitute,ɑ,ɪ,1,1,0,1.0
+C0,substitute,ɔ,ow,7,2,5,0.2857142857142857
+C0,substitute,ɔ,ɔ,11,0,11,0.0
+C0,substitute,ɔ,ɔj,1,0,1,0.0
+C0,substitute,ɔ,ə,21,1,20,0.047619047619047616
+C0,substitute,ɔ,ʊ,4,0,4,0.0
+C0,substitute,ɔj,ɑ,1,0,1,0.0
+C0,substitute,ɔj,ɔ,2,1,1,0.5
+C0,substitute,ə,aj,8,3,5,0.375
+C0,substitute,ə,aw,1,0,1,0.0
+C0,substitute,ə,d,1,0,1,0.0
+C0,substitute,ə,ej,11,11,0,1.0
+C0,substitute,ə,i,28,17,11,0.6071428571428571
+C0,substitute,ə,n,1,0,1,0.0
+C0,substitute,ə,ow,40,22,18,0.55
+C0,substitute,ə,r,3,1,2,0.3333333333333333
+C0,substitute,ə,s,1,1,0,1.0
+C0,substitute,ə,u,12,8,4,0.6666666666666666
+C0,substitute,ə,æ,8,8,0,1.0
+C0,substitute,ə,ɑ,52,21,31,0.40384615384615385
+C0,substitute,ə,ɔ,84,40,44,0.47619047619047616
+C0,substitute,ə,ə,265,134,131,0.5056603773584906
+C0,substitute,ə,ɛ,3,2,1,0.6666666666666666
+C0,substitute,ə,ɪ,21,10,11,0.47619047619047616
+C0,substitute,ə,ʊ,65,51,14,0.7846153846153846
+C0,substitute,ɛ,ej,13,4,9,0.3076923076923077
+C0,substitute,ɛ,i,4,4,0,1.0
+C0,substitute,ɛ,ow,1,1,0,1.0
+C0,substitute,ɛ,æ,20,1,19,0.05
+C0,substitute,ɛ,ɑ,1,1,0,1.0
+C0,substitute,ɛ,ə,7,5,2,0.7142857142857143
+C0,substitute,ɛ,ɛ,3,0,3,0.0
+C0,substitute,ɛ,ɪ,3,3,0,1.0
+C0,substitute,ɪ,aj,6,6,0,1.0
+C0,substitute,ɪ,ej,4,4,0,1.0
+C0,substitute,ɪ,i,181,34,147,0.1878453038674033
+C0,substitute,ɪ,æ,1,1,0,1.0
+C0,substitute,ɪ,ə,1,0,1,0.0
+C0,substitute,ɪ,ɛ,4,4,0,1.0
+C0,substitute,ɪ,ʊ,1,0,1,0.0
+C0,substitute,ʃ,h,1,0,1,0.0
+C0,substitute,ʃ,s,48,42,6,0.875
+C0,substitute,ʃ,ʒ,1,0,1,0.0
+C0,substitute,ʊ,u,26,0,26,0.0
+C0,substitute,ʊ,ɔ,3,1,2,0.3333333333333333
+C0,substitute,ʊ,ə,5,3,2,0.6
+C0,substitute,ʒ,s,8,8,0,1.0
+C0,substitute,ʒ,z,1,1,0,1.0
+C0,substitute,ʒ,ʃ,6,6,0,1.0
+C0,substitute,θ,d,7,7,0,1.0
+C0,substitute,θ,f,9,9,0,1.0
+C0,substitute,θ,p,1,1,0,1.0
+C0,substitute,θ,s,3,3,0,1.0
+C0,substitute,θ,t,39,39,0,1.0
+Raw CTC,delete,aj,,1,0,1,0.0
+Raw CTC,delete,b,,1,1,0,1.0
+Raw CTC,delete,d,,275,163,112,0.5927272727272728
+Raw CTC,delete,dʒ,,9,9,0,1.0
+Raw CTC,delete,ej,,3,3,0,1.0
+Raw CTC,delete,f,,14,8,6,0.5714285714285714
+Raw CTC,delete,g,,16,14,2,0.875
+Raw CTC,delete,h,,7,2,5,0.2857142857142857
+Raw CTC,delete,i,,7,6,1,0.8571428571428571
+Raw CTC,delete,j,,7,7,0,1.0
+Raw CTC,delete,k,,49,19,30,0.3877551020408163
+Raw CTC,delete,l,,171,75,96,0.43859649122807015
+Raw CTC,delete,m,,2,0,2,0.0
+Raw CTC,delete,n,,99,43,56,0.43434343434343436
+Raw CTC,delete,p,,16,11,5,0.6875
+Raw CTC,delete,r,,238,96,142,0.40336134453781514
+Raw CTC,delete,s,,73,67,6,0.9178082191780822
+Raw CTC,delete,t,,220,102,118,0.4636363636363636
+Raw CTC,delete,tʃ,,7,7,0,1.0
+Raw CTC,delete,u,,1,1,0,1.0
+Raw CTC,delete,v,,52,24,28,0.46153846153846156
+Raw CTC,delete,w,,5,4,1,0.8
+Raw CTC,delete,z,,168,143,25,0.8511904761904762
+Raw CTC,delete,æ,,2,1,1,0.5
+Raw CTC,delete,ð,,17,16,1,0.9411764705882353
+Raw CTC,delete,ŋ,,9,1,8,0.1111111111111111
+Raw CTC,delete,ɔ,,1,0,1,0.0
+Raw CTC,delete,ə,,71,59,12,0.8309859154929577
+Raw CTC,delete,ɛ,,1,1,0,1.0
+Raw CTC,delete,ɪ,,25,23,2,0.92
+Raw CTC,delete,θ,,9,9,0,1.0
+Raw CTC,substitute,aj,aw,1,1,0,1.0
+Raw CTC,substitute,aj,ej,1,0,1,0.0
+Raw CTC,substitute,aj,i,2,2,0,1.0
+Raw CTC,substitute,aj,ɑ,14,7,7,0.5
+Raw CTC,substitute,aj,ə,1,1,0,1.0
+Raw CTC,substitute,aj,ɛ,1,0,1,0.0
+Raw CTC,substitute,aw,aj,1,1,0,1.0
+Raw CTC,substitute,aw,aw,3,0,3,0.0
+Raw CTC,substitute,aw,ow,5,5,0,1.0
+Raw CTC,substitute,aw,ɑ,2,1,1,0.5
+Raw CTC,substitute,aw,ɔ,2,1,1,0.5
+Raw CTC,substitute,aw,ʊ,1,1,0,1.0
+Raw CTC,substitute,b,f,3,3,0,1.0
+Raw CTC,substitute,b,m,1,1,0,1.0
+Raw CTC,substitute,b,p,14,10,4,0.7142857142857143
+Raw CTC,substitute,b,t,1,1,0,1.0
+Raw CTC,substitute,b,v,1,1,0,1.0
+Raw CTC,substitute,d,b,2,1,1,0.5
+Raw CTC,substitute,d,d,3,1,2,0.3333333333333333
+Raw CTC,substitute,d,err,1,0,1,0.0
+Raw CTC,substitute,d,f,1,0,1,0.0
+Raw CTC,substitute,d,k,3,3,0,1.0
+Raw CTC,substitute,d,n,5,2,3,0.4
+Raw CTC,substitute,d,s,22,20,2,0.9090909090909091
+Raw CTC,substitute,d,t,99,21,78,0.21212121212121213
+Raw CTC,substitute,d,tʃ,1,1,0,1.0
+Raw CTC,substitute,d,v,1,1,0,1.0
+Raw CTC,substitute,d,z,7,7,0,1.0
+Raw CTC,substitute,d,ð,3,0,3,0.0
+Raw CTC,substitute,d,ə,4,3,1,0.75
+Raw CTC,substitute,d,ɪ,1,0,1,0.0
+Raw CTC,substitute,d,ʃ,1,1,0,1.0
+Raw CTC,substitute,d,ʒ,1,0,1,0.0
+Raw CTC,substitute,d,θ,1,1,0,1.0
+Raw CTC,substitute,dʒ,d,3,2,1,0.6666666666666666
+Raw CTC,substitute,dʒ,g,3,2,1,0.6666666666666666
+Raw CTC,substitute,dʒ,k,2,2,0,1.0
+Raw CTC,substitute,dʒ,s,9,9,0,1.0
+Raw CTC,substitute,dʒ,t,1,1,0,1.0
+Raw CTC,substitute,dʒ,tʃ,22,3,19,0.13636363636363635
+Raw CTC,substitute,dʒ,z,1,1,0,1.0
+Raw CTC,substitute,dʒ,ʃ,15,5,10,0.3333333333333333
+Raw CTC,substitute,dʒ,ʒ,19,3,16,0.15789473684210525
+Raw CTC,substitute,ej,aj,1,1,0,1.0
+Raw CTC,substitute,ej,ej,6,2,4,0.3333333333333333
+Raw CTC,substitute,ej,i,1,1,0,1.0
+Raw CTC,substitute,ej,æ,15,9,6,0.6
+Raw CTC,substitute,ej,ɑ,1,1,0,1.0
+Raw CTC,substitute,ej,ɛ,29,12,17,0.41379310344827586
+Raw CTC,substitute,f,b,4,3,1,0.75
+Raw CTC,substitute,f,p,16,10,6,0.625
+Raw CTC,substitute,f,t,2,0,2,0.0
+Raw CTC,substitute,f,v,5,2,3,0.4
+Raw CTC,substitute,g,dʒ,1,1,0,1.0
+Raw CTC,substitute,g,g,2,0,2,0.0
+Raw CTC,substitute,g,k,24,14,10,0.5833333333333334
+Raw CTC,substitute,g,t,1,1,0,1.0
+Raw CTC,substitute,g,v,1,0,1,0.0
+Raw CTC,substitute,g,ŋ,1,0,1,0.0
+Raw CTC,substitute,h,p,1,1,0,1.0
+Raw CTC,substitute,h,r,1,1,0,1.0
+Raw CTC,substitute,h,s,2,2,0,1.0
+Raw CTC,substitute,h,t,1,0,1,0.0
+Raw CTC,substitute,h,tʃ,1,1,0,1.0
+Raw CTC,substitute,h,ð,1,1,0,1.0
+Raw CTC,substitute,i,aj,2,2,0,1.0
+Raw CTC,substitute,i,aw,1,1,0,1.0
+Raw CTC,substitute,i,ej,1,1,0,1.0
+Raw CTC,substitute,i,j,1,1,0,1.0
+Raw CTC,substitute,i,ow,3,3,0,1.0
+Raw CTC,substitute,i,u,1,1,0,1.0
+Raw CTC,substitute,i,ŋ,1,1,0,1.0
+Raw CTC,substitute,i,ɛ,3,3,0,1.0
+Raw CTC,substitute,i,ɪ,33,31,2,0.9393939393939394
+Raw CTC,substitute,j,dʒ,1,0,1,0.0
+Raw CTC,substitute,j,i,1,0,1,0.0
+Raw CTC,substitute,j,tʃ,1,1,0,1.0
+Raw CTC,substitute,j,ə,1,1,0,1.0
+Raw CTC,substitute,j,ɪ,1,1,0,1.0
+Raw CTC,substitute,k,b,1,1,0,1.0
+Raw CTC,substitute,k,d,1,0,1,0.0
+Raw CTC,substitute,k,g,17,8,9,0.47058823529411764
+Raw CTC,substitute,k,k,3,0,3,0.0
+Raw CTC,substitute,k,s,2,2,0,1.0
+Raw CTC,substitute,k,t,2,2,0,1.0
+Raw CTC,substitute,k,tʃ,1,1,0,1.0
+Raw CTC,substitute,l,err,1,0,1,0.0
+Raw CTC,substitute,l,i,1,0,1,0.0
+Raw CTC,substitute,l,l,3,0,3,0.0
+Raw CTC,substitute,l,m,1,1,0,1.0
+Raw CTC,substitute,l,n,28,24,4,0.8571428571428571
+Raw CTC,substitute,l,r,2,2,0,1.0
+Raw CTC,substitute,l,u,1,1,0,1.0
+Raw CTC,substitute,l,w,121,21,100,0.17355371900826447
+Raw CTC,substitute,l,z,1,1,0,1.0
+Raw CTC,substitute,l,ŋ,3,0,3,0.0
+Raw CTC,substitute,l,ə,4,2,2,0.5
+Raw CTC,substitute,l,ɪ,2,2,0,1.0
+Raw CTC,substitute,m,n,3,1,2,0.3333333333333333
+Raw CTC,substitute,m,ŋ,1,0,1,0.0
+Raw CTC,substitute,n,d,5,1,4,0.2
+Raw CTC,substitute,n,dʒ,1,0,1,0.0
+Raw CTC,substitute,n,f,2,1,1,0.5
+Raw CTC,substitute,n,j,1,0,1,0.0
+Raw CTC,substitute,n,l,1,0,1,0.0
+Raw CTC,substitute,n,m,1,0,1,0.0
+Raw CTC,substitute,n,w,1,1,0,1.0
+Raw CTC,substitute,n,z,2,1,1,0.5
+Raw CTC,substitute,n,ŋ,12,8,4,0.6666666666666666
+Raw CTC,substitute,ow,aw,11,9,2,0.8181818181818182
+Raw CTC,substitute,ow,u,1,1,0,1.0
+Raw CTC,substitute,ow,ɑ,4,3,1,0.75
+Raw CTC,substitute,ow,ɔ,32,17,15,0.53125
+Raw CTC,substitute,p,b,75,43,32,0.5733333333333334
+Raw CTC,substitute,p,f,16,9,7,0.5625
+Raw CTC,substitute,p,p,1,0,1,0.0
+Raw CTC,substitute,p,t,1,0,1,0.0
+Raw CTC,substitute,p,v,7,4,3,0.5714285714285714
+Raw CTC,substitute,r,ej,1,1,0,1.0
+Raw CTC,substitute,r,i,2,2,0,1.0
+Raw CTC,substitute,r,l,1,1,0,1.0
+Raw CTC,substitute,r,r,12,2,10,0.16666666666666666
+Raw CTC,substitute,r,u,3,3,0,1.0
+Raw CTC,substitute,r,w,6,0,6,0.0
+Raw CTC,substitute,r,z,1,1,0,1.0
+Raw CTC,substitute,r,æ,1,1,0,1.0
+Raw CTC,substitute,r,ɔ,10,7,3,0.7
+Raw CTC,substitute,r,ə,316,169,147,0.5348101265822784
+Raw CTC,substitute,r,ɛ,1,1,0,1.0
+Raw CTC,substitute,r,ɪ,4,1,3,0.25
+Raw CTC,substitute,r,ʊ,53,23,30,0.4339622641509434
+Raw CTC,substitute,s,d,1,1,0,1.0
+Raw CTC,substitute,s,k,2,2,0,1.0
+Raw CTC,substitute,s,n,1,1,0,1.0
+Raw CTC,substitute,s,r,1,1,0,1.0
+Raw CTC,substitute,s,t,8,5,3,0.625
+Raw CTC,substitute,s,tʃ,2,2,0,1.0
+Raw CTC,substitute,s,z,40,9,31,0.225
+Raw CTC,substitute,s,ʃ,27,16,11,0.5925925925925926
+Raw CTC,substitute,s,ʒ,1,1,0,1.0
+Raw CTC,substitute,t,d,5,2,3,0.4
+Raw CTC,substitute,t,f,3,1,2,0.3333333333333333
+Raw CTC,substitute,t,k,5,4,1,0.8
+Raw CTC,substitute,t,p,1,0,1,0.0
+Raw CTC,substitute,t,r,1,1,0,1.0
+Raw CTC,substitute,t,s,60,52,8,0.8666666666666667
+Raw CTC,substitute,t,t,6,3,3,0.5
+Raw CTC,substitute,t,tʃ,10,2,8,0.2
+Raw CTC,substitute,t,u,1,0,1,0.0
+Raw CTC,substitute,t,v,1,1,0,1.0
+Raw CTC,substitute,t,z,9,8,1,0.8888888888888888
+Raw CTC,substitute,t,ɪ,2,2,0,1.0
+Raw CTC,substitute,t,ʃ,1,1,0,1.0
+Raw CTC,substitute,t,θ,14,5,9,0.35714285714285715
+Raw CTC,substitute,tʃ,dʒ,2,0,2,0.0
+Raw CTC,substitute,tʃ,s,7,6,1,0.8571428571428571
+Raw CTC,substitute,tʃ,t,4,4,0,1.0
+Raw CTC,substitute,tʃ,ð,1,0,1,0.0
+Raw CTC,substitute,tʃ,ʃ,9,3,6,0.3333333333333333
+Raw CTC,substitute,tʃ,θ,1,1,0,1.0
+Raw CTC,substitute,u,i,2,2,0,1.0
+Raw CTC,substitute,u,n,1,1,0,1.0
+Raw CTC,substitute,u,ow,1,1,0,1.0
+Raw CTC,substitute,u,ɑ,1,1,0,1.0
+Raw CTC,substitute,u,ə,6,6,0,1.0
+Raw CTC,substitute,u,ɪ,1,1,0,1.0
+Raw CTC,substitute,u,ʊ,6,6,0,1.0
+Raw CTC,substitute,v,b,44,18,26,0.4090909090909091
+Raw CTC,substitute,v,f,25,7,18,0.28
+Raw CTC,substitute,v,p,34,15,19,0.4411764705882353
+Raw CTC,substitute,v,r,1,1,0,1.0
+Raw CTC,substitute,v,s,1,1,0,1.0
+Raw CTC,substitute,v,v,1,1,0,1.0
+Raw CTC,substitute,v,w,5,1,4,0.2
+Raw CTC,substitute,w,g,1,1,0,1.0
+Raw CTC,substitute,w,h,1,1,0,1.0
+Raw CTC,substitute,w,j,1,1,0,1.0
+Raw CTC,substitute,w,w,1,0,1,0.0
+Raw CTC,substitute,z,d,2,2,0,1.0
+Raw CTC,substitute,z,dʒ,1,1,0,1.0
+Raw CTC,substitute,z,g,1,1,0,1.0
+Raw CTC,substitute,z,j,3,3,0,1.0
+Raw CTC,substitute,z,n,1,1,0,1.0
+Raw CTC,substitute,z,r,2,2,0,1.0
+Raw CTC,substitute,z,s,158,25,133,0.15822784810126583
+Raw CTC,substitute,z,t,7,5,2,0.7142857142857143
+Raw CTC,substitute,z,z,1,0,1,0.0
+Raw CTC,substitute,z,ʃ,1,1,0,1.0
+Raw CTC,substitute,z,ʒ,4,0,4,0.0
+Raw CTC,substitute,z,θ,4,4,0,1.0
+Raw CTC,substitute,æ,ej,19,10,9,0.5263157894736842
+Raw CTC,substitute,æ,i,1,0,1,0.0
+Raw CTC,substitute,æ,t,1,1,0,1.0
+Raw CTC,substitute,æ,æ,3,0,3,0.0
+Raw CTC,substitute,æ,ɑ,20,4,16,0.2
+Raw CTC,substitute,æ,ə,3,1,2,0.3333333333333333
+Raw CTC,substitute,æ,ɛ,88,14,74,0.1590909090909091
+Raw CTC,substitute,æ,ɪ,1,0,1,0.0
+Raw CTC,substitute,ð,d,388,84,304,0.21649484536082475
+Raw CTC,substitute,ð,j,1,1,0,1.0
+Raw CTC,substitute,ð,l,6,4,2,0.6666666666666666
+Raw CTC,substitute,ð,n,1,0,1,0.0
+Raw CTC,substitute,ð,s,1,1,0,1.0
+Raw CTC,substitute,ð,t,6,2,4,0.3333333333333333
+Raw CTC,substitute,ð,z,2,0,2,0.0
+Raw CTC,substitute,ð,θ,5,4,1,0.8
+Raw CTC,substitute,ŋ,k,1,1,0,1.0
+Raw CTC,substitute,ŋ,n,23,13,10,0.5652173913043478
+Raw CTC,substitute,ɑ,aw,3,3,0,1.0
+Raw CTC,substitute,ɑ,ej,1,1,0,1.0
+Raw CTC,substitute,ɑ,ow,7,6,1,0.8571428571428571
+Raw CTC,substitute,ɑ,æ,5,5,0,1.0
+Raw CTC,substitute,ɑ,ɑ,5,3,2,0.6
+Raw CTC,substitute,ɑ,ɔ,29,15,14,0.5172413793103449
+Raw CTC,substitute,ɑ,ə,22,16,6,0.7272727272727273
+Raw CTC,substitute,ɑ,ɛ,2,2,0,1.0
+Raw CTC,substitute,ɑ,ɪ,1,1,0,1.0
+Raw CTC,substitute,ɔ,ow,7,5,2,0.7142857142857143
+Raw CTC,substitute,ɔ,ɔ,11,4,7,0.36363636363636365
+Raw CTC,substitute,ɔ,ɔj,1,1,0,1.0
+Raw CTC,substitute,ɔ,ə,21,18,3,0.8571428571428571
+Raw CTC,substitute,ɔ,ʊ,4,4,0,1.0
+Raw CTC,substitute,ɔj,ɑ,1,1,0,1.0
+Raw CTC,substitute,ɔj,ɔ,2,2,0,1.0
+Raw CTC,substitute,ə,aj,8,8,0,1.0
+Raw CTC,substitute,ə,aw,1,1,0,1.0
+Raw CTC,substitute,ə,d,1,1,0,1.0
+Raw CTC,substitute,ə,ej,11,11,0,1.0
+Raw CTC,substitute,ə,i,28,28,0,1.0
+Raw CTC,substitute,ə,n,1,1,0,1.0
+Raw CTC,substitute,ə,ow,40,36,4,0.9
+Raw CTC,substitute,ə,r,3,3,0,1.0
+Raw CTC,substitute,ə,s,1,1,0,1.0
+Raw CTC,substitute,ə,u,12,12,0,1.0
+Raw CTC,substitute,ə,æ,8,8,0,1.0
+Raw CTC,substitute,ə,ɑ,52,46,6,0.8846153846153846
+Raw CTC,substitute,ə,ɔ,84,75,9,0.8928571428571429
+Raw CTC,substitute,ə,ə,265,215,50,0.8113207547169812
+Raw CTC,substitute,ə,ɛ,3,3,0,1.0
+Raw CTC,substitute,ə,ɪ,21,21,0,1.0
+Raw CTC,substitute,ə,ʊ,65,61,4,0.9384615384615385
+Raw CTC,substitute,ɛ,ej,13,7,6,0.5384615384615384
+Raw CTC,substitute,ɛ,i,4,4,0,1.0
+Raw CTC,substitute,ɛ,ow,1,1,0,1.0
+Raw CTC,substitute,ɛ,æ,20,4,16,0.2
+Raw CTC,substitute,ɛ,ɑ,1,1,0,1.0
+Raw CTC,substitute,ɛ,ə,7,6,1,0.8571428571428571
+Raw CTC,substitute,ɛ,ɛ,3,0,3,0.0
+Raw CTC,substitute,ɛ,ɪ,3,3,0,1.0
+Raw CTC,substitute,ɪ,aj,6,6,0,1.0
+Raw CTC,substitute,ɪ,ej,4,4,0,1.0
+Raw CTC,substitute,ɪ,i,181,38,143,0.20994475138121546
+Raw CTC,substitute,ɪ,æ,1,1,0,1.0
+Raw CTC,substitute,ɪ,ə,1,1,0,1.0
+Raw CTC,substitute,ɪ,ɛ,4,3,1,0.75
+Raw CTC,substitute,ɪ,ʊ,1,0,1,0.0
+Raw CTC,substitute,ʃ,h,1,1,0,1.0
+Raw CTC,substitute,ʃ,s,48,45,3,0.9375
+Raw CTC,substitute,ʃ,ʒ,1,0,1,0.0
+Raw CTC,substitute,ʊ,u,26,10,16,0.38461538461538464
+Raw CTC,substitute,ʊ,ɔ,3,2,1,0.6666666666666666
+Raw CTC,substitute,ʊ,ə,5,5,0,1.0
+Raw CTC,substitute,ʒ,s,8,8,0,1.0
+Raw CTC,substitute,ʒ,z,1,1,0,1.0
+Raw CTC,substitute,ʒ,ʃ,6,3,3,0.5
+Raw CTC,substitute,θ,d,7,6,1,0.8571428571428571
+Raw CTC,substitute,θ,f,9,4,5,0.4444444444444444
+Raw CTC,substitute,θ,p,1,1,0,1.0
+Raw CTC,substitute,θ,s,3,1,2,0.3333333333333333
+Raw CTC,substitute,θ,t,39,26,13,0.6666666666666666
+C1,delete,aj,,1,0,1,0.0
+C1,delete,b,,1,1,0,1.0
+C1,delete,d,,275,226,49,0.8218181818181818
+C1,delete,dʒ,,9,9,0,1.0
+C1,delete,ej,,3,3,0,1.0
+C1,delete,f,,14,9,5,0.6428571428571429
+C1,delete,g,,16,13,3,0.8125
+C1,delete,h,,7,2,5,0.2857142857142857
+C1,delete,i,,7,3,4,0.42857142857142855
+C1,delete,j,,7,6,1,0.8571428571428571
+C1,delete,k,,49,33,16,0.673469387755102
+C1,delete,l,,171,126,45,0.7368421052631579
+C1,delete,m,,2,0,2,0.0
+C1,delete,n,,99,56,43,0.5656565656565656
+C1,delete,p,,16,14,2,0.875
+C1,delete,r,,238,234,4,0.9831932773109243
+C1,delete,s,,73,68,5,0.9315068493150684
+C1,delete,t,,220,190,30,0.8636363636363636
+C1,delete,tʃ,,7,7,0,1.0
+C1,delete,u,,1,0,1,0.0
+C1,delete,v,,52,47,5,0.9038461538461539
+C1,delete,w,,5,5,0,1.0
+C1,delete,z,,168,168,0,1.0
+C1,delete,æ,,2,1,1,0.5
+C1,delete,ð,,17,17,0,1.0
+C1,delete,ŋ,,9,1,8,0.1111111111111111
+C1,delete,ɔ,,1,0,1,0.0
+C1,delete,ə,,71,56,15,0.7887323943661971
+C1,delete,ɛ,,1,1,0,1.0
+C1,delete,ɪ,,25,19,6,0.76
+C1,delete,θ,,9,9,0,1.0
+C1,substitute,aj,aw,1,1,0,1.0
+C1,substitute,aj,ej,1,0,1,0.0
+C1,substitute,aj,i,2,2,0,1.0
+C1,substitute,aj,ɑ,14,6,8,0.42857142857142855
+C1,substitute,aj,ə,1,1,0,1.0
+C1,substitute,aj,ɛ,1,0,1,0.0
+C1,substitute,aw,aj,1,1,0,1.0
+C1,substitute,aw,aw,3,1,2,0.3333333333333333
+C1,substitute,aw,ow,5,5,0,1.0
+C1,substitute,aw,ɑ,2,2,0,1.0
+C1,substitute,aw,ɔ,2,2,0,1.0
+C1,substitute,aw,ʊ,1,1,0,1.0
+C1,substitute,b,f,3,3,0,1.0
+C1,substitute,b,m,1,1,0,1.0
+C1,substitute,b,p,14,10,4,0.7142857142857143
+C1,substitute,b,t,1,0,1,0.0
+C1,substitute,b,v,1,1,0,1.0
+C1,substitute,d,b,2,2,0,1.0
+C1,substitute,d,d,3,3,0,1.0
+C1,substitute,d,err,1,0,1,0.0
+C1,substitute,d,f,1,1,0,1.0
+C1,substitute,d,k,3,3,0,1.0
+C1,substitute,d,n,5,5,0,1.0
+C1,substitute,d,s,22,21,1,0.9545454545454546
+C1,substitute,d,t,99,44,55,0.4444444444444444
+C1,substitute,d,tʃ,1,1,0,1.0
+C1,substitute,d,v,1,1,0,1.0
+C1,substitute,d,z,7,7,0,1.0
+C1,substitute,d,ð,3,1,2,0.3333333333333333
+C1,substitute,d,ə,4,4,0,1.0
+C1,substitute,d,ɪ,1,1,0,1.0
+C1,substitute,d,ʃ,1,1,0,1.0
+C1,substitute,d,ʒ,1,1,0,1.0
+C1,substitute,d,θ,1,1,0,1.0
+C1,substitute,dʒ,d,3,3,0,1.0
+C1,substitute,dʒ,g,3,3,0,1.0
+C1,substitute,dʒ,k,2,2,0,1.0
+C1,substitute,dʒ,s,9,9,0,1.0
+C1,substitute,dʒ,t,1,1,0,1.0
+C1,substitute,dʒ,tʃ,22,22,0,1.0
+C1,substitute,dʒ,z,1,1,0,1.0
+C1,substitute,dʒ,ʃ,15,15,0,1.0
+C1,substitute,dʒ,ʒ,19,19,0,1.0
+C1,substitute,ej,aj,1,1,0,1.0
+C1,substitute,ej,ej,6,2,4,0.3333333333333333
+C1,substitute,ej,i,1,1,0,1.0
+C1,substitute,ej,æ,15,11,4,0.7333333333333333
+C1,substitute,ej,ɑ,1,1,0,1.0
+C1,substitute,ej,ɛ,29,25,4,0.8620689655172413
+C1,substitute,f,b,4,3,1,0.75
+C1,substitute,f,p,16,8,8,0.5
+C1,substitute,f,t,2,1,1,0.5
+C1,substitute,f,v,5,1,4,0.2
+C1,substitute,g,dʒ,1,1,0,1.0
+C1,substitute,g,g,2,0,2,0.0
+C1,substitute,g,k,24,14,10,0.5833333333333334
+C1,substitute,g,t,1,1,0,1.0
+C1,substitute,g,v,1,0,1,0.0
+C1,substitute,g,ŋ,1,0,1,0.0
+C1,substitute,h,p,1,0,1,0.0
+C1,substitute,h,r,1,0,1,0.0
+C1,substitute,h,s,2,2,0,1.0
+C1,substitute,h,t,1,0,1,0.0
+C1,substitute,h,tʃ,1,1,0,1.0
+C1,substitute,h,ð,1,1,0,1.0
+C1,substitute,i,aj,2,1,1,0.5
+C1,substitute,i,aw,1,1,0,1.0
+C1,substitute,i,ej,1,0,1,0.0
+C1,substitute,i,j,1,0,1,0.0
+C1,substitute,i,ow,3,2,1,0.6666666666666666
+C1,substitute,i,u,1,0,1,0.0
+C1,substitute,i,ŋ,1,0,1,0.0
+C1,substitute,i,ɛ,3,0,3,0.0
+C1,substitute,i,ɪ,33,10,23,0.30303030303030304
+C1,substitute,j,dʒ,1,0,1,0.0
+C1,substitute,j,i,1,0,1,0.0
+C1,substitute,j,tʃ,1,1,0,1.0
+C1,substitute,j,ə,1,1,0,1.0
+C1,substitute,j,ɪ,1,1,0,1.0
+C1,substitute,k,b,1,0,1,0.0
+C1,substitute,k,d,1,0,1,0.0
+C1,substitute,k,g,17,2,15,0.11764705882352941
+C1,substitute,k,k,3,1,2,0.3333333333333333
+C1,substitute,k,s,2,1,1,0.5
+C1,substitute,k,t,2,0,2,0.0
+C1,substitute,k,tʃ,1,0,1,0.0
+C1,substitute,l,err,1,1,0,1.0
+C1,substitute,l,i,1,1,0,1.0
+C1,substitute,l,l,3,2,1,0.6666666666666666
+C1,substitute,l,m,1,0,1,0.0
+C1,substitute,l,n,28,22,6,0.7857142857142857
+C1,substitute,l,r,2,2,0,1.0
+C1,substitute,l,u,1,1,0,1.0
+C1,substitute,l,w,121,49,72,0.4049586776859504
+C1,substitute,l,z,1,1,0,1.0
+C1,substitute,l,ŋ,3,2,1,0.6666666666666666
+C1,substitute,l,ə,4,3,1,0.75
+C1,substitute,l,ɪ,2,2,0,1.0
+C1,substitute,m,n,3,0,3,0.0
+C1,substitute,m,ŋ,1,0,1,0.0
+C1,substitute,n,d,5,1,4,0.2
+C1,substitute,n,dʒ,1,0,1,0.0
+C1,substitute,n,f,2,1,1,0.5
+C1,substitute,n,j,1,0,1,0.0
+C1,substitute,n,l,1,0,1,0.0
+C1,substitute,n,m,1,0,1,0.0
+C1,substitute,n,w,1,1,0,1.0
+C1,substitute,n,z,2,1,1,0.5
+C1,substitute,n,ŋ,12,8,4,0.6666666666666666
+C1,substitute,ow,aw,11,11,0,1.0
+C1,substitute,ow,u,1,1,0,1.0
+C1,substitute,ow,ɑ,4,4,0,1.0
+C1,substitute,ow,ɔ,32,32,0,1.0
+C1,substitute,p,b,75,60,15,0.8
+C1,substitute,p,f,16,13,3,0.8125
+C1,substitute,p,p,1,0,1,0.0
+C1,substitute,p,t,1,1,0,1.0
+C1,substitute,p,v,7,7,0,1.0
+C1,substitute,r,ej,1,1,0,1.0
+C1,substitute,r,i,2,2,0,1.0
+C1,substitute,r,l,1,1,0,1.0
+C1,substitute,r,r,12,5,7,0.4166666666666667
+C1,substitute,r,u,3,3,0,1.0
+C1,substitute,r,w,6,6,0,1.0
+C1,substitute,r,z,1,1,0,1.0
+C1,substitute,r,æ,1,1,0,1.0
+C1,substitute,r,ɔ,10,8,2,0.8
+C1,substitute,r,ə,316,273,43,0.8639240506329114
+C1,substitute,r,ɛ,1,1,0,1.0
+C1,substitute,r,ɪ,4,4,0,1.0
+C1,substitute,r,ʊ,53,42,11,0.7924528301886793
+C1,substitute,s,d,1,1,0,1.0
+C1,substitute,s,k,2,1,1,0.5
+C1,substitute,s,n,1,1,0,1.0
+C1,substitute,s,r,1,1,0,1.0
+C1,substitute,s,t,8,7,1,0.875
+C1,substitute,s,tʃ,2,2,0,1.0
+C1,substitute,s,z,40,7,33,0.175
+C1,substitute,s,ʃ,27,6,21,0.2222222222222222
+C1,substitute,s,ʒ,1,1,0,1.0
+C1,substitute,t,d,5,3,2,0.6
+C1,substitute,t,f,3,2,1,0.6666666666666666
+C1,substitute,t,k,5,4,1,0.8
+C1,substitute,t,p,1,0,1,0.0
+C1,substitute,t,r,1,1,0,1.0
+C1,substitute,t,s,60,52,8,0.8666666666666667
+C1,substitute,t,t,6,1,5,0.16666666666666666
+C1,substitute,t,tʃ,10,0,10,0.0
+C1,substitute,t,u,1,0,1,0.0
+C1,substitute,t,v,1,1,0,1.0
+C1,substitute,t,z,9,8,1,0.8888888888888888
+C1,substitute,t,ɪ,2,2,0,1.0
+C1,substitute,t,ʃ,1,0,1,0.0
+C1,substitute,t,θ,14,6,8,0.42857142857142855
+C1,substitute,tʃ,dʒ,2,0,2,0.0
+C1,substitute,tʃ,s,7,6,1,0.8571428571428571
+C1,substitute,tʃ,t,4,3,1,0.75
+C1,substitute,tʃ,ð,1,0,1,0.0
+C1,substitute,tʃ,ʃ,9,3,6,0.3333333333333333
+C1,substitute,tʃ,θ,1,1,0,1.0
+C1,substitute,u,i,2,1,1,0.5
+C1,substitute,u,n,1,0,1,0.0
+C1,substitute,u,ow,1,1,0,1.0
+C1,substitute,u,ɑ,1,1,0,1.0
+C1,substitute,u,ə,6,4,2,0.6666666666666666
+C1,substitute,u,ɪ,1,0,1,0.0
+C1,substitute,u,ʊ,6,0,6,0.0
+C1,substitute,v,b,44,37,7,0.8409090909090909
+C1,substitute,v,f,25,22,3,0.88
+C1,substitute,v,p,34,32,2,0.9411764705882353
+C1,substitute,v,r,1,1,0,1.0
+C1,substitute,v,s,1,1,0,1.0
+C1,substitute,v,v,1,1,0,1.0
+C1,substitute,v,w,5,4,1,0.8
+C1,substitute,w,g,1,1,0,1.0
+C1,substitute,w,h,1,1,0,1.0
+C1,substitute,w,j,1,0,1,0.0
+C1,substitute,w,w,1,1,0,1.0
+C1,substitute,z,d,2,2,0,1.0
+C1,substitute,z,dʒ,1,1,0,1.0
+C1,substitute,z,g,1,1,0,1.0
+C1,substitute,z,j,3,3,0,1.0
+C1,substitute,z,n,1,1,0,1.0
+C1,substitute,z,r,2,2,0,1.0
+C1,substitute,z,s,158,158,0,1.0
+C1,substitute,z,t,7,7,0,1.0
+C1,substitute,z,z,1,1,0,1.0
+C1,substitute,z,ʃ,1,1,0,1.0
+C1,substitute,z,ʒ,4,4,0,1.0
+C1,substitute,z,θ,4,4,0,1.0
+C1,substitute,æ,ej,19,11,8,0.5789473684210527
+C1,substitute,æ,i,1,0,1,0.0
+C1,substitute,æ,t,1,1,0,1.0
+C1,substitute,æ,æ,3,1,2,0.3333333333333333
+C1,substitute,æ,ɑ,20,7,13,0.35
+C1,substitute,æ,ə,3,3,0,1.0
+C1,substitute,æ,ɛ,88,14,74,0.1590909090909091
+C1,substitute,æ,ɪ,1,0,1,0.0
+C1,substitute,ð,d,388,388,0,1.0
+C1,substitute,ð,j,1,1,0,1.0
+C1,substitute,ð,l,6,6,0,1.0
+C1,substitute,ð,n,1,1,0,1.0
+C1,substitute,ð,s,1,1,0,1.0
+C1,substitute,ð,t,6,6,0,1.0
+C1,substitute,ð,z,2,2,0,1.0
+C1,substitute,ð,θ,5,5,0,1.0
+C1,substitute,ŋ,k,1,1,0,1.0
+C1,substitute,ŋ,n,23,8,15,0.34782608695652173
+C1,substitute,ɑ,aw,3,2,1,0.6666666666666666
+C1,substitute,ɑ,ej,1,1,0,1.0
+C1,substitute,ɑ,ow,7,6,1,0.8571428571428571
+C1,substitute,ɑ,æ,5,4,1,0.8
+C1,substitute,ɑ,ɑ,5,0,5,0.0
+C1,substitute,ɑ,ɔ,29,14,15,0.4827586206896552
+C1,substitute,ɑ,ə,22,16,6,0.7272727272727273
+C1,substitute,ɑ,ɛ,2,2,0,1.0
+C1,substitute,ɑ,ɪ,1,1,0,1.0
+C1,substitute,ɔ,ow,7,3,4,0.42857142857142855
+C1,substitute,ɔ,ɔ,11,0,11,0.0
+C1,substitute,ɔ,ɔj,1,0,1,0.0
+C1,substitute,ɔ,ə,21,2,19,0.09523809523809523
+C1,substitute,ɔ,ʊ,4,0,4,0.0
+C1,substitute,ɔj,ɑ,1,0,1,0.0
+C1,substitute,ɔj,ɔ,2,1,1,0.5
+C1,substitute,ə,aj,8,4,4,0.5
+C1,substitute,ə,aw,1,1,0,1.0
+C1,substitute,ə,d,1,1,0,1.0
+C1,substitute,ə,ej,11,11,0,1.0
+C1,substitute,ə,i,28,14,14,0.5
+C1,substitute,ə,n,1,0,1,0.0
+C1,substitute,ə,ow,40,27,13,0.675
+C1,substitute,ə,r,3,2,1,0.6666666666666666
+C1,substitute,ə,s,1,1,0,1.0
+C1,substitute,ə,u,12,10,2,0.8333333333333334
+C1,substitute,ə,æ,8,7,1,0.875
+C1,substitute,ə,ɑ,52,36,16,0.6923076923076923
+C1,substitute,ə,ɔ,84,58,26,0.6904761904761905
+C1,substitute,ə,ə,265,140,125,0.5283018867924528
+C1,substitute,ə,ɛ,3,2,1,0.6666666666666666
+C1,substitute,ə,ɪ,21,9,12,0.42857142857142855
+C1,substitute,ə,ʊ,65,45,20,0.6923076923076923
+C1,substitute,ɛ,ej,13,6,7,0.46153846153846156
+C1,substitute,ɛ,i,4,4,0,1.0
+C1,substitute,ɛ,ow,1,1,0,1.0
+C1,substitute,ɛ,æ,20,5,15,0.25
+C1,substitute,ɛ,ɑ,1,1,0,1.0
+C1,substitute,ɛ,ə,7,5,2,0.7142857142857143
+C1,substitute,ɛ,ɛ,3,1,2,0.3333333333333333
+C1,substitute,ɛ,ɪ,3,3,0,1.0
+C1,substitute,ɪ,aj,6,6,0,1.0
+C1,substitute,ɪ,ej,4,4,0,1.0
+C1,substitute,ɪ,i,181,107,74,0.5911602209944752
+C1,substitute,ɪ,æ,1,1,0,1.0
+C1,substitute,ɪ,ə,1,0,1,0.0
+C1,substitute,ɪ,ɛ,4,4,0,1.0
+C1,substitute,ɪ,ʊ,1,0,1,0.0
+C1,substitute,ʃ,h,1,0,1,0.0
+C1,substitute,ʃ,s,48,32,16,0.6666666666666666
+C1,substitute,ʃ,ʒ,1,0,1,0.0
+C1,substitute,ʊ,u,26,1,25,0.038461538461538464
+C1,substitute,ʊ,ɔ,3,1,2,0.3333333333333333
+C1,substitute,ʊ,ə,5,2,3,0.4
+C1,substitute,ʒ,s,8,8,0,1.0
+C1,substitute,ʒ,z,1,1,0,1.0
+C1,substitute,ʒ,ʃ,6,6,0,1.0
+C1,substitute,θ,d,7,7,0,1.0
+C1,substitute,θ,f,9,9,0,1.0
+C1,substitute,θ,p,1,1,0,1.0
+C1,substitute,θ,s,3,3,0,1.0
+C1,substitute,θ,t,39,39,0,1.0
+C2,delete,aj,,1,0,1,0.0
+C2,delete,b,,1,1,0,1.0
+C2,delete,d,,275,221,54,0.8036363636363636
+C2,delete,dʒ,,9,9,0,1.0
+C2,delete,ej,,3,3,0,1.0
+C2,delete,f,,14,9,5,0.6428571428571429
+C2,delete,g,,16,15,1,0.9375
+C2,delete,h,,7,1,6,0.14285714285714285
+C2,delete,i,,7,4,3,0.5714285714285714
+C2,delete,j,,7,5,2,0.7142857142857143
+C2,delete,k,,49,35,14,0.7142857142857143
+C2,delete,l,,171,123,48,0.7192982456140351
+C2,delete,m,,2,0,2,0.0
+C2,delete,n,,99,54,45,0.5454545454545454
+C2,delete,p,,16,14,2,0.875
+C2,delete,r,,238,232,6,0.9747899159663865
+C2,delete,s,,73,65,8,0.8904109589041096
+C2,delete,t,,220,190,30,0.8636363636363636
+C2,delete,tʃ,,7,6,1,0.8571428571428571
+C2,delete,u,,1,0,1,0.0
+C2,delete,v,,52,51,1,0.9807692307692307
+C2,delete,w,,5,5,0,1.0
+C2,delete,z,,168,168,0,1.0
+C2,delete,æ,,2,1,1,0.5
+C2,delete,ð,,17,17,0,1.0
+C2,delete,ŋ,,9,1,8,0.1111111111111111
+C2,delete,ɔ,,1,0,1,0.0
+C2,delete,ə,,71,58,13,0.8169014084507042
+C2,delete,ɛ,,1,1,0,1.0
+C2,delete,ɪ,,25,20,5,0.8
+C2,delete,θ,,9,9,0,1.0
+C2,substitute,aj,aw,1,1,0,1.0
+C2,substitute,aj,ej,1,0,1,0.0
+C2,substitute,aj,i,2,2,0,1.0
+C2,substitute,aj,ɑ,14,6,8,0.42857142857142855
+C2,substitute,aj,ə,1,1,0,1.0
+C2,substitute,aj,ɛ,1,0,1,0.0
+C2,substitute,aw,aj,1,1,0,1.0
+C2,substitute,aw,aw,3,0,3,0.0
+C2,substitute,aw,ow,5,5,0,1.0
+C2,substitute,aw,ɑ,2,2,0,1.0
+C2,substitute,aw,ɔ,2,2,0,1.0
+C2,substitute,aw,ʊ,1,1,0,1.0
+C2,substitute,b,f,3,2,1,0.6666666666666666
+C2,substitute,b,m,1,1,0,1.0
+C2,substitute,b,p,14,10,4,0.7142857142857143
+C2,substitute,b,t,1,0,1,0.0
+C2,substitute,b,v,1,1,0,1.0
+C2,substitute,d,b,2,2,0,1.0
+C2,substitute,d,d,3,3,0,1.0
+C2,substitute,d,err,1,0,1,0.0
+C2,substitute,d,f,1,1,0,1.0
+C2,substitute,d,k,3,3,0,1.0
+C2,substitute,d,n,5,5,0,1.0
+C2,substitute,d,s,22,20,2,0.9090909090909091
+C2,substitute,d,t,99,36,63,0.36363636363636365
+C2,substitute,d,tʃ,1,1,0,1.0
+C2,substitute,d,v,1,1,0,1.0
+C2,substitute,d,z,7,7,0,1.0
+C2,substitute,d,ð,3,0,3,0.0
+C2,substitute,d,ə,4,4,0,1.0
+C2,substitute,d,ɪ,1,1,0,1.0
+C2,substitute,d,ʃ,1,1,0,1.0
+C2,substitute,d,ʒ,1,1,0,1.0
+C2,substitute,d,θ,1,1,0,1.0
+C2,substitute,dʒ,d,3,3,0,1.0
+C2,substitute,dʒ,g,3,3,0,1.0
+C2,substitute,dʒ,k,2,2,0,1.0
+C2,substitute,dʒ,s,9,9,0,1.0
+C2,substitute,dʒ,t,1,1,0,1.0
+C2,substitute,dʒ,tʃ,22,22,0,1.0
+C2,substitute,dʒ,z,1,1,0,1.0
+C2,substitute,dʒ,ʃ,15,15,0,1.0
+C2,substitute,dʒ,ʒ,19,19,0,1.0
+C2,substitute,ej,aj,1,1,0,1.0
+C2,substitute,ej,ej,6,2,4,0.3333333333333333
+C2,substitute,ej,i,1,1,0,1.0
+C2,substitute,ej,æ,15,11,4,0.7333333333333333
+C2,substitute,ej,ɑ,1,1,0,1.0
+C2,substitute,ej,ɛ,29,25,4,0.8620689655172413
+C2,substitute,f,b,4,3,1,0.75
+C2,substitute,f,p,16,10,6,0.625
+C2,substitute,f,t,2,1,1,0.5
+C2,substitute,f,v,5,1,4,0.2
+C2,substitute,g,dʒ,1,1,0,1.0
+C2,substitute,g,g,2,0,2,0.0
+C2,substitute,g,k,24,13,11,0.5416666666666666
+C2,substitute,g,t,1,1,0,1.0
+C2,substitute,g,v,1,0,1,0.0
+C2,substitute,g,ŋ,1,0,1,0.0
+C2,substitute,h,p,1,0,1,0.0
+C2,substitute,h,r,1,1,0,1.0
+C2,substitute,h,s,2,2,0,1.0
+C2,substitute,h,t,1,0,1,0.0
+C2,substitute,h,tʃ,1,1,0,1.0
+C2,substitute,h,ð,1,1,0,1.0
+C2,substitute,i,aj,2,1,1,0.5
+C2,substitute,i,aw,1,1,0,1.0
+C2,substitute,i,ej,1,0,1,0.0
+C2,substitute,i,j,1,0,1,0.0
+C2,substitute,i,ow,3,2,1,0.6666666666666666
+C2,substitute,i,u,1,0,1,0.0
+C2,substitute,i,ŋ,1,0,1,0.0
+C2,substitute,i,ɛ,3,0,3,0.0
+C2,substitute,i,ɪ,33,1,32,0.030303030303030304
+C2,substitute,j,dʒ,1,0,1,0.0
+C2,substitute,j,i,1,0,1,0.0
+C2,substitute,j,tʃ,1,1,0,1.0
+C2,substitute,j,ə,1,1,0,1.0
+C2,substitute,j,ɪ,1,1,0,1.0
+C2,substitute,k,b,1,1,0,1.0
+C2,substitute,k,d,1,1,0,1.0
+C2,substitute,k,g,17,1,16,0.058823529411764705
+C2,substitute,k,k,3,1,2,0.3333333333333333
+C2,substitute,k,s,2,1,1,0.5
+C2,substitute,k,t,2,1,1,0.5
+C2,substitute,k,tʃ,1,0,1,0.0
+C2,substitute,l,err,1,1,0,1.0
+C2,substitute,l,i,1,0,1,0.0
+C2,substitute,l,l,3,1,2,0.3333333333333333
+C2,substitute,l,m,1,1,0,1.0
+C2,substitute,l,n,28,24,4,0.8571428571428571
+C2,substitute,l,r,2,2,0,1.0
+C2,substitute,l,u,1,0,1,0.0
+C2,substitute,l,w,121,51,70,0.4214876033057851
+C2,substitute,l,z,1,1,0,1.0
+C2,substitute,l,ŋ,3,2,1,0.6666666666666666
+C2,substitute,l,ə,4,3,1,0.75
+C2,substitute,l,ɪ,2,2,0,1.0
+C2,substitute,m,n,3,1,2,0.3333333333333333
+C2,substitute,m,ŋ,1,0,1,0.0
+C2,substitute,n,d,5,1,4,0.2
+C2,substitute,n,dʒ,1,0,1,0.0
+C2,substitute,n,f,2,1,1,0.5
+C2,substitute,n,j,1,0,1,0.0
+C2,substitute,n,l,1,0,1,0.0
+C2,substitute,n,m,1,0,1,0.0
+C2,substitute,n,w,1,1,0,1.0
+C2,substitute,n,z,2,1,1,0.5
+C2,substitute,n,ŋ,12,9,3,0.75
+C2,substitute,ow,aw,11,11,0,1.0
+C2,substitute,ow,u,1,1,0,1.0
+C2,substitute,ow,ɑ,4,4,0,1.0
+C2,substitute,ow,ɔ,32,32,0,1.0
+C2,substitute,p,b,75,61,14,0.8133333333333334
+C2,substitute,p,f,16,12,4,0.75
+C2,substitute,p,p,1,0,1,0.0
+C2,substitute,p,t,1,1,0,1.0
+C2,substitute,p,v,7,7,0,1.0
+C2,substitute,r,ej,1,1,0,1.0
+C2,substitute,r,i,2,2,0,1.0
+C2,substitute,r,l,1,1,0,1.0
+C2,substitute,r,r,12,4,8,0.3333333333333333
+C2,substitute,r,u,3,3,0,1.0
+C2,substitute,r,w,6,6,0,1.0
+C2,substitute,r,z,1,1,0,1.0
+C2,substitute,r,æ,1,0,1,0.0
+C2,substitute,r,ɔ,10,7,3,0.7
+C2,substitute,r,ə,316,267,49,0.8449367088607594
+C2,substitute,r,ɛ,1,1,0,1.0
+C2,substitute,r,ɪ,4,4,0,1.0
+C2,substitute,r,ʊ,53,40,13,0.7547169811320755
+C2,substitute,s,d,1,1,0,1.0
+C2,substitute,s,k,2,1,1,0.5
+C2,substitute,s,n,1,1,0,1.0
+C2,substitute,s,r,1,1,0,1.0
+C2,substitute,s,t,8,7,1,0.875
+C2,substitute,s,tʃ,2,2,0,1.0
+C2,substitute,s,z,40,6,34,0.15
+C2,substitute,s,ʃ,27,8,19,0.2962962962962963
+C2,substitute,s,ʒ,1,1,0,1.0
+C2,substitute,t,d,5,3,2,0.6
+C2,substitute,t,f,3,2,1,0.6666666666666666
+C2,substitute,t,k,5,4,1,0.8
+C2,substitute,t,p,1,0,1,0.0
+C2,substitute,t,r,1,1,0,1.0
+C2,substitute,t,s,60,52,8,0.8666666666666667
+C2,substitute,t,t,6,1,5,0.16666666666666666
+C2,substitute,t,tʃ,10,0,10,0.0
+C2,substitute,t,u,1,0,1,0.0
+C2,substitute,t,v,1,1,0,1.0
+C2,substitute,t,z,9,8,1,0.8888888888888888
+C2,substitute,t,ɪ,2,2,0,1.0
+C2,substitute,t,ʃ,1,0,1,0.0
+C2,substitute,t,θ,14,8,6,0.5714285714285714
+C2,substitute,tʃ,dʒ,2,0,2,0.0
+C2,substitute,tʃ,s,7,6,1,0.8571428571428571
+C2,substitute,tʃ,t,4,3,1,0.75
+C2,substitute,tʃ,ð,1,0,1,0.0
+C2,substitute,tʃ,ʃ,9,3,6,0.3333333333333333
+C2,substitute,tʃ,θ,1,0,1,0.0
+C2,substitute,u,i,2,0,2,0.0
+C2,substitute,u,n,1,0,1,0.0
+C2,substitute,u,ow,1,1,0,1.0
+C2,substitute,u,ɑ,1,1,0,1.0
+C2,substitute,u,ə,6,2,4,0.3333333333333333
+C2,substitute,u,ɪ,1,0,1,0.0
+C2,substitute,u,ʊ,6,0,6,0.0
+C2,substitute,v,b,44,40,4,0.9090909090909091
+C2,substitute,v,f,25,21,4,0.84
+C2,substitute,v,p,34,32,2,0.9411764705882353
+C2,substitute,v,r,1,1,0,1.0
+C2,substitute,v,s,1,1,0,1.0
+C2,substitute,v,v,1,1,0,1.0
+C2,substitute,v,w,5,5,0,1.0
+C2,substitute,w,g,1,1,0,1.0
+C2,substitute,w,h,1,1,0,1.0
+C2,substitute,w,j,1,0,1,0.0
+C2,substitute,w,w,1,1,0,1.0
+C2,substitute,z,d,2,2,0,1.0
+C2,substitute,z,dʒ,1,1,0,1.0
+C2,substitute,z,g,1,1,0,1.0
+C2,substitute,z,j,3,3,0,1.0
+C2,substitute,z,n,1,1,0,1.0
+C2,substitute,z,r,2,2,0,1.0
+C2,substitute,z,s,158,158,0,1.0
+C2,substitute,z,t,7,7,0,1.0
+C2,substitute,z,z,1,1,0,1.0
+C2,substitute,z,ʃ,1,1,0,1.0
+C2,substitute,z,ʒ,4,4,0,1.0
+C2,substitute,z,θ,4,4,0,1.0
+C2,substitute,æ,ej,19,9,10,0.47368421052631576
+C2,substitute,æ,i,1,0,1,0.0
+C2,substitute,æ,t,1,1,0,1.0
+C2,substitute,æ,æ,3,1,2,0.3333333333333333
+C2,substitute,æ,ɑ,20,8,12,0.4
+C2,substitute,æ,ə,3,3,0,1.0
+C2,substitute,æ,ɛ,88,11,77,0.125
+C2,substitute,æ,ɪ,1,0,1,0.0
+C2,substitute,ð,d,388,388,0,1.0
+C2,substitute,ð,j,1,1,0,1.0
+C2,substitute,ð,l,6,6,0,1.0
+C2,substitute,ð,n,1,1,0,1.0
+C2,substitute,ð,s,1,1,0,1.0
+C2,substitute,ð,t,6,6,0,1.0
+C2,substitute,ð,z,2,2,0,1.0
+C2,substitute,ð,θ,5,5,0,1.0
+C2,substitute,ŋ,k,1,1,0,1.0
+C2,substitute,ŋ,n,23,7,16,0.30434782608695654
+C2,substitute,ɑ,aw,3,0,3,0.0
+C2,substitute,ɑ,ej,1,1,0,1.0
+C2,substitute,ɑ,ow,7,7,0,1.0
+C2,substitute,ɑ,æ,5,2,3,0.4
+C2,substitute,ɑ,ɑ,5,0,5,0.0
+C2,substitute,ɑ,ɔ,29,16,13,0.5517241379310345
+C2,substitute,ɑ,ə,22,10,12,0.45454545454545453
+C2,substitute,ɑ,ɛ,2,2,0,1.0
+C2,substitute,ɑ,ɪ,1,1,0,1.0
+C2,substitute,ɔ,ow,7,2,5,0.2857142857142857
+C2,substitute,ɔ,ɔ,11,0,11,0.0
+C2,substitute,ɔ,ɔj,1,0,1,0.0
+C2,substitute,ɔ,ə,21,1,20,0.047619047619047616
+C2,substitute,ɔ,ʊ,4,0,4,0.0
+C2,substitute,ɔj,ɑ,1,0,1,0.0
+C2,substitute,ɔj,ɔ,2,1,1,0.5
+C2,substitute,ə,aj,8,2,6,0.25
+C2,substitute,ə,aw,1,1,0,1.0
+C2,substitute,ə,d,1,0,1,0.0
+C2,substitute,ə,ej,11,11,0,1.0
+C2,substitute,ə,i,28,10,18,0.35714285714285715
+C2,substitute,ə,n,1,0,1,0.0
+C2,substitute,ə,ow,40,25,15,0.625
+C2,substitute,ə,r,3,2,1,0.6666666666666666
+C2,substitute,ə,s,1,1,0,1.0
+C2,substitute,ə,u,12,8,4,0.6666666666666666
+C2,substitute,ə,æ,8,6,2,0.75
+C2,substitute,ə,ɑ,52,32,20,0.6153846153846154
+C2,substitute,ə,ɔ,84,54,30,0.6428571428571429
+C2,substitute,ə,ə,265,142,123,0.5358490566037736
+C2,substitute,ə,ɛ,3,2,1,0.6666666666666666
+C2,substitute,ə,ɪ,21,7,14,0.3333333333333333
+C2,substitute,ə,ʊ,65,42,23,0.6461538461538462
+C2,substitute,ɛ,ej,13,6,7,0.46153846153846156
+C2,substitute,ɛ,i,4,4,0,1.0
+C2,substitute,ɛ,ow,1,1,0,1.0
+C2,substitute,ɛ,æ,20,7,13,0.35
+C2,substitute,ɛ,ɑ,1,1,0,1.0
+C2,substitute,ɛ,ə,7,5,2,0.7142857142857143
+C2,substitute,ɛ,ɛ,3,0,3,0.0
+C2,substitute,ɛ,ɪ,3,2,1,0.6666666666666666
+C2,substitute,ɪ,aj,6,6,0,1.0
+C2,substitute,ɪ,ej,4,4,0,1.0
+C2,substitute,ɪ,i,181,100,81,0.5524861878453039
+C2,substitute,ɪ,æ,1,1,0,1.0
+C2,substitute,ɪ,ə,1,0,1,0.0
+C2,substitute,ɪ,ɛ,4,4,0,1.0
+C2,substitute,ɪ,ʊ,1,0,1,0.0
+C2,substitute,ʃ,h,1,0,1,0.0
+C2,substitute,ʃ,s,48,39,9,0.8125
+C2,substitute,ʃ,ʒ,1,0,1,0.0
+C2,substitute,ʊ,u,26,2,24,0.07692307692307693
+C2,substitute,ʊ,ɔ,3,1,2,0.3333333333333333
+C2,substitute,ʊ,ə,5,2,3,0.4
+C2,substitute,ʒ,s,8,8,0,1.0
+C2,substitute,ʒ,z,1,1,0,1.0
+C2,substitute,ʒ,ʃ,6,6,0,1.0
+C2,substitute,θ,d,7,7,0,1.0
+C2,substitute,θ,f,9,9,0,1.0
+C2,substitute,θ,p,1,1,0,1.0
+C2,substitute,θ,s,3,3,0,1.0
+C2,substitute,θ,t,39,39,0,1.0
+C3,delete,aj,,1,0,1,0.0
+C3,delete,b,,1,1,0,1.0
+C3,delete,d,,275,203,72,0.7381818181818182
+C3,delete,dʒ,,9,9,0,1.0
+C3,delete,ej,,3,3,0,1.0
+C3,delete,f,,14,11,3,0.7857142857142857
+C3,delete,g,,16,13,3,0.8125
+C3,delete,h,,7,0,7,0.0
+C3,delete,i,,7,4,3,0.5714285714285714
+C3,delete,j,,7,5,2,0.7142857142857143
+C3,delete,k,,49,34,15,0.6938775510204082
+C3,delete,l,,171,119,52,0.695906432748538
+C3,delete,m,,2,0,2,0.0
+C3,delete,n,,99,56,43,0.5656565656565656
+C3,delete,p,,16,14,2,0.875
+C3,delete,r,,238,226,12,0.9495798319327731
+C3,delete,s,,73,67,6,0.9178082191780822
+C3,delete,t,,220,180,40,0.8181818181818182
+C3,delete,tʃ,,7,6,1,0.8571428571428571
+C3,delete,u,,1,0,1,0.0
+C3,delete,v,,52,42,10,0.8076923076923077
+C3,delete,w,,5,4,1,0.8
+C3,delete,z,,168,168,0,1.0
+C3,delete,æ,,2,1,1,0.5
+C3,delete,ð,,17,17,0,1.0
+C3,delete,ŋ,,9,1,8,0.1111111111111111
+C3,delete,ɔ,,1,0,1,0.0
+C3,delete,ə,,71,51,20,0.7183098591549296
+C3,delete,ɛ,,1,1,0,1.0
+C3,delete,ɪ,,25,21,4,0.84
+C3,delete,θ,,9,9,0,1.0
+C3,substitute,aj,aw,1,1,0,1.0
+C3,substitute,aj,ej,1,0,1,0.0
+C3,substitute,aj,i,2,2,0,1.0
+C3,substitute,aj,ɑ,14,6,8,0.42857142857142855
+C3,substitute,aj,ə,1,1,0,1.0
+C3,substitute,aj,ɛ,1,0,1,0.0
+C3,substitute,aw,aj,1,1,0,1.0
+C3,substitute,aw,aw,3,2,1,0.6666666666666666
+C3,substitute,aw,ow,5,5,0,1.0
+C3,substitute,aw,ɑ,2,1,1,0.5
+C3,substitute,aw,ɔ,2,2,0,1.0
+C3,substitute,aw,ʊ,1,1,0,1.0
+C3,substitute,b,f,3,2,1,0.6666666666666666
+C3,substitute,b,m,1,1,0,1.0
+C3,substitute,b,p,14,11,3,0.7857142857142857
+C3,substitute,b,t,1,1,0,1.0
+C3,substitute,b,v,1,1,0,1.0
+C3,substitute,d,b,2,2,0,1.0
+C3,substitute,d,d,3,3,0,1.0
+C3,substitute,d,err,1,0,1,0.0
+C3,substitute,d,f,1,1,0,1.0
+C3,substitute,d,k,3,3,0,1.0
+C3,substitute,d,n,5,4,1,0.8
+C3,substitute,d,s,22,21,1,0.9545454545454546
+C3,substitute,d,t,99,35,64,0.35353535353535354
+C3,substitute,d,tʃ,1,1,0,1.0
+C3,substitute,d,v,1,1,0,1.0
+C3,substitute,d,z,7,7,0,1.0
+C3,substitute,d,ð,3,0,3,0.0
+C3,substitute,d,ə,4,4,0,1.0
+C3,substitute,d,ɪ,1,0,1,0.0
+C3,substitute,d,ʃ,1,1,0,1.0
+C3,substitute,d,ʒ,1,0,1,0.0
+C3,substitute,d,θ,1,1,0,1.0
+C3,substitute,dʒ,d,3,3,0,1.0
+C3,substitute,dʒ,g,3,3,0,1.0
+C3,substitute,dʒ,k,2,2,0,1.0
+C3,substitute,dʒ,s,9,9,0,1.0
+C3,substitute,dʒ,t,1,1,0,1.0
+C3,substitute,dʒ,tʃ,22,22,0,1.0
+C3,substitute,dʒ,z,1,1,0,1.0
+C3,substitute,dʒ,ʃ,15,15,0,1.0
+C3,substitute,dʒ,ʒ,19,19,0,1.0
+C3,substitute,ej,aj,1,1,0,1.0
+C3,substitute,ej,ej,6,3,3,0.5
+C3,substitute,ej,i,1,1,0,1.0
+C3,substitute,ej,æ,15,12,3,0.8
+C3,substitute,ej,ɑ,1,1,0,1.0
+C3,substitute,ej,ɛ,29,25,4,0.8620689655172413
+C3,substitute,f,b,4,3,1,0.75
+C3,substitute,f,p,16,11,5,0.6875
+C3,substitute,f,t,2,1,1,0.5
+C3,substitute,f,v,5,1,4,0.2
+C3,substitute,g,dʒ,1,1,0,1.0
+C3,substitute,g,g,2,0,2,0.0
+C3,substitute,g,k,24,13,11,0.5416666666666666
+C3,substitute,g,t,1,1,0,1.0
+C3,substitute,g,v,1,0,1,0.0
+C3,substitute,g,ŋ,1,0,1,0.0
+C3,substitute,h,p,1,0,1,0.0
+C3,substitute,h,r,1,0,1,0.0
+C3,substitute,h,s,2,1,1,0.5
+C3,substitute,h,t,1,0,1,0.0
+C3,substitute,h,tʃ,1,1,0,1.0
+C3,substitute,h,ð,1,1,0,1.0
+C3,substitute,i,aj,2,2,0,1.0
+C3,substitute,i,aw,1,1,0,1.0
+C3,substitute,i,ej,1,1,0,1.0
+C3,substitute,i,j,1,0,1,0.0
+C3,substitute,i,ow,3,1,2,0.3333333333333333
+C3,substitute,i,u,1,0,1,0.0
+C3,substitute,i,ŋ,1,0,1,0.0
+C3,substitute,i,ɛ,3,0,3,0.0
+C3,substitute,i,ɪ,33,5,28,0.15151515151515152
+C3,substitute,j,dʒ,1,0,1,0.0
+C3,substitute,j,i,1,0,1,0.0
+C3,substitute,j,tʃ,1,1,0,1.0
+C3,substitute,j,ə,1,1,0,1.0
+C3,substitute,j,ɪ,1,1,0,1.0
+C3,substitute,k,b,1,0,1,0.0
+C3,substitute,k,d,1,0,1,0.0
+C3,substitute,k,g,17,1,16,0.058823529411764705
+C3,substitute,k,k,3,0,3,0.0
+C3,substitute,k,s,2,1,1,0.5
+C3,substitute,k,t,2,1,1,0.5
+C3,substitute,k,tʃ,1,0,1,0.0
+C3,substitute,l,err,1,1,0,1.0
+C3,substitute,l,i,1,0,1,0.0
+C3,substitute,l,l,3,1,2,0.3333333333333333
+C3,substitute,l,m,1,0,1,0.0
+C3,substitute,l,n,28,24,4,0.8571428571428571
+C3,substitute,l,r,2,2,0,1.0
+C3,substitute,l,u,1,0,1,0.0
+C3,substitute,l,w,121,46,75,0.38016528925619836
+C3,substitute,l,z,1,1,0,1.0
+C3,substitute,l,ŋ,3,3,0,1.0
+C3,substitute,l,ə,4,2,2,0.5
+C3,substitute,l,ɪ,2,2,0,1.0
+C3,substitute,m,n,3,1,2,0.3333333333333333
+C3,substitute,m,ŋ,1,0,1,0.0
+C3,substitute,n,d,5,1,4,0.2
+C3,substitute,n,dʒ,1,1,0,1.0
+C3,substitute,n,f,2,0,2,0.0
+C3,substitute,n,j,1,0,1,0.0
+C3,substitute,n,l,1,0,1,0.0
+C3,substitute,n,m,1,0,1,0.0
+C3,substitute,n,w,1,1,0,1.0
+C3,substitute,n,z,2,1,1,0.5
+C3,substitute,n,ŋ,12,7,5,0.5833333333333334
+C3,substitute,ow,aw,11,11,0,1.0
+C3,substitute,ow,u,1,1,0,1.0
+C3,substitute,ow,ɑ,4,4,0,1.0
+C3,substitute,ow,ɔ,32,32,0,1.0
+C3,substitute,p,b,75,59,16,0.7866666666666666
+C3,substitute,p,f,16,12,4,0.75
+C3,substitute,p,p,1,0,1,0.0
+C3,substitute,p,t,1,1,0,1.0
+C3,substitute,p,v,7,7,0,1.0
+C3,substitute,r,ej,1,1,0,1.0
+C3,substitute,r,i,2,2,0,1.0
+C3,substitute,r,l,1,1,0,1.0
+C3,substitute,r,r,12,5,7,0.4166666666666667
+C3,substitute,r,u,3,3,0,1.0
+C3,substitute,r,w,6,6,0,1.0
+C3,substitute,r,z,1,1,0,1.0
+C3,substitute,r,æ,1,1,0,1.0
+C3,substitute,r,ɔ,10,8,2,0.8
+C3,substitute,r,ə,316,246,70,0.7784810126582279
+C3,substitute,r,ɛ,1,1,0,1.0
+C3,substitute,r,ɪ,4,4,0,1.0
+C3,substitute,r,ʊ,53,41,12,0.7735849056603774
+C3,substitute,s,d,1,1,0,1.0
+C3,substitute,s,k,2,2,0,1.0
+C3,substitute,s,n,1,1,0,1.0
+C3,substitute,s,r,1,1,0,1.0
+C3,substitute,s,t,8,7,1,0.875
+C3,substitute,s,tʃ,2,2,0,1.0
+C3,substitute,s,z,40,6,34,0.15
+C3,substitute,s,ʃ,27,7,20,0.25925925925925924
+C3,substitute,s,ʒ,1,1,0,1.0
+C3,substitute,t,d,5,1,4,0.2
+C3,substitute,t,f,3,2,1,0.6666666666666666
+C3,substitute,t,k,5,4,1,0.8
+C3,substitute,t,p,1,0,1,0.0
+C3,substitute,t,r,1,1,0,1.0
+C3,substitute,t,s,60,52,8,0.8666666666666667
+C3,substitute,t,t,6,1,5,0.16666666666666666
+C3,substitute,t,tʃ,10,0,10,0.0
+C3,substitute,t,u,1,0,1,0.0
+C3,substitute,t,v,1,1,0,1.0
+C3,substitute,t,z,9,9,0,1.0
+C3,substitute,t,ɪ,2,2,0,1.0
+C3,substitute,t,ʃ,1,0,1,0.0
+C3,substitute,t,θ,14,5,9,0.35714285714285715
+C3,substitute,tʃ,dʒ,2,0,2,0.0
+C3,substitute,tʃ,s,7,7,0,1.0
+C3,substitute,tʃ,t,4,3,1,0.75
+C3,substitute,tʃ,ð,1,0,1,0.0
+C3,substitute,tʃ,ʃ,9,3,6,0.3333333333333333
+C3,substitute,tʃ,θ,1,0,1,0.0
+C3,substitute,u,i,2,1,1,0.5
+C3,substitute,u,n,1,0,1,0.0
+C3,substitute,u,ow,1,1,0,1.0
+C3,substitute,u,ɑ,1,1,0,1.0
+C3,substitute,u,ə,6,3,3,0.5
+C3,substitute,u,ɪ,1,0,1,0.0
+C3,substitute,u,ʊ,6,0,6,0.0
+C3,substitute,v,b,44,35,9,0.7954545454545454
+C3,substitute,v,f,25,21,4,0.84
+C3,substitute,v,p,34,30,4,0.8823529411764706
+C3,substitute,v,r,1,1,0,1.0
+C3,substitute,v,s,1,1,0,1.0
+C3,substitute,v,v,1,1,0,1.0
+C3,substitute,v,w,5,3,2,0.6
+C3,substitute,w,g,1,1,0,1.0
+C3,substitute,w,h,1,1,0,1.0
+C3,substitute,w,j,1,0,1,0.0
+C3,substitute,w,w,1,1,0,1.0
+C3,substitute,z,d,2,2,0,1.0
+C3,substitute,z,dʒ,1,1,0,1.0
+C3,substitute,z,g,1,1,0,1.0
+C3,substitute,z,j,3,3,0,1.0
+C3,substitute,z,n,1,1,0,1.0
+C3,substitute,z,r,2,2,0,1.0
+C3,substitute,z,s,158,158,0,1.0
+C3,substitute,z,t,7,7,0,1.0
+C3,substitute,z,z,1,1,0,1.0
+C3,substitute,z,ʃ,1,1,0,1.0
+C3,substitute,z,ʒ,4,4,0,1.0
+C3,substitute,z,θ,4,4,0,1.0
+C3,substitute,æ,ej,19,9,10,0.47368421052631576
+C3,substitute,æ,i,1,0,1,0.0
+C3,substitute,æ,t,1,1,0,1.0
+C3,substitute,æ,æ,3,1,2,0.3333333333333333
+C3,substitute,æ,ɑ,20,7,13,0.35
+C3,substitute,æ,ə,3,2,1,0.6666666666666666
+C3,substitute,æ,ɛ,88,9,79,0.10227272727272728
+C3,substitute,æ,ɪ,1,0,1,0.0
+C3,substitute,ð,d,388,388,0,1.0
+C3,substitute,ð,j,1,1,0,1.0
+C3,substitute,ð,l,6,6,0,1.0
+C3,substitute,ð,n,1,1,0,1.0
+C3,substitute,ð,s,1,1,0,1.0
+C3,substitute,ð,t,6,6,0,1.0
+C3,substitute,ð,z,2,2,0,1.0
+C3,substitute,ð,θ,5,5,0,1.0
+C3,substitute,ŋ,k,1,1,0,1.0
+C3,substitute,ŋ,n,23,6,17,0.2608695652173913
+C3,substitute,ɑ,aw,3,0,3,0.0
+C3,substitute,ɑ,ej,1,0,1,0.0
+C3,substitute,ɑ,ow,7,6,1,0.8571428571428571
+C3,substitute,ɑ,æ,5,4,1,0.8
+C3,substitute,ɑ,ɑ,5,0,5,0.0
+C3,substitute,ɑ,ɔ,29,14,15,0.4827586206896552
+C3,substitute,ɑ,ə,22,10,12,0.45454545454545453
+C3,substitute,ɑ,ɛ,2,2,0,1.0
+C3,substitute,ɑ,ɪ,1,1,0,1.0
+C3,substitute,ɔ,ow,7,4,3,0.5714285714285714
+C3,substitute,ɔ,ɔ,11,0,11,0.0
+C3,substitute,ɔ,ɔj,1,0,1,0.0
+C3,substitute,ɔ,ə,21,2,19,0.09523809523809523
+C3,substitute,ɔ,ʊ,4,0,4,0.0
+C3,substitute,ɔj,ɑ,1,0,1,0.0
+C3,substitute,ɔj,ɔ,2,1,1,0.5
+C3,substitute,ə,aj,8,6,2,0.75
+C3,substitute,ə,aw,1,1,0,1.0
+C3,substitute,ə,d,1,1,0,1.0
+C3,substitute,ə,ej,11,11,0,1.0
+C3,substitute,ə,i,28,13,15,0.4642857142857143
+C3,substitute,ə,n,1,0,1,0.0
+C3,substitute,ə,ow,40,13,27,0.325
+C3,substitute,ə,r,3,2,1,0.6666666666666666
+C3,substitute,ə,s,1,0,1,0.0
+C3,substitute,ə,u,12,11,1,0.9166666666666666
+C3,substitute,ə,æ,8,7,1,0.875
+C3,substitute,ə,ɑ,52,25,27,0.4807692307692308
+C3,substitute,ə,ɔ,84,46,38,0.5476190476190477
+C3,substitute,ə,ə,265,165,100,0.6226415094339622
+C3,substitute,ə,ɛ,3,2,1,0.6666666666666666
+C3,substitute,ə,ɪ,21,6,15,0.2857142857142857
+C3,substitute,ə,ʊ,65,41,24,0.6307692307692307
+C3,substitute,ɛ,ej,13,6,7,0.46153846153846156
+C3,substitute,ɛ,i,4,4,0,1.0
+C3,substitute,ɛ,ow,1,1,0,1.0
+C3,substitute,ɛ,æ,20,6,14,0.3
+C3,substitute,ɛ,ɑ,1,1,0,1.0
+C3,substitute,ɛ,ə,7,5,2,0.7142857142857143
+C3,substitute,ɛ,ɛ,3,0,3,0.0
+C3,substitute,ɛ,ɪ,3,3,0,1.0
+C3,substitute,ɪ,aj,6,6,0,1.0
+C3,substitute,ɪ,ej,4,4,0,1.0
+C3,substitute,ɪ,i,181,85,96,0.4696132596685083
+C3,substitute,ɪ,æ,1,1,0,1.0
+C3,substitute,ɪ,ə,1,0,1,0.0
+C3,substitute,ɪ,ɛ,4,3,1,0.75
+C3,substitute,ɪ,ʊ,1,0,1,0.0
+C3,substitute,ʃ,h,1,0,1,0.0
+C3,substitute,ʃ,s,48,29,19,0.6041666666666666
+C3,substitute,ʃ,ʒ,1,0,1,0.0
+C3,substitute,ʊ,u,26,1,25,0.038461538461538464
+C3,substitute,ʊ,ɔ,3,1,2,0.3333333333333333
+C3,substitute,ʊ,ə,5,1,4,0.2
+C3,substitute,ʒ,s,8,8,0,1.0
+C3,substitute,ʒ,z,1,1,0,1.0
+C3,substitute,ʒ,ʃ,6,6,0,1.0
+C3,substitute,θ,d,7,7,0,1.0
+C3,substitute,θ,f,9,9,0,1.0
+C3,substitute,θ,p,1,1,0,1.0
+C3,substitute,θ,s,3,3,0,1.0
+C3,substitute,θ,t,39,39,0,1.0

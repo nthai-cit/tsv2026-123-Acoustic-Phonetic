@@ -1,0 +1,4 @@
+config,encoders,batch_size,warmup_excluded_utts,model_loading_excluded,cuda_sync_per_utt,total_params_M,ms_per_utt_mean,ms_per_utt_sd,ms_per_utt_median,ms_per_utt_p25,ms_per_utt_p75,sec_100utts,rtf,seq_peak_vram_mb,lolo24_s1_f1,lolo24_s2_bal
+C0 / C1 (CTC only),wav2vec2-eSpeak,1,3,True,True,315.84,32.93,8.86,35.81,26.78,37.1,3.293,0.0083,1363.3,49.08,56.53
+C1+SA (no WavLM),wav2vec2 + SA_US_Adult,1,3,True,True,631.34,65.74,17.78,71.7,53.65,74.16,6.574,0.0165,1393.2,49.66,64.46
+C3 (full w/ WavLM),wav2vec2 + SA_US_Adult + wavlm-large,1,3,True,True,946.79,103.38,26.6,110.95,84.09,116.54,10.338,0.026,1426.6,50.05,64.15

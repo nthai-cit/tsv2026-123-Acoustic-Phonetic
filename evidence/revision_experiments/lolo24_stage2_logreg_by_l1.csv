@@ -1,0 +1,13 @@
+scope,l1,gold_errors,oracle_accuracy,c3_gate_flagged,c3_gate_correct,c3_gate_accuracy,e2e_coverage
+all_target_phones,Arabic,2043,0.6133,1329,867,0.6524,0.4244
+all_target_phones,Chinese,3148,0.6353,1852,1276,0.689,0.4053
+all_target_phones,Hindi,3021,0.5525,1741,1105,0.6347,0.3658
+all_target_phones,Korean,1900,0.6926,1079,830,0.7692,0.4368
+all_target_phones,Spanish,3254,0.6942,1636,1247,0.7622,0.3832
+all_target_phones,Vietnamese,5061,0.5459,3552,2027,0.5707,0.4005
+consonants,Arabic,1325,0.6981,912,665,0.7292,0.5019
+consonants,Chinese,2232,0.6232,1533,1083,0.7065,0.4852
+consonants,Hindi,2252,0.5382,1380,912,0.6609,0.405
+consonants,Korean,1352,0.6893,980,773,0.7888,0.5717
+consonants,Spanish,2030,0.7187,1400,1115,0.7964,0.5493
+consonants,Vietnamese,3604,0.5366,2803,1575,0.5619,0.437

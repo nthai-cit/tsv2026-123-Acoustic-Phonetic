@@ -1,0 +1,142 @@
+{
+  "scope": "Fresh held-out predictions, historical full-corpus counts, and the separate historical feedback manifest",
+  "test_records": 122311,
+  "folds": 24,
+  "count_comparison": {
+    "tp": {
+      "historical": 11189,
+      "fresh": 11189,
+      "delta": 0
+    },
+    "fp": {
+      "historical": 15094,
+      "fresh": 15094,
+      "delta": 0
+    },
+    "fn": {
+      "historical": 7238,
+      "fresh": 7238,
+      "delta": 0
+    },
+    "tn": {
+      "historical": 88790,
+      "fresh": 88790,
+      "delta": 0
+    },
+    "fixed_gate_exact": {
+      "historical": 8234,
+      "fresh": 8238,
+      "delta": 4
+    },
+    "match_none": {
+      "historical": 85165,
+      "fresh": 85165,
+      "delta": 0
+    },
+    "match_cautious": {
+      "historical": 7543,
+      "fresh": 7346,
+      "delta": -197
+    },
+    "match_specific_fp": {
+      "historical": 11176,
+      "fresh": 11373,
+      "delta": 197
+    },
+    "err_none_missed": {
+      "historical": 6198,
+      "fresh": 6198,
+      "delta": 0
+    },
+    "err_cautious": {
+      "historical": 3044,
+      "fresh": 2895,
+      "delta": -149
+    },
+    "err_specific_correct": {
+      "historical": 7273,
+      "fresh": 7335,
+      "delta": 62
+    },
+    "err_specific_wrong": {
+      "historical": 1912,
+      "fresh": 1999,
+      "delta": 87
+    },
+    "total_specific_emitted": {
+      "historical": 20361,
+      "fresh": 20707,
+      "delta": 346
+    },
+    "articulatory_emitted": {
+      "historical": 15534,
+      "fresh": 15790,
+      "delta": 256
+    },
+    "deletion_emitted": {
+      "historical": 4827,
+      "fresh": 4917,
+      "delta": 90
+    },
+    "same_sym_specific_claims": {
+      "historical": 0,
+      "fresh": 0,
+      "delta": 0
+    },
+    "generic_err_specific_claims": {
+      "historical": 0,
+      "fresh": 0,
+      "delta": 0
+    },
+    "valid_specific_correct": {
+      "historical": 7273,
+      "fresh": 7335,
+      "delta": 62
+    }
+  },
+  "stage1_folds_matching_archived_confusion_counts": 24,
+  "stage1_folds_matching_archived_threshold": 24,
+  "p4b_folds_differing_from_archived_threshold_table": [
+    "ABA",
+    "HQTV",
+    "PNV"
+  ],
+  "fresh_percentages": {
+    "stage1_pooled_f1": 50.05144263028405,
+    "fixed_gate_exact_accuracy": 73.62588256323174,
+    "p4b_valid_precision": 35.422803882744965,
+    "p4b_valid_coverage": 39.80571986758561,
+    "p4b_valid_f1": 37.48658455562938
+  },
+  "fresh_with_archived_cutoffs": {
+    "match_none": 85165,
+    "match_cautious": 7544,
+    "match_specific_fp": 11175,
+    "err_none_missed": 6198,
+    "err_cautious": 3047,
+    "err_specific_correct": 7270,
+    "err_specific_wrong": 1912,
+    "total_specific_emitted": 20357,
+    "articulatory_emitted": 15535,
+    "deletion_emitted": 4822,
+    "same_sym_specific_claims": 0,
+    "generic_err_specific_claims": 0,
+    "valid_specific_correct": 7270,
+    "valid_precision_pct": 35.71253131600923
+  },
+  "historical_feedback_comparison": {
+    "rows": 120,
+    "stage1_scores_matching_4dp": 120,
+    "stage1_flags_matching": 120,
+    "stage1_thresholds_matching": 120,
+    "historical_stage1_flagged": 80,
+    "stage2_labels_matching_on_historical_flags": 80,
+    "routes_matching": 117,
+    "changed_route_item_ids": [
+      "AUDIT_041",
+      "AUDIT_042",
+      "AUDIT_068"
+    ]
+  },
+  "threshold_selection_evidence": "Grid membership verified; validation scores were not archived"
+}

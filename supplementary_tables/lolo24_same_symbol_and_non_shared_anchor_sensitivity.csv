@@ -1,0 +1,5 @@
+gate_id,subset,n_records,n_errors,s1_f1_pct,s1_mcc,s2_gated_n,s2_MLP-Bal_pct,s2_MLP-Unw_pct,s2_LR-Bal_pct,s2_LR-Unw_pct
+G_LOLO_primary,Full_LOLO24,122311,18427,50.05,0.4023,11189,64.15,73.06,65.71,73.59
+G_LOLO_primary,Exclude_SameSymbol_Errors_Only,120504,16620,49.28,0.4042,10369,64.2,74.44,66.3,74.67
+G_LOLO_primary,Exclude_SharedAnchor_ER_Only,115991,16609,49.92,0.407,9879,65.39,74.48,67.29,75.17
+G_LOLO_primary,Exclude_Both_SameSym_and_ER,114916,15534,49.93,0.414,9526,65.63,76.42,67.9,76.7

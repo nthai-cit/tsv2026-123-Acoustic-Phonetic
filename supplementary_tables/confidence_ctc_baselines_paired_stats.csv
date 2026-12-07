@@ -1,0 +1,7 @@
+comparison,mean_diff_pp,ci95_lo_pp,ci95_hi_pp,wilcoxon_p,spk_pos,l1_pos
+CTC-TargetPost (1-pi_t) - Raw CTC,1.42,0.63,2.21,0.00252,19/24,5/6
+C0 - CTC-TargetPost (1-pi_t),16.82,13.34,20.83,0.0,24/24,6/6
+C3 - CTC-TargetPost (1-pi_t),17.96,14.54,21.74,0.0,24/24,6/6
+CTC-Margin (max_other-pi_t) - Raw CTC,1.02,0.27,1.83,0.02913,18/24,5/6
+C0 - CTC-Margin (max_other-pi_t),17.23,13.82,21.21,0.0,24/24,6/6
+C3 - CTC-Margin (max_other-pi_t),18.36,15.03,22.05,0.0,24/24,6/6

@@ -1,0 +1,39 @@
+{
+  "bypassed_cautious": 20,
+  "flagged_cautious": 20,
+  "items": 120,
+  "l1_counts": {
+    "Chinese": 14,
+    "Korean": 26,
+    "Vietnamese": 80
+  },
+  "manifest_sha256": "0ebc13ed1d94543f2cba4639247a9b321b5185d74276255acdf33b9890a8d143",
+  "output_records": 480,
+  "payload_schema": "option-b-v2",
+  "reference_errors": 80,
+  "route_counts": {
+    "articulatory": 36,
+    "basic_deletion": 24,
+    "cautious_hint": 40,
+    "none": 20
+  },
+  "source_outputs_sha256": "4334b50b5bc67d32532a3c73c3d43fa0bec7a67ab48e257ef8ba6da420f900ce",
+  "speaker_counts": {
+    "HQTV": 22,
+    "PNV": 22,
+    "THV": 22,
+    "TLV": 14,
+    "TXHC": 14,
+    "YDCK": 14,
+    "YKWK": 12
+  },
+  "stratum_counts": {
+    "S1_correct_substitution": 20,
+    "S2_correct_deletion": 20,
+    "S3_wrong_or_guarded_error": 20,
+    "S4_stage1_fp_on_match": 20,
+    "S5_missed_or_borderline_error": 20,
+    "S6_true_negative_match": 20
+  },
+  "validated_payloads": 360
+}

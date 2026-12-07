@@ -1,0 +1,4 @@
+operation,n,human_median_ms,human_mean_ms,human_lt40ms_pct,mfa_median_ms,mfa_mean_ms,mfa_lt40ms_pct
+match,25125,90.0,105.4,4.24,90.0,105.7,4.35
+substitute,4265,90.0,99.7,7.48,90.0,98.9,8.35
+delete,1657,40.0,51.4,46.05,40.0,53.0,42.85

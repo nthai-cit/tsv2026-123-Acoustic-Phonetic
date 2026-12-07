@@ -1,0 +1,7 @@
+speaker_id,l1,sample_id,index,exp_norm,human_op,s1_score,fold_tf,s1_flagged,s2_lr_unw_label,s2_lr_unw_conf,p4b_tau,route_p0,route_p3,route_p4a,route_p4b
+ABA,Arabic,arctic_a0025,21,er),match,0.5852,0.6,0,r,0.5252,0.6,none,cautious_hint,cautious_hint,cautious_hint
+BWC,Chinese,arctic_a0434,29,d_,match,0.8919,0.6,1,<delete>,0.9438,0.4,basic_deletion,basic_deletion,basic_deletion,basic_deletion
+TXHC,Chinese,arctic_b0418,37,w`,match,0.67,0.75,0,<delete>,0.603,0.7,none,none,none,none
+TXHC,Chinese,arctic_b0488,38,v``,match,0.7774,0.75,1,<delete>,0.8686,0.7,basic_deletion,basic_deletion,basic_deletion,basic_deletion
+HJK,Korean,arctic_a0104,4,z_,match,0.846,0.7,1,<delete>,0.4689,0.5,basic_deletion,basic_deletion,cautious_hint,cautious_hint
+ERMS,Spanish,arctic_a0097,3,y_,match,0.8149,0.7,1,dʒ,0.9998,0.5,articulatory,articulatory,articulatory,articulatory

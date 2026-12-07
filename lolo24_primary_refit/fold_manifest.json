@@ -1,0 +1,1210 @@
+{
+  "status": "fresh targeted refit; not the historical per-record predictions",
+  "pipeline": "Protocol A / C3 MLP weighted Stage 1 / C3 LR-Unw Stage 2 / P4b",
+  "stage1": {
+    "epochs": 80,
+    "seed": 13,
+    "validation_f1_grid": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "rounding_decimals": 4
+  },
+  "stage2": {
+    "C": 1.0,
+    "max_iter": 2000,
+    "random_state": 17,
+    "solver": "lbfgs",
+    "class_weight": null
+  },
+  "p4b": {
+    "borderline_delta": 0.05,
+    "validation_selective_f1_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "rounding_decimals": 6
+  },
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "versions": {
+    "python": "3.11.0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.8.0",
+    "cuda": "13.0"
+  },
+  "details_sha256": "6615c36a1fcfd04534ade06ff47ece2eddf5936111307fbb91b59281007ff103",
+  "feature_cache_sha256": "0cfcfc4257c1de4dce3f5a6c964eec2b8fdea65661b5a6bb0851fbf02ce1e957",
+  "producer_sha256": "f521204aacb596b925cd81c6d13140ee6c8bea8607835fa6916dc7a5c5a04276",
+  "trainer_sha256": "22aa3302c57290b5ea52c99e1647cb28ccb227bdd141a470c1f32c1b1bdcd701",
+  "membership_encoding": "SHA-256 of compact UTF-8 JSON array of sorted [speaker_id,sample_id,target_index]",
+  "stage2_export_note": "All rows have an offline Stage 2 prediction; rows below the Stage 1 gate do not emit a Stage 2 diagnosis.",
+  "folds": [
+    {
+      "language": "Arabic",
+      "test_speaker": "ABA",
+      "validation_speaker": "SKA",
+      "training_speakers": [
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YDCK",
+        "YKWK"
+      ],
+      "stage1_training": {
+        "count": 102052,
+        "sorted_keys_sha256": "d967f0bfdaa19433de6007df0113d0e064964b8acb2821d97089866a634b89fb"
+      },
+      "stage2_training": {
+        "count": 16384,
+        "sorted_keys_sha256": "be05b9859a7afdc27a9570e62580eefda0fd4d59a394d6e2f631f75588c8dba7"
+      },
+      "validation": {
+        "count": 5069,
+        "sorted_keys_sha256": "08b8a798ea851d5ccc28790e270050fac485231ee424704c5b1fa34003205265"
+      },
+      "test": {
+        "count": 5062,
+        "sorted_keys_sha256": "d3bd1e3763ae3e19ef5c35ed9617bf4859f45e277a81ef6f316c1b8c7e85ba50"
+      },
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 221,
+      "test_file": "fold_ABA.csv.gz",
+      "test_sha256": "e4b5d4fbc9f18fb0eff9637bd1ca460b009a27dc3b8e92d006f449a8249c17a4"
+    },
+    {
+      "language": "Arabic",
+      "test_speaker": "SKA",
+      "validation_speaker": "ABA",
+      "training_speakers": [
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YDCK",
+        "YKWK"
+      ],
+      "stage1_training": {
+        "count": 102052,
+        "sorted_keys_sha256": "d967f0bfdaa19433de6007df0113d0e064964b8acb2821d97089866a634b89fb"
+      },
+      "stage2_training": {
+        "count": 16384,
+        "sorted_keys_sha256": "be05b9859a7afdc27a9570e62580eefda0fd4d59a394d6e2f631f75588c8dba7"
+      },
+      "validation": {
+        "count": 5062,
+        "sorted_keys_sha256": "d3bd1e3763ae3e19ef5c35ed9617bf4859f45e277a81ef6f316c1b8c7e85ba50"
+      },
+      "test": {
+        "count": 5069,
+        "sorted_keys_sha256": "08b8a798ea851d5ccc28790e270050fac485231ee424704c5b1fa34003205265"
+      },
+      "stage1_threshold": 0.55,
+      "p4b_threshold": 0.3,
+      "lr_iterations": 221,
+      "test_file": "fold_SKA.csv.gz",
+      "test_sha256": "5047e2ffd72b52eacd298c3a0c7f4ba0f73ed516f6ad7fa401ad3b1531691f66"
+    },
+    {
+      "language": "Arabic",
+      "test_speaker": "YBAA",
+      "validation_speaker": "ZHAA",
+      "training_speakers": [
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YDCK",
+        "YKWK"
+      ],
+      "stage1_training": {
+        "count": 102052,
+        "sorted_keys_sha256": "d967f0bfdaa19433de6007df0113d0e064964b8acb2821d97089866a634b89fb"
+      },
+      "stage2_training": {
+        "count": 16384,
+        "sorted_keys_sha256": "be05b9859a7afdc27a9570e62580eefda0fd4d59a394d6e2f631f75588c8dba7"
+      },
+      "validation": {
+        "count": 5069,
+        "sorted_keys_sha256": "8f6e0aaa6c9480faba0625c3da1d001bc8aaf7c376fed49db33305903a3ed304"
+      },
+      "test": {
+        "count": 5059,
+        "sorted_keys_sha256": "28019d3cb4339de318b2f84dff27ca6240dbd1e58ee141950b85d302eb594cc4"
+      },
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.7,
+      "lr_iterations": 221,
+      "test_file": "fold_YBAA.csv.gz",
+      "test_sha256": "8518c535cedc1d7858099a915510a6da3113d6103659a87469bdb7e826d35535"
+    },
+    {
+      "language": "Arabic",
+      "test_speaker": "ZHAA",
+      "validation_speaker": "YBAA",
+      "training_speakers": [
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YDCK",
+        "YKWK"
+      ],
+      "stage1_training": {
+        "count": 102052,
+        "sorted_keys_sha256": "d967f0bfdaa19433de6007df0113d0e064964b8acb2821d97089866a634b89fb"
+      },
+      "stage2_training": {
+        "count": 16384,
+        "sorted_keys_sha256": "be05b9859a7afdc27a9570e62580eefda0fd4d59a394d6e2f631f75588c8dba7"
+      },
+      "validation": {
+        "count": 5059,
+        "sorted_keys_sha256": "28019d3cb4339de318b2f84dff27ca6240dbd1e58ee141950b85d302eb594cc4"
+      },
+      "test": {
+        "count": 5069,
+        "sorted_keys_sha256": "8f6e0aaa6c9480faba0625c3da1d001bc8aaf7c376fed49db33305903a3ed304"
+      },
+      "stage1_threshold": 0.55,
+      "p4b_threshold": 0.6,
+      "lr_iterations": 221,
+      "test_file": "fold_ZHAA.csv.gz",
+      "test_sha256": "85d89741abc9e78a25c98c58e74a6f670510b55b7240f0fc8c128991ba88b3a5"
+    },
+    {
+      "language": "Chinese",
+      "test_speaker": "BWC",
+      "validation_speaker": "LXC",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "MBMPS",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102007,
+        "sorted_keys_sha256": "583d5b6629d647fb01b0952beca98a21f52c79a04341bde6bef1f41205fdc71a"
+      },
+      "stage2_training": {
+        "count": 15279,
+        "sorted_keys_sha256": "8253d0dfc34fd4fb6e1cd80776dd1ae87d5b46ff72ad857c4e70dd2e47bb5052"
+      },
+      "validation": {
+        "count": 5073,
+        "sorted_keys_sha256": "f37e809ef5fb01e2e17d78e7196a70f6f480b158e48d9f7b5b31dbf303ac4984"
+      },
+      "test": {
+        "count": 5078,
+        "sorted_keys_sha256": "73e425d53bd7b8013290d18ca97722830192980816ca3171e8d0950dd02d69fb"
+      },
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.4,
+      "lr_iterations": 259,
+      "test_file": "fold_BWC.csv.gz",
+      "test_sha256": "4bafe478b73c548566fc32872fcb9bc22d09654eedeffc9e1fd2fa0b19f62120"
+    },
+    {
+      "language": "Chinese",
+      "test_speaker": "LXC",
+      "validation_speaker": "BWC",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "MBMPS",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102007,
+        "sorted_keys_sha256": "583d5b6629d647fb01b0952beca98a21f52c79a04341bde6bef1f41205fdc71a"
+      },
+      "stage2_training": {
+        "count": 15279,
+        "sorted_keys_sha256": "8253d0dfc34fd4fb6e1cd80776dd1ae87d5b46ff72ad857c4e70dd2e47bb5052"
+      },
+      "validation": {
+        "count": 5078,
+        "sorted_keys_sha256": "73e425d53bd7b8013290d18ca97722830192980816ca3171e8d0950dd02d69fb"
+      },
+      "test": {
+        "count": 5073,
+        "sorted_keys_sha256": "f37e809ef5fb01e2e17d78e7196a70f6f480b158e48d9f7b5b31dbf303ac4984"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.6,
+      "lr_iterations": 259,
+      "test_file": "fold_LXC.csv.gz",
+      "test_sha256": "59b4e46bcddb6560221e4e8095c39a2106b962aace17c244c92a90dce0fd6edd"
+    },
+    {
+      "language": "Chinese",
+      "test_speaker": "TXHC",
+      "validation_speaker": "NCC",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "MBMPS",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102007,
+        "sorted_keys_sha256": "583d5b6629d647fb01b0952beca98a21f52c79a04341bde6bef1f41205fdc71a"
+      },
+      "stage2_training": {
+        "count": 15279,
+        "sorted_keys_sha256": "8253d0dfc34fd4fb6e1cd80776dd1ae87d5b46ff72ad857c4e70dd2e47bb5052"
+      },
+      "validation": {
+        "count": 5076,
+        "sorted_keys_sha256": "616d8731fd90f291aa1591f42cfb39da7380c153bdae748f392f53138e501d0f"
+      },
+      "test": {
+        "count": 5077,
+        "sorted_keys_sha256": "37304508d0f6875843942b10ecc0933e87cfa248bb9ea9fbbe42b2b06f4f1713"
+      },
+      "stage1_threshold": 0.75,
+      "p4b_threshold": 0.7,
+      "lr_iterations": 259,
+      "test_file": "fold_TXHC.csv.gz",
+      "test_sha256": "140b69b629f7bd886fc1c3e8b76e85f95c8a22d1943c866e21d8deab2feea673"
+    },
+    {
+      "language": "Chinese",
+      "test_speaker": "NCC",
+      "validation_speaker": "TXHC",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "MBMPS",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102007,
+        "sorted_keys_sha256": "583d5b6629d647fb01b0952beca98a21f52c79a04341bde6bef1f41205fdc71a"
+      },
+      "stage2_training": {
+        "count": 15279,
+        "sorted_keys_sha256": "8253d0dfc34fd4fb6e1cd80776dd1ae87d5b46ff72ad857c4e70dd2e47bb5052"
+      },
+      "validation": {
+        "count": 5077,
+        "sorted_keys_sha256": "37304508d0f6875843942b10ecc0933e87cfa248bb9ea9fbbe42b2b06f4f1713"
+      },
+      "test": {
+        "count": 5076,
+        "sorted_keys_sha256": "616d8731fd90f291aa1591f42cfb39da7380c153bdae748f392f53138e501d0f"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.3,
+      "lr_iterations": 259,
+      "test_file": "fold_NCC.csv.gz",
+      "test_sha256": "2697ad3949bbef0df4334aa07c8288200b7a55dbb2f72300f98d339e0fb87e9a"
+    },
+    {
+      "language": "Hindi",
+      "test_speaker": "ASI",
+      "validation_speaker": "SVBI",
+      "training_speakers": [
+        "ABA",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "SKA",
+        "THV",
+        "TLV",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102032,
+        "sorted_keys_sha256": "40f09405511060ec729dcf0325b1dd8e62771d38033b1fcf178856cff9f7d74d"
+      },
+      "stage2_training": {
+        "count": 15406,
+        "sorted_keys_sha256": "717507ec12dd06198cc22c163d83ca8d86376d5d0e7dea09806812c9e38c3f33"
+      },
+      "validation": {
+        "count": 5064,
+        "sorted_keys_sha256": "f162d6f6727c5d8d5349d860917fb842bf016872ca8d445f0800002082fc29a1"
+      },
+      "test": {
+        "count": 5067,
+        "sorted_keys_sha256": "1a90366bde51e22977d461d67bfc87d398092b1a6a9af766509416486403fba0"
+      },
+      "stage1_threshold": 0.5,
+      "p4b_threshold": 0.6,
+      "lr_iterations": 239,
+      "test_file": "fold_ASI.csv.gz",
+      "test_sha256": "1df2ff5172b45fbf6aa123074a1d7509dd804b8c0c4001a25ac4e52d573276c1"
+    },
+    {
+      "language": "Hindi",
+      "test_speaker": "SVBI",
+      "validation_speaker": "ASI",
+      "training_speakers": [
+        "ABA",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "SKA",
+        "THV",
+        "TLV",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102032,
+        "sorted_keys_sha256": "40f09405511060ec729dcf0325b1dd8e62771d38033b1fcf178856cff9f7d74d"
+      },
+      "stage2_training": {
+        "count": 15406,
+        "sorted_keys_sha256": "717507ec12dd06198cc22c163d83ca8d86376d5d0e7dea09806812c9e38c3f33"
+      },
+      "validation": {
+        "count": 5067,
+        "sorted_keys_sha256": "1a90366bde51e22977d461d67bfc87d398092b1a6a9af766509416486403fba0"
+      },
+      "test": {
+        "count": 5064,
+        "sorted_keys_sha256": "f162d6f6727c5d8d5349d860917fb842bf016872ca8d445f0800002082fc29a1"
+      },
+      "stage1_threshold": 0.5,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 239,
+      "test_file": "fold_SVBI.csv.gz",
+      "test_sha256": "125cb4a52dc15c45dc742496c7a9f9537a86b6c96973b74af0da190954aee778"
+    },
+    {
+      "language": "Hindi",
+      "test_speaker": "RRBI",
+      "validation_speaker": "TNI",
+      "training_speakers": [
+        "ABA",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "SKA",
+        "THV",
+        "TLV",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102032,
+        "sorted_keys_sha256": "40f09405511060ec729dcf0325b1dd8e62771d38033b1fcf178856cff9f7d74d"
+      },
+      "stage2_training": {
+        "count": 15406,
+        "sorted_keys_sha256": "717507ec12dd06198cc22c163d83ca8d86376d5d0e7dea09806812c9e38c3f33"
+      },
+      "validation": {
+        "count": 5066,
+        "sorted_keys_sha256": "eae6061095c1085517956675adbf251c32e67e8a135cfe85d63a029597f73220"
+      },
+      "test": {
+        "count": 5082,
+        "sorted_keys_sha256": "62669886ccabd031ec7956db6e10623d72140e864f025490c45e4c4ba404b5d7"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 239,
+      "test_file": "fold_RRBI.csv.gz",
+      "test_sha256": "525b4e8225cee50faced85ed644a091953133dfa84d42c958a9b5713e3b01c62"
+    },
+    {
+      "language": "Hindi",
+      "test_speaker": "TNI",
+      "validation_speaker": "RRBI",
+      "training_speakers": [
+        "ABA",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "SKA",
+        "THV",
+        "TLV",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102032,
+        "sorted_keys_sha256": "40f09405511060ec729dcf0325b1dd8e62771d38033b1fcf178856cff9f7d74d"
+      },
+      "stage2_training": {
+        "count": 15406,
+        "sorted_keys_sha256": "717507ec12dd06198cc22c163d83ca8d86376d5d0e7dea09806812c9e38c3f33"
+      },
+      "validation": {
+        "count": 5082,
+        "sorted_keys_sha256": "62669886ccabd031ec7956db6e10623d72140e864f025490c45e4c4ba404b5d7"
+      },
+      "test": {
+        "count": 5066,
+        "sorted_keys_sha256": "eae6061095c1085517956675adbf251c32e67e8a135cfe85d63a029597f73220"
+      },
+      "stage1_threshold": 0.55,
+      "p4b_threshold": 0.6,
+      "lr_iterations": 239,
+      "test_file": "fold_TNI.csv.gz",
+      "test_sha256": "5597c097b58ed8018956526fe75ec67e700e0a2026571f314a54308a0c19b9c2"
+    },
+    {
+      "language": "Korean",
+      "test_speaker": "HKK",
+      "validation_speaker": "HJK",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102078,
+        "sorted_keys_sha256": "d5ef2f775a735811fdcf70d6d99c6db54dcb0d9f4ce7ccaedf799059dd198a96"
+      },
+      "stage2_training": {
+        "count": 16527,
+        "sorted_keys_sha256": "05f8f45dd830502237a70b7b0a191629f73fc84f9ba540ff5263741e1dd29ee9"
+      },
+      "validation": {
+        "count": 5066,
+        "sorted_keys_sha256": "4e298d3c7bbd438b8446859ea0f3e131f6d29425bff6c1376930a12f40b30588"
+      },
+      "test": {
+        "count": 5059,
+        "sorted_keys_sha256": "08fcff517b2892a3b2faaadb3369493f74d4b0434f7671468740813c29fdd07b"
+      },
+      "stage1_threshold": 0.75,
+      "p4b_threshold": 0.7,
+      "lr_iterations": 256,
+      "test_file": "fold_HKK.csv.gz",
+      "test_sha256": "a3959bba200c2ddd3d1aaf29ccfeb56f1345a7835416b4b97162c5b53bdc306b"
+    },
+    {
+      "language": "Korean",
+      "test_speaker": "HJK",
+      "validation_speaker": "HKK",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102078,
+        "sorted_keys_sha256": "d5ef2f775a735811fdcf70d6d99c6db54dcb0d9f4ce7ccaedf799059dd198a96"
+      },
+      "stage2_training": {
+        "count": 16527,
+        "sorted_keys_sha256": "05f8f45dd830502237a70b7b0a191629f73fc84f9ba540ff5263741e1dd29ee9"
+      },
+      "validation": {
+        "count": 5059,
+        "sorted_keys_sha256": "08fcff517b2892a3b2faaadb3369493f74d4b0434f7671468740813c29fdd07b"
+      },
+      "test": {
+        "count": 5066,
+        "sorted_keys_sha256": "4e298d3c7bbd438b8446859ea0f3e131f6d29425bff6c1376930a12f40b30588"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 256,
+      "test_file": "fold_HJK.csv.gz",
+      "test_sha256": "617ed300b416487948389293248febc7bfecfd1cfcb758abb7d5ed3b3e264ff4"
+    },
+    {
+      "language": "Korean",
+      "test_speaker": "YKWK",
+      "validation_speaker": "YDCK",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102078,
+        "sorted_keys_sha256": "d5ef2f775a735811fdcf70d6d99c6db54dcb0d9f4ce7ccaedf799059dd198a96"
+      },
+      "stage2_training": {
+        "count": 16527,
+        "sorted_keys_sha256": "05f8f45dd830502237a70b7b0a191629f73fc84f9ba540ff5263741e1dd29ee9"
+      },
+      "validation": {
+        "count": 5061,
+        "sorted_keys_sha256": "bcbad74b15844d8f8c3eb4b7c02c5491a7da610568fd9499946a345f4fdbd4ec"
+      },
+      "test": {
+        "count": 5047,
+        "sorted_keys_sha256": "e92635738a0077f1ac56cd0a759c7f6c099c1473de4beec65a80bfee65325652"
+      },
+      "stage1_threshold": 0.75,
+      "p4b_threshold": 0.7,
+      "lr_iterations": 256,
+      "test_file": "fold_YKWK.csv.gz",
+      "test_sha256": "ccbdb6e964b3c87334c181c9d5d189354f13809bf892cb7804a3c1343048035c"
+    },
+    {
+      "language": "Korean",
+      "test_speaker": "YDCK",
+      "validation_speaker": "YKWK",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HQTV",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 102078,
+        "sorted_keys_sha256": "d5ef2f775a735811fdcf70d6d99c6db54dcb0d9f4ce7ccaedf799059dd198a96"
+      },
+      "stage2_training": {
+        "count": 16527,
+        "sorted_keys_sha256": "05f8f45dd830502237a70b7b0a191629f73fc84f9ba540ff5263741e1dd29ee9"
+      },
+      "validation": {
+        "count": 5047,
+        "sorted_keys_sha256": "e92635738a0077f1ac56cd0a759c7f6c099c1473de4beec65a80bfee65325652"
+      },
+      "test": {
+        "count": 5061,
+        "sorted_keys_sha256": "bcbad74b15844d8f8c3eb4b7c02c5491a7da610568fd9499946a345f4fdbd4ec"
+      },
+      "stage1_threshold": 0.65,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 256,
+      "test_file": "fold_YDCK.csv.gz",
+      "test_sha256": "98603180f0710b9234ca920232f6d978edc1c3959089e6d3efd2c206dc23605f"
+    },
+    {
+      "language": "Spanish",
+      "test_speaker": "EBVS",
+      "validation_speaker": "MBMPS",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "NCC",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101721,
+        "sorted_keys_sha256": "2ffba8348219ad2ebb42db118f8429238f1e972f773420ab56b516e2ac8998b6"
+      },
+      "stage2_training": {
+        "count": 15173,
+        "sorted_keys_sha256": "c115e7605bfafa36c3410f123433e51caa6e52e2d44e6e3b8f2618d03655add8"
+      },
+      "validation": {
+        "count": 5147,
+        "sorted_keys_sha256": "e773a9ed264d34c930e1fcd1b2728835767f0bf17c693fc6028a651cb3b371c7"
+      },
+      "test": {
+        "count": 5141,
+        "sorted_keys_sha256": "0bce5e89320617ec283db8894271dd4fad866079d2ecc7bac3f7666fa3bc7996"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.6,
+      "lr_iterations": 229,
+      "test_file": "fold_EBVS.csv.gz",
+      "test_sha256": "950dee4823dcc097c400cf751f8c1eeee7261ab870b667df3f907fca09d836c9"
+    },
+    {
+      "language": "Spanish",
+      "test_speaker": "MBMPS",
+      "validation_speaker": "EBVS",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "NCC",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101721,
+        "sorted_keys_sha256": "2ffba8348219ad2ebb42db118f8429238f1e972f773420ab56b516e2ac8998b6"
+      },
+      "stage2_training": {
+        "count": 15173,
+        "sorted_keys_sha256": "c115e7605bfafa36c3410f123433e51caa6e52e2d44e6e3b8f2618d03655add8"
+      },
+      "validation": {
+        "count": 5141,
+        "sorted_keys_sha256": "0bce5e89320617ec283db8894271dd4fad866079d2ecc7bac3f7666fa3bc7996"
+      },
+      "test": {
+        "count": 5147,
+        "sorted_keys_sha256": "e773a9ed264d34c930e1fcd1b2728835767f0bf17c693fc6028a651cb3b371c7"
+      },
+      "stage1_threshold": 0.65,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 229,
+      "test_file": "fold_MBMPS.csv.gz",
+      "test_sha256": "10b6e9f9f0f9562b6a1a8443d356f9cfab615397ebae708ba46ce56c7ba2a660"
+    },
+    {
+      "language": "Spanish",
+      "test_speaker": "ERMS",
+      "validation_speaker": "NJS",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "NCC",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101721,
+        "sorted_keys_sha256": "2ffba8348219ad2ebb42db118f8429238f1e972f773420ab56b516e2ac8998b6"
+      },
+      "stage2_training": {
+        "count": 15173,
+        "sorted_keys_sha256": "c115e7605bfafa36c3410f123433e51caa6e52e2d44e6e3b8f2618d03655add8"
+      },
+      "validation": {
+        "count": 5151,
+        "sorted_keys_sha256": "9c8f631eff41c02a42505d646e165e84f3caba6a45f5081d7e77215a0b817306"
+      },
+      "test": {
+        "count": 5151,
+        "sorted_keys_sha256": "277dc8925958acaa770e19059d93a198093ab936761511f0c7c67e2ec00ebde5"
+      },
+      "stage1_threshold": 0.7,
+      "p4b_threshold": 0.5,
+      "lr_iterations": 229,
+      "test_file": "fold_ERMS.csv.gz",
+      "test_sha256": "5aecc39ef43219d7caf119c6f8729e6dd276ef3cade2fc952bf75cff9f13ed34"
+    },
+    {
+      "language": "Spanish",
+      "test_speaker": "NJS",
+      "validation_speaker": "ERMS",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "HJK",
+        "HKK",
+        "HQTV",
+        "LXC",
+        "NCC",
+        "PNV",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "THV",
+        "TLV",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101721,
+        "sorted_keys_sha256": "2ffba8348219ad2ebb42db118f8429238f1e972f773420ab56b516e2ac8998b6"
+      },
+      "stage2_training": {
+        "count": 15173,
+        "sorted_keys_sha256": "c115e7605bfafa36c3410f123433e51caa6e52e2d44e6e3b8f2618d03655add8"
+      },
+      "validation": {
+        "count": 5151,
+        "sorted_keys_sha256": "277dc8925958acaa770e19059d93a198093ab936761511f0c7c67e2ec00ebde5"
+      },
+      "test": {
+        "count": 5151,
+        "sorted_keys_sha256": "9c8f631eff41c02a42505d646e165e84f3caba6a45f5081d7e77215a0b817306"
+      },
+      "stage1_threshold": 0.65,
+      "p4b_threshold": 0.7,
+      "lr_iterations": 229,
+      "test_file": "fold_NJS.csv.gz",
+      "test_sha256": "c5a7355e8c3bcf85d38ea68a0d7739fc330dabec5ed782d14abb573fdb78a7dd"
+    },
+    {
+      "language": "Vietnamese",
+      "test_speaker": "TLV",
+      "validation_speaker": "THV",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101665,
+        "sorted_keys_sha256": "d1638e939ae3d40f758ffebec540b08faf15dc1fd361d78e0d21684b0597e0e7"
+      },
+      "stage2_training": {
+        "count": 13366,
+        "sorted_keys_sha256": "5c59218b66b8bd2619c5adae0a08c17e9020af326ef9c141470b937ef8fbcfa2"
+      },
+      "validation": {
+        "count": 5164,
+        "sorted_keys_sha256": "f707f54ecd607d54f8d37c66b5ff9a38bfef5674878fcdc9e91020347e43f6e4"
+      },
+      "test": {
+        "count": 5161,
+        "sorted_keys_sha256": "04205b8c2610673c283635918f9b07b0f60df86eeb31ecbb9ed7f5b7be496ab5"
+      },
+      "stage1_threshold": 0.55,
+      "p4b_threshold": 0.4,
+      "lr_iterations": 248,
+      "test_file": "fold_TLV.csv.gz",
+      "test_sha256": "3490c41c650c7ae97ce6fe94f00816b1f48201878640aec727d6fcce322a8400"
+    },
+    {
+      "language": "Vietnamese",
+      "test_speaker": "THV",
+      "validation_speaker": "TLV",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101665,
+        "sorted_keys_sha256": "d1638e939ae3d40f758ffebec540b08faf15dc1fd361d78e0d21684b0597e0e7"
+      },
+      "stage2_training": {
+        "count": 13366,
+        "sorted_keys_sha256": "5c59218b66b8bd2619c5adae0a08c17e9020af326ef9c141470b937ef8fbcfa2"
+      },
+      "validation": {
+        "count": 5161,
+        "sorted_keys_sha256": "04205b8c2610673c283635918f9b07b0f60df86eeb31ecbb9ed7f5b7be496ab5"
+      },
+      "test": {
+        "count": 5164,
+        "sorted_keys_sha256": "f707f54ecd607d54f8d37c66b5ff9a38bfef5674878fcdc9e91020347e43f6e4"
+      },
+      "stage1_threshold": 0.65,
+      "p4b_threshold": 0.3,
+      "lr_iterations": 248,
+      "test_file": "fold_THV.csv.gz",
+      "test_sha256": "bb2b57811ea80184417612be7551ff59d964e6db2715ad7a091799695993c5e9"
+    },
+    {
+      "language": "Vietnamese",
+      "test_speaker": "HQTV",
+      "validation_speaker": "PNV",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101665,
+        "sorted_keys_sha256": "d1638e939ae3d40f758ffebec540b08faf15dc1fd361d78e0d21684b0597e0e7"
+      },
+      "stage2_training": {
+        "count": 13366,
+        "sorted_keys_sha256": "5c59218b66b8bd2619c5adae0a08c17e9020af326ef9c141470b937ef8fbcfa2"
+      },
+      "validation": {
+        "count": 5159,
+        "sorted_keys_sha256": "ca3fe3bd823b5fee73bcceb6ff09c9bab0687fcac9867ba5d2f15c6599a73ec9"
+      },
+      "test": {
+        "count": 5162,
+        "sorted_keys_sha256": "f8176eba81183af158a0f765942247b778ae2cc961a4f67ebc878d990ef5f3ce"
+      },
+      "stage1_threshold": 0.5,
+      "p4b_threshold": 0.3,
+      "lr_iterations": 248,
+      "test_file": "fold_HQTV.csv.gz",
+      "test_sha256": "f319408d6fce9cfcd71b57fab8125ced6a481f9d5f6dddc85c62c80e95c15969"
+    },
+    {
+      "language": "Vietnamese",
+      "test_speaker": "PNV",
+      "validation_speaker": "HQTV",
+      "training_speakers": [
+        "ABA",
+        "ASI",
+        "BWC",
+        "EBVS",
+        "ERMS",
+        "HJK",
+        "HKK",
+        "LXC",
+        "MBMPS",
+        "NCC",
+        "NJS",
+        "RRBI",
+        "SKA",
+        "SVBI",
+        "TNI",
+        "TXHC",
+        "YBAA",
+        "YDCK",
+        "YKWK",
+        "ZHAA"
+      ],
+      "stage1_training": {
+        "count": 101665,
+        "sorted_keys_sha256": "d1638e939ae3d40f758ffebec540b08faf15dc1fd361d78e0d21684b0597e0e7"
+      },
+      "stage2_training": {
+        "count": 13366,
+        "sorted_keys_sha256": "5c59218b66b8bd2619c5adae0a08c17e9020af326ef9c141470b937ef8fbcfa2"
+      },
+      "validation": {
+        "count": 5162,
+        "sorted_keys_sha256": "f8176eba81183af158a0f765942247b778ae2cc961a4f67ebc878d990ef5f3ce"
+      },
+      "test": {
+        "count": 5159,
+        "sorted_keys_sha256": "ca3fe3bd823b5fee73bcceb6ff09c9bab0687fcac9867ba5d2f15c6599a73ec9"
+      },
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.3,
+      "lr_iterations": 248,
+      "test_file": "fold_PNV.csv.gz",
+      "test_sha256": "60b39bd69f2b4952c3628db8c60df6d85e75839d506fbe3bce3346ed5a105bd8"
+    }
+  ]
+}

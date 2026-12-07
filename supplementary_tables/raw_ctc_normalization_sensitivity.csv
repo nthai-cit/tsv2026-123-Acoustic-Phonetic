@@ -1,0 +1,5 @@
+population,decision,n,tp,fp,fn,tn,error_f1_pct,false_accept_pct,false_reject_pct,changed_reference_error_flags_removed,changed_reference_match_flags_removed,changed_reference_error_flags_added,changed_reference_match_flags_added
+LOLO-24,archived_operation,122311,7805,24679,10622,79205,30.6614,57.6437,23.7563,186,174,0,0
+LOLO-24,normalized_label_comparison,122311,7619,24505,10808,79379,30.1438,58.6531,23.5888,186,174,0,0
+Viet-4,archived_operation,20646,2724,3609,2337,11976,47.8146,46.1766,23.1569,60,16,0,0
+Viet-4,normalized_label_comparison,20646,2664,3593,2397,11992,47.0755,47.3622,23.0542,60,16,0,0

@@ -1,0 +1,3 @@
+comparison,model_a_pooled_f1,model_b_pooled_f1,pooled_diff_pp,pooled_boot_ci95_lo,pooled_boot_ci95_hi,spk_mean_diff_pp,spk_ci95_lo,spk_ci95_hi,wilcoxon_p,spk_pos,l1_pos
+diag-F1: 2S_LR_Unw - SS_LR_Unw,42.69,41.54,1.15,-0.09,2.45,0.74,-0.21,1.81,0.31651,14/24,4/6
+det-F1:  2S_LR_Unw - SS_LR_Unw,41.43,41.23,0.2,-1.13,1.49,0.69,-0.1,1.46,0.06465,15/24,5/6

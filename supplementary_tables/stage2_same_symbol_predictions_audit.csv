@@ -1,0 +1,9 @@
+gate_id,scope,stage2_model,all_flagged_n,pred_eq_target_all_n,pred_eq_target_all_pct,pred_generic_err_all_n,pred_generic_err_all_pct,true_err_flagged_n,pred_eq_target_err_n,pred_eq_target_err_pct,pred_generic_err_err_n,pred_eq_target_truly_same_sym_n
+G_LOLO_primary,LOLO-24_G_LOLO_primary,MLP-Bal,26283,3177,12.09,119,0.45,11189,1222,10.92,44,521
+G_LOLO_primary,LOLO-24_G_LOLO_primary,MLP-Unw,26283,2285,8.69,28,0.11,11189,824,7.36,11,456
+G_LOLO_primary,LOLO-24_G_LOLO_primary,LR-Bal,26283,2683,10.21,261,0.99,11189,962,8.6,84,477
+G_LOLO_primary,LOLO-24_G_LOLO_primary,LR-Unw,26283,2270,8.64,40,0.15,11189,813,7.27,17,491
+G_LOLO_primary,Viet-4_G_LOLO_primary,MLP-Bal,6370,748,11.74,34,0.53,3552,441,12.42,24,127
+G_LOLO_primary,Viet-4_G_LOLO_primary,MLP-Unw,6370,554,8.7,17,0.27,3552,321,9.04,11,144
+G_LOLO_primary,Viet-4_G_LOLO_primary,LR-Bal,6370,618,9.7,64,1.0,3552,336,9.46,35,117
+G_LOLO_primary,Viet-4_G_LOLO_primary,LR-Unw,6370,505,7.93,17,0.27,3552,286,8.05,12,138

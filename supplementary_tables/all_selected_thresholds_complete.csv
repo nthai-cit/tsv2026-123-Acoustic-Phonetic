@@ -1,0 +1,1117 @@
+protocol,model,objective,search_range,step_size,tie_breaking,l1,test_speaker,val_source,threshold
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.55
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.65
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.5
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.65
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.7
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.6
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.55
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.7
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.6
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.4
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.65
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.55
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.7
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.7
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.6
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.8
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.75
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.75
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.4
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.6
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.35
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.45
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.35
+LOLO-24-A,Canonical-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.35
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.55
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,Acoustic-CTC-only,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,Acoustic-Full-TF,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,nested_5fold_source_L1_OOF,0.6
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,nested_5fold_source_L1_OOF,0.7
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,nested_5fold_source_L1_OOF,0.7
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,nested_5fold_source_L1_OOF,0.7
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_F1_std,Global_F1_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-B-ZS,C3_Global_MCC_std,Global_MCC_std,"[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,nested_5fold_source_L1_OOF,0.7
+LOLO-24-B-ZS,C3_Global_F1_wide,Global_F1_wide,"[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,nested_5fold_source_L1_OOF,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.8
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.8
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.7
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.8
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.85
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.6
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.7
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,2S: C3-MLP + LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ABA,SKA,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,ASI,SVBI,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,BWC,LXC,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,EBVS,MBMPS,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,ERMS,NJS,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HJK,HKK,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HKK,HJK,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,HQTV,PNV,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,LXC,BWC,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,MBMPS,EBVS,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,NCC,TXHC,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,NJS,ERMS,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,PNV,HQTV,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,RRBI,TNI,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,SKA,ABA,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,SVBI,ASI,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,THV,TLV,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,TLV,THV,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,TNI,RRBI,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,TXHC,NCC,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,YBAA,ZHAA,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YDCK,YKWK,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YKWK,YDCK,
+LOLO-24-A,SS-MLP-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ZHAA,YBAA,
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.2
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.35
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.3
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.4
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.4
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.25
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.2
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.25
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.35
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.25
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.2
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.2
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.35
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.35
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.25
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.4
+LOLO-24-A,SS-MLP-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.2
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.25
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.25
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.35
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.45
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.35
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.3
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.3
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.3
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.25
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.2
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.2
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.15
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.2
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.35
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.4
+LOLO-24-A,SS-MLP-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.25
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ABA,SKA,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,ASI,SVBI,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,BWC,LXC,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,EBVS,MBMPS,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,ERMS,NJS,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HJK,HKK,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HKK,HJK,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,HQTV,PNV,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,LXC,BWC,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,MBMPS,EBVS,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,NCC,TXHC,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,NJS,ERMS,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,PNV,HQTV,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,RRBI,TNI,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,SKA,ABA,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,SVBI,ASI,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,THV,TLV,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,TLV,THV,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,TNI,RRBI,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,TXHC,NCC,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,YBAA,ZHAA,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YDCK,YKWK,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YKWK,YDCK,
+LOLO-24-A,SS-MLP-SqrtW,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ZHAA,YBAA,
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.9
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.65
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.9
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.9
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.65
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.9
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.75
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.7
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.9
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.8
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.85
+LOLO-24-A,SS-MLP-SqrtW,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.7
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ABA,SKA,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,ASI,SVBI,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,BWC,LXC,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,EBVS,MBMPS,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,ERMS,NJS,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HJK,HKK,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HKK,HJK,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,HQTV,PNV,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,LXC,BWC,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,MBMPS,EBVS,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,NCC,TXHC,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,NJS,ERMS,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,PNV,HQTV,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,RRBI,TNI,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,SKA,ABA,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,SVBI,ASI,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,THV,TLV,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,TLV,THV,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,TNI,RRBI,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,TXHC,NCC,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,YBAA,ZHAA,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YDCK,YKWK,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YKWK,YDCK,
+LOLO-24-A,SS-LogReg-Bal,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ZHAA,YBAA,
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.95
+LOLO-24-A,SS-LogReg-Bal,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.95
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ABA,SKA,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,ASI,SVBI,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,BWC,LXC,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,EBVS,MBMPS,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,ERMS,NJS,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HJK,HKK,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,HKK,HJK,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,HQTV,PNV,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,LXC,BWC,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,MBMPS,EBVS,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,NCC,TXHC,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Spanish,NJS,ERMS,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,PNV,HQTV,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,RRBI,TNI,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,SKA,ABA,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,SVBI,ASI,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,THV,TLV,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Vietnamese,TLV,THV,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Hindi,TNI,RRBI,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Chinese,TXHC,NCC,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,YBAA,ZHAA,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YDCK,YKWK,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Korean,YKWK,YDCK,
+LOLO-24-A,SS-LogReg-Unw,native_argmax,none (argmax),n/a,argmax_first_class,Arabic,ZHAA,YBAA,
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.35
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.4
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.4
+LOLO-24-A,SS-LogReg-Unw,"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.4
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.35
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.4
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.2
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.35
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.15
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.25
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.3
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.35
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.4
+LOLO-24-A,SS-LogReg-Unw,"val_diag_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.2
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.65
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.6
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.65
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.7
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.65
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.5
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.65
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.7
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.55
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.7
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.55
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.2
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.3
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.2
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.7
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.6
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.6
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.65
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.2
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.25
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.4
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.3
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.55
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.65
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.6
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.6
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.5
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.5
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.55
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.45
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.4
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.7
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.15
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.15
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.3
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.2
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.75
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.75
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.8
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.45
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.3
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.4
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.3
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.65
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.6
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.65
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.75
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.65
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.7
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.65
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.65
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.7
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.65
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.7
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.35
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.2
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.35
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.35
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.55
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.45
+LOLO-24-A,C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,C2,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+LOLO-24-A,LogReg-C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.15
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.2
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.15
+LOLO-24-A,MLP-Unweighted-C3,"val_det_f1_[0.10,0.80]","[0.10, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.15
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.6
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.75
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.8
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.75
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.55
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.75
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.6
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.6
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.85
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.55
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.05
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.65
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+LOLO-24_ConfCTC_A,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.2
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.25
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.1
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.05
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,-0.25
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.15
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.15
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.1
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.4
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,-0.9
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,-0.95
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.05
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.05
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,-0.5
+LOLO-24_ConfCTC_A,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.1
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,20_source_spks,0.6
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,20_source_spks,0.55
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,20_source_spks,0.55
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,20_source_spks,0.55
+LOLO-24_ConfCTC_B_ZS,CTC-TargetPost (1-pi_t),"val_det_f1_[0.05,0.95]","[0.05, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,20_source_spks,0.55
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ABA,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,SKA,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,YBAA,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Arabic,ZHAA,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,BWC,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,LXC,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Chinese,NCC,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,ASI,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,SVBI,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,RRBI,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Hindi,TNI,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HKK,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,HJK,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,EBVS,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,MBMPS,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,ERMS,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Spanish,NJS,20_source_spks,0.05
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,20_source_spks,-0.95
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,20_source_spks,-0.95
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,20_source_spks,-0.95
+LOLO-24_ConfCTC_B_ZS,CTC-Margin (max_other-pi_t),"val_det_f1_[-0.95,0.95]","[-0.95, 0.95]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,20_source_spks,-0.95
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.75
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.7
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_Human | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.75
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.6
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_RawMFA -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C3,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C0,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.55
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.75
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.8
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.5
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.7
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.6
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Chinese,TXHC,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.65
+RawMFA-7spk-LOSO,Train_Human -> Test_RawMFA | C1+SA,"val_det_f1_[0.20,0.80]","[0.20, 0.80]",0.05,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.65
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,ABA,SKA,0.60
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.30
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,SKA,ABA,0.60
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.70
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,YBAA,ZHAA,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Arabic,ZHAA,YBAA,0.60
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.40
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,BWC,LXC,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,LXC,BWC,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.70
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,TXHC,NCC,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.30
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Chinese,NCC,TXHC,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,ASI,SVBI,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,SVBI,ASI,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,RRBI,TNI,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Hindi,TNI,RRBI,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.70
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,HKK,HJK,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,HJK,HKK,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.70
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,YKWK,YDCK,0.40
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Korean,YDCK,YKWK,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.60
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,EBVS,MBMPS,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,MBMPS,EBVS,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,ERMS,NJS,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.70
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Spanish,NJS,ERMS,0.50
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.40
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,TLV,THV,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.30
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,THV,TLV,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.40
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,HQTV,PNV,0.30
+LOLO-24_Routing_P4b,P4b_S2_LR-Unw,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.50
+LOLO-24_Routing_P4b,P4b_S2_MLP-Bal,"val_selective_spec_f1_[0.30,0.70]","[0.30, 0.70]",0.10,strict_gt_lowest_threshold_wins,Vietnamese,PNV,HQTV,0.30

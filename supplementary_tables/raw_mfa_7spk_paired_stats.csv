@@ -1,0 +1,12 @@
+comparison,metric,mean_diff_pp,ci95_lo_pp,ci95_hi_pp,wilcoxon_p,speakers_positive,exploratory_family,holm_adjusted_p
+RawMFA_vs_Human_C3_S1_F1,s1_f1_pct,-0.15,-1.12,0.85,0.7188,3/7,MFA_Regime_4contrasts,0.7188
+RawMFA_vs_Human_C3_Orac_LR_Unw,orac_lr_unw_pct,-0.89,-1.46,-0.37,0.0312,1/7,MFA_Regime_4contrasts,0.1248
+RawMFA_vs_Human_C3_CommonGate_GH_LR_Unw,gh_gate_lr_unw_pct,-1.41,-2.32,-0.52,0.0625,1/7,MFA_Regime_4contrasts,0.1407
+RawMFA_vs_Human_C3_E2E_F1_diag_LR_Unw,e2e_f1_diag_lr_unw_pct,-0.93,-1.67,-0.22,0.0469,1/7,MFA_Regime_4contrasts,0.1407
+RawMFA_C1_vs_C0_S1_F1,s1_f1_pct,0.7,0.15,1.25,0.0469,6/7,MFA_Ablation_7contrasts,0.1407
+RawMFA_C1_vs_C0_Orac_MLP_Bal,orac_mlp_bal_pct,5.41,3.68,7.03,0.0156,7/7,MFA_Ablation_7contrasts,0.1092
+RawMFA_C1_vs_C0_Orac_LR_Bal,orac_lr_bal_pct,4.68,3.8,5.51,0.0156,7/7,MFA_Ablation_7contrasts,0.1092
+RawMFA_C1_vs_C0_Orac_LR_Unw,orac_lr_unw_pct,1.42,0.36,2.48,0.0469,6/7,MFA_Ablation_7contrasts,0.1407
+RawMFA_C1SA_vs_C1_Orac_MLP_Bal,orac_mlp_bal_pct,1.93,-0.16,3.66,0.1562,5/7,MFA_Ablation_7contrasts,0.1562
+RawMFA_C1SA_vs_C1_Orac_LR_Bal,orac_lr_bal_pct,1.99,1.02,2.98,0.0156,7/7,MFA_Ablation_7contrasts,0.1092
+RawMFA_C1SA_vs_C1_S1_F1,s1_f1_pct,0.86,0.48,1.32,0.0156,7/7,MFA_Ablation_7contrasts,0.1092

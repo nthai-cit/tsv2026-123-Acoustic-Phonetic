@@ -1,0 +1,41 @@
+hypothesis_family,status,metric,contrast,point_diff_pp,ci95_24spk_pp,ci95_6l1_pp,spk_wins,l1_wins,nominal_wilcoxon_p,holm_adjusted_p
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus Raw CTC,19.39,"[16.62, 22.32]","[15.06, 24.44]",24/24,6/6,0.0,1e-06
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus C0,0.97,"[0.09, 1.84]","[0.39, 1.86]",17/24,6/6,0.012605,0.014378
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus C1,0.74,"[0.28, 1.25]","[0.43, 1.16]",19/24,6/6,0.001093,0.004371
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus C2,0.62,"[0.13, 1.15]","[0.38, 0.96]",19/24,6/6,0.002516,0.007549
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus C1+SA,0.39,"[-0.13, 0.89]","[0.05, 0.85]",16/24,5/6,0.007189,0.014378
+Family_1_Confirmatory_S1_Ablations,Confirmatory,Stage 1 Pooled F1,C3 minus LogReg-C3,2.96,"[2.06, 3.91]","[2.22, 3.8]",22/24,6/6,1e-06,6e-06
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,LogReg-C3 minus Raw CTC,47.74,"[43.04, 53.35]","[41.49, 56.74]",24/24,6/6,0.0,1e-06
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,LogReg-C3 minus Target-Prior,9.93,"[6.81, 13.18]","[5.48, 14.17]",21/24,6/6,1e-05,6.3e-05
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,LogReg-C3 minus C3,1.56,"[0.33, 2.71]","[0.14, 2.73]",15/24,4/6,0.051588,0.103176
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,LogReg-C3 minus C1+SA,1.25,"[0.39, 2.14]","[0.74, 1.65]",17/24,6/6,0.030853,0.092558
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,C3 minus Raw CTC,46.19,"[41.22, 52.21]","[39.78, 55.59]",24/24,6/6,0.0,1e-06
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,C3 minus Target-Prior,8.37,"[5.42, 11.64]","[4.69, 12.9]",20/24,6/6,0.000162,0.000811
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,C3 minus C0,7.62,"[5.89, 9.08]","[5.41, 9.44]",21/24,6/6,2e-06,1.2e-05
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,C1+SA minus C1,1.81,"[1.26, 2.33]","[1.26, 2.2]",21/24,6/6,0.000418,0.001674
+Family_2_Confirmatory_S2_Ablations,Confirmatory,Stage 2 Fixed-Gate Acc.,C3 minus C1+SA,-0.3,"[-1.06, 0.52]","[-1.12, 0.7]",11/24,3/6,0.737954,0.737954
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),C3 minus Canonical-only,7.494,"[5.278, 9.708]",not_applicable,21/24,,0.00015,0.0006
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),C3 minus Acoustic-CTC-only,8.958,"[7.276, 10.677]",not_applicable,24/24,,0.0,0.0
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),C3 minus Acoustic-Full-TF,4.055,"[3.281, 4.876]",not_applicable,24/24,,0.0,0.0
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),C0 minus Canonical-only,6.525,"[4.265, 8.759]",not_applicable,20/24,,0.000205,0.000615
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),C0 minus Acoustic-CTC-only,7.989,"[6.682, 9.372]",not_applicable,24/24,,0.0,0.0
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),Acoustic-CTC-only minus Canonical-only,-1.464,"[-3.396, 0.621]",not_applicable,10/24,,0.187501,0.187501
+Family_3_Exploratory_Target_vs_TargetFree,Exploratory,Stage 1 Pooled F1 (all_target_phones),Acoustic-Full-TF minus Canonical-only,3.439,"[1.41, 5.337]",not_applicable,16/24,,0.022932,0.045864
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+LogReg minus SS-MLP-Unw_val_s1f1,1.48,"[-0.28, 3.47]",not_applicable,15/24,,0.060427,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+LogReg minus SS-MLP-Unw_val_f1diag,1.14,"[-0.7, 3.26]",not_applicable,14/24,,0.159985,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+LogReg minus SS-MLP-SqrtW_val_s1f1,-2.47,"[-3.49, -1.25]",not_applicable,7/24,,0.061272,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+LogReg minus SS-LogReg-Unw_val_s1f1,-4.87,"[-6.12, -3.45]",not_applicable,3/24,,4.4e-05,0.000616
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+LogReg minus SS-LogReg-Bal_val_s1f1,8.99,"[7.43, 10.79]",not_applicable,24/24,,0.0,0.0
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+C3MLP minus SS-MLP-Unw_val_s1f1,0.7,"[-1.49, 2.98]",not_applicable,14/24,,0.188728,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+C3MLP minus SS-MLP-SqrtW_val_s1f1,-3.25,"[-4.52, -1.83]",not_applicable,7/24,,0.019875,0.159
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag_pct,TwoStage-C3MLP+C3MLP minus SS-LogReg-Unw_val_s1f1,-5.65,"[-7.24, -3.89]",not_applicable,3/24,,0.000228,0.002736
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,c3_gate_acc,TwoStage-C3MLP+LogRegUnw minus SS-LogReg-Unw_val_s1f1,0.45,"[0.1, 0.81]",not_applicable,13/24,,0.106044,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,c3_gate_acc,TwoStage-C3MLP+MLPUnw minus SS-MLP-Unw_val_s1f1,9.01,"[7.49, 10.78]",not_applicable,24/24,,0.0,0.0
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,c3_gate_acc,TwoStage-C3MLP+MLPUnw minus SS-MLP-SqrtW_val_s1f1,1.82,"[-0.17, 3.39]",not_applicable,16/24,,0.094528,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,c3_gate_acc,TwoStage-C3MLP+LogRegUnw minus TwoStage-C3MLP+LogRegBal,7.88,"[5.57, 9.67]",not_applicable,22/24,,7e-06,0.000105
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,c3_gate_acc,TwoStage-C3MLP+MLPUnw minus TwoStage-C3MLP+MLPBal,8.91,"[4.96, 12.17]",not_applicable,20/24,,0.003143,0.03143
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag,TwoStage-C3MLP+LogRegUnw minus SS-LogReg-Unw_val_s1f1,-0.93,"[-1.51, -0.32]",not_applicable,5/24,,0.005898,0.053082
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag,TwoStage-C3MLP+MLPUnw minus SS-MLP-Unw_val_s1f1,5.16,"[4.26, 5.96]",not_applicable,23/24,,5.3e-05,0.000689
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag,TwoStage-C3MLP+MLPUnw minus SS-MLP-SqrtW_val_s1f1,1.21,"[-0.15, 2.59]",not_applicable,14/24,,0.069102,0.422989
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag,TwoStage-C3MLP+LogRegUnw minus TwoStage-C3MLP+LogRegBal,3.95,"[2.57, 5.21]",not_applicable,22/24,,4e-06,6.4e-05
+Family_4_Exploratory_Arch_and_Weighting,Exploratory,f1_diag,TwoStage-C3MLP+MLPUnw minus TwoStage-C3MLP+MLPBal,4.46,"[2.29, 6.54]",not_applicable,20/24,,0.000846,0.009306

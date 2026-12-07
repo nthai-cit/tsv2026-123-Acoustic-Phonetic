@@ -1,0 +1,7 @@
+margin_delta,high_conf_flags_total,high_conf_true_errors,high_conf_false_positives,high_conf_s2_correct,uncertain_band_total,uncertain_recovered_fn,uncertain_cautious_on_match,uncertain_band_error_rate,still_silent_fn,total_error_reach_pct,fn_recovery_pct,extra_cautious_rate_on_matches_pct
+0.0,6414,3573,2841,1906,0,0,0,0.0,1488,70.6,0.0,0.0
+0.05,6414,3573,2841,1906,917,271,646,0.2955,1217,75.95,18.21,4.15
+0.1,6414,3573,2841,1906,1854,520,1334,0.2805,968,80.87,34.95,8.56
+0.15,6414,3573,2841,1906,2846,739,2107,0.2597,749,85.2,49.66,13.52
+0.2,6414,3573,2841,1906,3825,901,2924,0.2356,587,88.4,60.55,18.76
+0.25,6414,3573,2841,1906,4819,1036,3783,0.215,452,91.07,69.62,24.27

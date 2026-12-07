@@ -1,0 +1,13 @@
+gate_id,stage2_model,policy,match_none,match_cautious,match_specific_fp,err_none_missed,err_cautious,err_specific_correct,err_specific_wrong,total_specific_emitted,articulatory_emitted,deletion_emitted,same_sym_specific_claims,generic_err_specific_claims,selective_spec_prec_pct,selective_spec_cov_pct,selective_spec_f1_pct,total_err_review_reach_pct,match_spec_fp_rate_pct,match_cautious_rate_pct,valid_specific_correct,valid_spec_prec_pct,valid_spec_cov_pct,valid_spec_f1_pct
+G_LOLO_primary,LR-Unw,"P0: Binary gate (delta=0, original)",88790,0,15094,7238,0,8234,2955,26283,20390,5893,2270,40,31.33,44.68,36.83,60.72,14.53,0.0,7743,29.46,42.02,34.64
+G_LOLO_primary,LR-Unw,P1: Score-tiered (delta=0.05),85165,3625,15094,6198,1040,8234,2955,26283,20390,5893,2270,40,31.33,44.68,36.83,66.36,14.53,3.49,7743,29.46,42.02,34.64
+G_LOLO_primary,LR-Unw,P2: P1 + same-symbol guard,85165,5082,13637,6198,1853,7743,2633,24013,18120,5893,0,40,32.25,42.02,36.49,66.36,13.13,4.89,7743,32.25,42.02,36.49
+G_LOLO_primary,LR-Unw,P3: P2 + generic-err guard (Eq. 6),85165,5105,13614,6198,1870,7743,2616,23973,18080,5893,0,0,32.3,42.02,36.52,66.36,13.11,4.91,7743,32.3,42.02,36.52
+G_LOLO_primary,LR-Unw,P4a: P3 + S2 conf>=0.50 guard,85165,7181,11538,6198,3023,7350,1856,20744,15784,4960,0,0,35.43,39.89,37.53,66.36,11.11,6.91,7350,35.43,39.89,37.53
+G_LOLO_primary,LR-Unw,P4b: P3 + val-tuned S2 conf guard,85165,7543,11176,6198,3044,7273,1912,20361,15534,4827,0,0,35.72,39.47,37.5,66.36,10.76,7.26,7273,35.72,39.47,37.5
+G_LOLO_primary,MLP-Bal,"P0: Binary gate (delta=0, original)",88790,0,15094,7238,0,7178,4011,26283,24008,2275,3177,119,27.31,38.95,32.11,60.72,14.53,0.0,6655,25.32,36.12,29.77
+G_LOLO_primary,MLP-Bal,P1: Score-tiered (delta=0.05),85165,3625,15094,6198,1040,7178,4011,26283,24008,2275,3177,119,27.31,38.95,32.11,66.36,14.53,3.49,6655,25.32,36.12,29.77
+G_LOLO_primary,MLP-Bal,P2: P1 + same-symbol guard,85165,5580,13139,6198,2262,6657,3310,23106,20831,2275,0,119,28.81,36.13,32.06,66.36,12.65,5.37,6655,28.8,36.12,32.05
+G_LOLO_primary,MLP-Bal,P3: P2 + generic-err guard (Eq. 6),85165,5655,13064,6198,2306,6655,3268,22987,20712,2275,0,0,28.95,36.12,32.14,66.36,12.58,5.44,6655,28.95,36.12,32.14
+G_LOLO_primary,MLP-Bal,P4a: P3 + S2 conf>=0.50 guard,85165,10507,8212,6198,5646,5165,1418,14795,14141,654,0,0,34.91,28.03,31.09,66.36,7.9,10.11,5165,34.91,28.03,31.09
+G_LOLO_primary,MLP-Bal,P4b: P3 + val-tuned S2 conf guard,85165,9126,9593,6198,4138,5880,2211,17684,16435,1249,0,0,33.25,31.91,32.57,66.36,9.23,8.78,5880,33.25,31.91,32.57

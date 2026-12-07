@@ -1,0 +1,7 @@
+l1,segments,errors,error_rate_pct,substitutions,deletions,dental_segments,dental_errors,dental_error_rate_pct,voicing_substitutions,voicing_share_of_subs_pct,cluster_consonants,cluster_deletions,cluster_del_rate_pct,singleton_consonants,singleton_deletions,singleton_del_rate_pct
+Arabic,20259,2043,10.08,1821,222,731,155,21.2,442,24.27,7929,147,1.85,4567,29,0.63
+Chinese,20304,3148,15.5,2540,608,752,491,65.29,529,20.83,8192,443,5.41,4326,113,2.61
+Hindi,20279,3021,14.9,2675,346,806,378,46.9,517,19.33,8360,289,3.46,4164,40,0.96
+Korean,20233,1900,9.39,1604,296,767,412,53.72,395,24.63,8313,243,2.92,4179,36,0.86
+Spanish,20590,3254,15.8,2860,394,742,439,59.16,723,25.28,8126,290,3.57,4654,47,1.01
+Vietnamese,20646,5061,24.51,3485,1576,747,495,66.27,498,14.29,8154,1220,14.96,4649,244,5.25

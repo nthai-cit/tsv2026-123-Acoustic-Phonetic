@@ -1,0 +1,17 @@
+benchmark,scope,model,oracle_acc_pct,c3_gate_acc_pct,c3_gate_macro_f1_pct,p_diag_pct,r_diag_pct,f1_diag_pct
+LOLO-24,all_target_phones,TwoStage-C3MLP+MLPBal,59.96,64.15,45.98,27.31,38.95,32.11
+LOLO-24,all_target_phones,TwoStage-C3MLP+LogRegBal,61.11,65.71,45.25,27.97,39.9,32.89
+LOLO-24,all_target_phones,TwoStage-C3MLP+MLPUnw,66.91,73.06,42.4,31.1,44.36,36.57
+LOLO-24,all_target_phones,TwoStage-C3MLP+LogRegUnw,67.86,73.59,48.99,31.33,44.68,36.83
+LOLO-24,consonants,TwoStage-C3MLP+MLPBal,59.87,66.03,34.55,30.6,46.49,36.91
+LOLO-24,consonants,TwoStage-C3MLP+LogRegBal,61.38,67.97,34.06,31.5,47.85,37.99
+LOLO-24,consonants,TwoStage-C3MLP+MLPUnw,67.69,75.63,31.65,35.05,53.25,42.27
+LOLO-24,consonants,TwoStage-C3MLP+LogRegUnw,68.64,76.17,36.37,35.3,53.62,42.57
+Viet-Arch,all_target_phones,TwoStage-C3MLP+MLPBal,51.51,53.62,37.07,29.87,37.86,33.39
+Viet-Arch,all_target_phones,TwoStage-C3MLP+LogRegBal,54.59,57.01,39.0,31.76,40.25,35.5
+Viet-Arch,all_target_phones,TwoStage-C3MLP+MLPUnw,65.32,70.11,35.33,39.06,49.5,43.66
+Viet-Arch,all_target_phones,TwoStage-C3MLP+LogRegUnw,65.05,69.3,40.31,38.6,48.92,43.15
+Viet-Arch,consonants,TwoStage-C3MLP+MLPBal,49.92,51.81,25.24,32.79,40.43,36.21
+Viet-Arch,consonants,TwoStage-C3MLP+LogRegBal,53.66,56.19,26.46,35.56,43.84,39.27
+Viet-Arch,consonants,TwoStage-C3MLP+MLPUnw,67.45,71.76,25.64,45.42,55.99,50.16
+Viet-Arch,consonants,TwoStage-C3MLP+LogRegUnw,66.65,70.23,28.3,44.45,54.8,49.09

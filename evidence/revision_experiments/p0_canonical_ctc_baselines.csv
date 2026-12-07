@@ -1,0 +1,25 @@
+benchmark,scope,model,dim,s1_prec_pct,s1_rec_pct,s1_f1_pct,s1_f1_ci95_lo,s1_f1_ci95_hi,s1_mcc,s2_oracle_pct,s2_c3gate_pct,s2_c3gate_e2e_pct
+Vietnamese-4,all_target_phones,Raw CTC,42,43.01,53.82,47.81,,,0.2861,15.02,16.36,11.48
+Vietnamese-4,all_target_phones,Canonical-only,42,33.79,81.84,47.83,,,0.2607,32.11,31.53,22.13
+Vietnamese-4,all_target_phones,Acoustic-CTC-only,47,44.47,65.74,53.05,,,0.3498,31.63,31.98,22.45
+Vietnamese-4,all_target_phones,Acoustic-Full-TF,82,49.47,66.98,56.91,,,0.409,45.62,47.75,33.51
+Vietnamese-4,all_target_phones,C0,90,55.08,70.52,61.85,,,0.4805,42.6,42.99,30.17
+Vietnamese-4,all_target_phones,C3,130,55.76,70.18,62.15,,,0.4852,51.51,53.66,37.66
+Vietnamese-4,consonants,Raw CTC,42,66.9,48.5,56.23,,,0.4363,13.29,14.27,11.1
+Vietnamese-4,consonants,Canonical-only,42,43.68,80.36,56.6,,,0.3579,27.83,28.22,21.95
+Vietnamese-4,consonants,Acoustic-CTC-only,47,53.63,69.73,60.63,,,0.4304,28.33,29.0,22.56
+Vietnamese-4,consonants,Acoustic-Full-TF,82,58.22,72.2,64.46,,,0.4897,43.95,45.99,35.77
+Vietnamese-4,consonants,C0,90,61.82,79.47,69.54,,,0.5637,39.15,39.35,30.6
+Vietnamese-4,consonants,C3,130,63.43,77.77,69.87,,,0.5695,49.92,51.8,40.29
+LOLO-24,all_target_phones,Raw CTC,42,24.03,42.36,30.66,25.94,35.45,0.1507,17.88,17.96,10.91
+LOLO-24,all_target_phones,Canonical-only,42,35.08,54.08,42.56,38.64,45.82,0.3078,43.51,45.72,27.76
+LOLO-24,all_target_phones,Acoustic-CTC-only,47,33.93,52.08,41.09,36.53,45.54,0.2893,41.53,44.67,27.12
+LOLO-24,all_target_phones,Acoustic-Full-TF,82,39.42,55.21,46.0,41.56,50.04,0.3521,51.45,55.56,33.74
+LOLO-24,all_target_phones,C0,90,43.07,57.05,49.08,44.39,53.55,0.3909,54.14,56.53,34.32
+LOLO-24,all_target_phones,C3,130,42.57,60.72,50.05,45.56,54.42,0.4023,59.96,64.15,38.95
+LOLO-24,consonants,Raw CTC,42,41.16,34.33,37.43,31.2,43.33,0.262,18.3,16.43,11.57
+LOLO-24,consonants,Canonical-only,42,38.89,66.39,49.04,44.48,53.2,0.3734,45.91,50.2,35.34
+LOLO-24,consonants,Acoustic-CTC-only,47,39.39,60.45,47.7,42.49,52.69,0.3549,41.64,46.57,32.79
+LOLO-24,consonants,Acoustic-Full-TF,82,43.42,64.54,51.91,46.87,56.68,0.4097,51.14,56.9,40.06
+LOLO-24,consonants,C0,90,46.33,68.22,55.18,49.59,60.42,0.4518,53.27,57.98,40.82
+LOLO-24,consonants,C3,130,46.34,70.4,55.89,50.52,61.09,0.4615,59.87,66.03,46.49

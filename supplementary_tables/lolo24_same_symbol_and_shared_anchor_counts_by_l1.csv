@@ -1,0 +1,8 @@
+l1,total_errors,same_norm_errors,same_norm_pct,shared_anchor_rows,shared_anchor_errors
+Arabic,2043,382,18.7,990,230
+Chinese,3148,135,4.29,1052,220
+Hindi,3021,772,25.55,1084,518
+Korean,1900,41,2.16,1094,92
+Spanish,3254,148,4.55,1080,78
+Vietnamese,5061,329,6.5,1020,680
+All 24 speakers,18427,1807,9.81,6320,1818

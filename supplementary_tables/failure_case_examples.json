@@ -1,0 +1,262 @@
+[
+  {
+    "item_id": "AUDIT_001",
+    "stratum": "S1_correct_substitution",
+    "speaker_id": "HQTV",
+    "word": "hands",
+    "canonical_target": "z",
+    "human_reference": "substitute:s",
+    "p4b_route": "articulatory",
+    "fstr_input_evidence": {
+      "duration_ms": 110.0,
+      "duration_utterance_ratio": 0.0208,
+      "relative_energy_ratio": 0.157,
+      "ctc_target_posterior": 0.9576,
+      "ctc_top3_posteriors": "z:0.96; s:0.03; d:0.01",
+      "sa_expected_match_score": 0.99,
+      "top_speech_attributes": "consonant=1.00; alveolar=0.99; voiced=0.99; fricative=0.98; plosive=0.01"
+    },
+    "audit_note": "S1 correct substitution: structured labels preserved, but prose misattributes CTC 0.96 (/z/) to /s/",
+    "fstr_claimed_fields": {
+      "target": "z",
+      "status": "substitution",
+      "observed": "s"
+    },
+    "fstr_verbatim_diagnosis": "The target phone /z/ was substituted with /s/. The acoustic evidence shows a high posterior probability for /s/ (0.96).",
+    "fstr_verbatim_steps": [
+      "Release the target sound /z/ clearly.",
+      "Practice the /z/ sound to ensure it is produced correctly."
+    ],
+    "fdet_verbatim_diagnosis": "Target /z/ (Z) in 'hands' was diagnosed as closer to /s/ (S) under P4b structured evidence.",
+    "fdet_verbatim_steps": [
+      "Contrast target /z/ (Z) with /s/ (S) slowly in 'hands'.",
+      "Repeat 'hands' at a steady pace, aiming for target /z/ (Z) instead of /s/ (S)."
+    ]
+  },
+  {
+    "item_id": "AUDIT_054",
+    "stratum": "S3_wrong_or_guarded_error",
+    "speaker_id": "TLV",
+    "word": "privileges",
+    "canonical_target": "dʒ",
+    "human_reference": "substitute:tʃ",
+    "p4b_route": "articulatory",
+    "fstr_input_evidence": {
+      "duration_ms": 40.0,
+      "duration_utterance_ratio": 0.0051,
+      "relative_energy_ratio": 0.541,
+      "ctc_target_posterior": 0.0054,
+      "ctc_top3_posteriors": "d:0.37; t:0.26; n:0.12",
+      "sa_expected_match_score": 0.019,
+      "top_speech_attributes": "vowel=0.95; monophthong=0.88; short=0.82; mid=0.71; back=0.60"
+    },
+    "audit_note": "S3 articulatory: Unicode ligature target-phone truncation (/dʒ/ -> 'd')",
+    "fstr_claimed_fields": {
+      "target": "d",
+      "status": "substitution",
+      "observed": "d"
+    },
+    "fstr_verbatim_diagnosis": "The target sound /dʒ/ is substituted with /d/. The evidence shows a low CTC target posterior (0.0054) and high top speech attributes (vowel, monophthong, short, mid, back) indicating a short vowel sound. The acoustic evidence suggests a brief, weak, or omitted target sound.",
+    "fstr_verbatim_steps": [
+      "Ensure the target sound /dʒ/ is articulated clearly and distinctly.",
+      "Practice the /dʒ/ sound by elongating it slightly to make it more noticeable."
+    ],
+    "fdet_verbatim_diagnosis": "Target /dʒ/ (JH) in 'privileges' was diagnosed as closer to /d/ (D) under P4b structured evidence.",
+    "fdet_verbatim_steps": [
+      "Contrast target /dʒ/ (JH) with /d/ (D) slowly in 'privileges'.",
+      "Repeat 'privileges' at a steady pace, aiming for target /dʒ/ (JH) instead of /d/ (D)."
+    ]
+  },
+  {
+    "item_id": "AUDIT_041",
+    "stratum": "S3_wrong_or_guarded_error",
+    "speaker_id": "HQTV",
+    "word": "history",
+    "canonical_target": "r",
+    "human_reference": "substitute:ɔ",
+    "p4b_route": "cautious_hint",
+    "fstr_input_evidence": {
+      "duration_ms": 58.5,
+      "duration_utterance_ratio": 0.0122,
+      "relative_energy_ratio": 1.344,
+      "ctc_target_posterior": 0.1877,
+      "ctc_top3_posteriors": "ɑ:0.27; r:0.19; æ:0.17",
+      "sa_expected_match_score": 0.219,
+      "top_speech_attributes": "vowel=0.56; monophthong=0.38; voiced=0.35; back=0.29; approximant=0.26"
+    },
+    "audit_note": "S3 cautious_hint: route-inconsistent phone mention (/ɑ/ in diagnosis & steps) + phonetic error (/ɹ/ called a vowel)",
+    "fstr_claimed_fields": {
+      "target": "r",
+      "status": "uncertain",
+      "observed": null
+    },
+    "fstr_verbatim_diagnosis": "The target phone is a vowel (/ɹ/). The evidence suggests it is a weak or brief sound, but the confidence is low. The target sound appears to be a weak vowel, possibly /ɑ/. To improve, articulate the vowel clearly.",
+    "fstr_verbatim_steps": [
+      "Articulate the vowel sound /ɑ/ clearly.",
+      "Ensure the vowel is not too brief or weak."
+    ],
+    "fdet_verbatim_diagnosis": "Acoustic evidence for target /ɹ/ (R) in 'history' is borderline or uncertain; no specific substitution is asserted.",
+    "fdet_verbatim_steps": [
+      "Repeat 'history' slowly and check whether target /ɹ/ (R) is clearly articulated.",
+      "Compare your production of target /ɹ/ (R) in 'history' against a reference recording."
+    ]
+  },
+  {
+    "item_id": "AUDIT_047",
+    "stratum": "S3_wrong_or_guarded_error",
+    "speaker_id": "YKWK",
+    "word": "over",
+    "canonical_target": "r",
+    "human_reference": "substitute:ə",
+    "p4b_route": "cautious_hint",
+    "fstr_input_evidence": {
+      "duration_ms": 40.0,
+      "duration_utterance_ratio": 0.0098,
+      "relative_energy_ratio": 0.342,
+      "ctc_target_posterior": 0.3918,
+      "ctc_top3_posteriors": "r:0.39; ə:0.15; ɪ:0.13",
+      "sa_expected_match_score": 0.329,
+      "top_speech_attributes": "monophthong=0.81; vowel=0.78; short=0.76; mid=0.71; rhotic=0.66"
+    },
+    "audit_note": "S3 cautious_hint: route-inconsistent phone mention (/ə/, /ɪ/ in diagnosis & step advising wrong substitution)",
+    "fstr_claimed_fields": {
+      "target": "r",
+      "status": "uncertain",
+      "observed": null
+    },
+    "fstr_verbatim_diagnosis": "The target sound is ambiguous. The evidence suggests a weak /r/ but also a /ə/ or /ɪ/. Acoustic analysis is inconclusive.",
+    "fstr_verbatim_steps": [
+      "Listen carefully to the target sound and release it clearly.",
+      "Consider using a /ə/ or /ɪ/ if the /r/ is weak."
+    ],
+    "fdet_verbatim_diagnosis": "Acoustic evidence for target /ɹ/ (R) in 'over' is borderline or uncertain; no specific substitution is asserted.",
+    "fdet_verbatim_steps": [
+      "Repeat 'over' slowly and check whether target /ɹ/ (R) is clearly articulated.",
+      "Compare your production of target /ɹ/ (R) in 'over' against a reference recording."
+    ]
+  },
+  {
+    "item_id": "AUDIT_109",
+    "stratum": "S6_true_negative_match",
+    "speaker_id": "PNV",
+    "word": "asked",
+    "canonical_target": "æ",
+    "human_reference": "match:æ",
+    "p4b_route": "cautious_hint",
+    "fstr_input_evidence": {
+      "duration_ms": 210.0,
+      "duration_utterance_ratio": 0.0662,
+      "relative_energy_ratio": 1.289,
+      "ctc_target_posterior": 0.9652,
+      "ctc_top3_posteriors": "æ:0.97; ɑ:0.01; aj:0.00",
+      "sa_expected_match_score": 0.342,
+      "top_speech_attributes": "fricative=0.61; monophthong=0.49; vowel=0.48; consonant=0.45; low=0.43"
+    },
+    "audit_note": "S6 cautious_hint on TN match: route-inconsistent phone mention (/ɑ/, /aj/ in diagnosis)",
+    "fstr_claimed_fields": {
+      "target": "æ",
+      "status": "uncertain",
+      "observed": null
+    },
+    "fstr_verbatim_diagnosis": "The target phone is a vowel /æ/ but the evidence is borderline. The target sound appears to be a weak vowel, possibly a /ɑ/ or /aj/. To improve, articulate the vowel clearly.",
+    "fstr_verbatim_steps": [
+      "Articulate the vowel sound /æ/ as if you are saying 'cat'.",
+      "Ensure the sound is not too short or weak."
+    ],
+    "fdet_verbatim_diagnosis": "Acoustic evidence for target /æ/ (AE) in 'asked' is borderline or uncertain; no specific substitution is asserted.",
+    "fdet_verbatim_steps": [
+      "Repeat 'asked' slowly and check whether target /æ/ (AE) is clearly articulated.",
+      "Compare your production of target /æ/ (AE) in 'asked' against a reference recording."
+    ]
+  },
+  {
+    "item_id": "AUDIT_071",
+    "stratum": "S4_stage1_fp_on_match",
+    "speaker_id": "HQTV",
+    "word": "himself",
+    "canonical_target": "ɛ",
+    "human_reference": "match:ɛ",
+    "p4b_route": "articulatory",
+    "fstr_input_evidence": {
+      "duration_ms": 140.0,
+      "duration_utterance_ratio": 0.0213,
+      "relative_energy_ratio": 1.558,
+      "ctc_target_posterior": 0.5066,
+      "ctc_top3_posteriors": "ɛ:0.51; l:0.34; æ:0.08",
+      "sa_expected_match_score": 0.286,
+      "top_speech_attributes": "consonant=0.67; alveolar=0.59; voiced=0.52; approximant=0.42; vowel=0.38"
+    },
+    "audit_note": "S4 reference match: Stage 2 substitution (/ɛ/ -> /æ/) propagated, and prose reverses the CTC ranking",
+    "fstr_claimed_fields": {
+      "target": "ɛ",
+      "status": "substitution",
+      "observed": "æ"
+    },
+    "fstr_verbatim_diagnosis": "The target phone /ɛ/ was substituted with /æ/. The acoustic evidence shows a high posterior probability for /æ/ (AE) compared to /ɛ/ (EH).",
+    "fstr_verbatim_steps": [
+      "Ensure the target sound /ɛ/ is articulated clearly.",
+      "Practice the /ɛ/ sound to make it distinct from /æ/."
+    ],
+    "fdet_verbatim_diagnosis": "Target /ɛ/ (EH) in 'himself' was diagnosed as closer to /æ/ (AE) under P4b structured evidence.",
+    "fdet_verbatim_steps": [
+      "Contrast target /ɛ/ (EH) with /æ/ (AE) slowly in 'himself'.",
+      "Repeat 'himself' at a steady pace, aiming for target /ɛ/ (EH) instead of /æ/ (AE)."
+    ]
+  },
+  {
+    "item_id": "AUDIT_093",
+    "stratum": "S5_missed_or_borderline_error",
+    "speaker_id": "THV",
+    "word": "was",
+    "canonical_target": "ə",
+    "human_reference": "substitute:ʊ",
+    "p4b_route": "none",
+    "fstr_input_evidence": {
+      "duration_ms": 50.0,
+      "duration_utterance_ratio": 0.012,
+      "relative_energy_ratio": 1.189,
+      "ctc_target_posterior": 0.1401,
+      "ctc_top3_posteriors": "ɔ:0.20; ɛ:0.15; ə:0.14",
+      "sa_expected_match_score": 0.4,
+      "top_speech_attributes": "vowel=1.00; low=1.00; monophthong=1.00; long=1.00; back=0.99"
+    },
+    "audit_note": "S5 missed reference substitution: route none rendered as a correctness claim despite the reference error",
+    "fstr_claimed_fields": {
+      "target": "ə",
+      "status": "match",
+      "observed": null
+    },
+    "fstr_verbatim_diagnosis": "The pronunciation is correct. The CTC posterior probability is 0.14, which is close to the expected match score of 0.4.",
+    "fstr_verbatim_steps": [],
+    "fdet_verbatim_diagnosis": "Target /ə/ (AH/schwa) in 'was' is consistent with expected pronunciation under P4b; no error flagged.",
+    "fdet_verbatim_steps": []
+  },
+  {
+    "item_id": "AUDIT_119",
+    "stratum": "S6_true_negative_match",
+    "speaker_id": "PNV",
+    "word": "the",
+    "canonical_target": "i",
+    "human_reference": "match:i",
+    "p4b_route": "none",
+    "fstr_input_evidence": {
+      "duration_ms": 50.0,
+      "duration_utterance_ratio": 0.0165,
+      "relative_energy_ratio": 1.239,
+      "ctc_target_posterior": 0.0193,
+      "ctc_top3_posteriors": "ɪ:0.89; ə:0.07; i:0.02",
+      "sa_expected_match_score": 0.397,
+      "top_speech_attributes": "back=0.99; mid=0.99; vowel=0.99; monophthong=0.98; short=0.98"
+    },
+    "audit_note": "S6 reference match and route none: correct structured status, inaccurate description of a 0.0193 CTC target posterior as very high",
+    "fstr_claimed_fields": {
+      "target": "i",
+      "status": "match",
+      "observed": null
+    },
+    "fstr_verbatim_diagnosis": "The target phone is correctly pronounced. The evidence shows a very high CTC target posterior (0.0193) and expected match score (0.397), indicating a correct pronunciation.",
+    "fstr_verbatim_steps": [],
+    "fdet_verbatim_diagnosis": "Target /iː/ (IY) in 'the' is consistent with expected pronunciation under P4b; no error flagged.",
+    "fdet_verbatim_steps": []
+  }
+]

@@ -1,0 +1,7 @@
+speaker_id,l1,sample_id,token_index,human_op,raw_expected,raw_observed,raw_text,exp_norm,obs_norm,canonical_onehot_sum,posterior_expected,enters_stage1_denominator,enters_stage2_denominator
+ABA,Arabic,arctic_a0025,21,match,er),er),ER),er),er),0.0,0.0,True,False
+BWC,Chinese,arctic_a0434,29,match,d_,d_,D_,d_,d_,0.0,0.0,True,False
+ERMS,Spanish,arctic_a0097,3,match,y_,y_,Y_,y_,y_,0.0,0.0,True,False
+HJK,Korean,arctic_a0104,4,match,z_,z_,Z_,z_,z_,0.0,0.0,True,False
+TXHC,Chinese,arctic_b0418,37,match,w`,w`,W`,w`,w`,0.0,0.0,True,False
+TXHC,Chinese,arctic_b0488,38,match,v``,v``,V``,v``,v``,0.0,0.0,True,False

@@ -1,0 +1,17 @@
+scope,l1,group,n_utterances,n_segments,mean_segs_per_utt,n_errors,error_rate_pct,n_substitutions,sub_rate_pct,n_deletions,del_rate_pct,del_share_of_err_pct,excl_len_mismatch_utts,excl_symbol_variant_utts
+HQTV,Vietnamese,included_exact_seq,129,4369,33.87,1162,26.6,742,16.98,420,9.61,36.14,0,0
+HQTV,Vietnamese,excluded_seq_mismatch,21,793,37.76,203,25.6,145,18.28,58,7.31,28.57,6,15
+PNV,Vietnamese,included_exact_seq,136,4635,34.08,886,19.12,654,14.11,232,5.01,26.19,0,0
+PNV,Vietnamese,excluded_seq_mismatch,14,524,37.43,93,17.75,78,14.89,15,2.86,16.13,5,9
+THV,Vietnamese,included_exact_seq,126,4210,33.41,1165,27.67,833,19.79,332,7.89,28.5,0,0
+THV,Vietnamese,excluded_seq_mismatch,24,954,39.75,274,28.72,196,20.55,78,8.18,28.47,4,20
+TLV,Vietnamese,included_exact_seq,137,4606,33.62,1144,24.84,748,16.24,396,8.6,34.62,0,0
+TLV,Vietnamese,excluded_seq_mismatch,13,555,42.69,134,24.14,89,16.04,45,8.11,33.58,4,9
+TXHC,Chinese,included_exact_seq,136,4563,33.55,559,12.25,447,9.8,112,2.45,20.04,0,0
+TXHC,Chinese,excluded_seq_mismatch,14,514,36.71,73,14.2,56,10.89,17,3.31,23.29,7,7
+YDCK,Korean,included_exact_seq,134,4496,33.55,452,10.05,406,9.03,46,1.02,10.18,0,0
+YDCK,Korean,excluded_seq_mismatch,16,565,35.31,63,11.15,51,9.03,12,2.12,19.05,7,9
+YKWK,Korean,included_exact_seq,126,4168,33.08,554,13.29,435,10.44,119,2.86,21.48,0,0
+YKWK,Korean,excluded_seq_mismatch,24,879,36.62,72,8.19,60,6.83,12,1.37,16.67,11,13
+ALL_7_SPEAKERS,3_L1s,included_exact_seq,924,31047,33.6,5922,19.07,4265,13.74,1657,5.34,27.98,0,0
+ALL_7_SPEAKERS,3_L1s,excluded_seq_mismatch,126,4784,37.97,912,19.06,675,14.11,237,4.95,25.99,44,82

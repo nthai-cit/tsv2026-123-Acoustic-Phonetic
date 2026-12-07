@@ -1,0 +1,42 @@
+Dual License Notice — MTAP-D-26-05283 / Can Tho University Project TSV2026-123
+
+This repository uses a dual-licensing structure to separate original author-written
+software from materials derived from the L2-ARCTIC v5.0 speech corpus. The MIT License
+applies strictly to original source code and does NOT apply to corpus-derived data.
+
+1. Original Source Code (MIT License — full text in LICENSES/MIT.txt)
+Copyright (c) 2026 Anh Khoa Le, Tan Pham, Gia Huy Ho, and Hai Thanh Nguyen
+(College of Information and Communication Technology, Can Tho University, Project TSV2026-123)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original Python scripts and build utilities in `code/` (the "Software"),
+to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, subject to the following conditions: The above copyright
+notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+2. L2-ARCTIC-Derived Materials, Annotations, Predictions, Tables, Figures,
+   Feature Cache, and Author-Trained Checkpoints (CC BY-NC 4.0 — full text in
+   LICENSES/CC-BY-NC-4.0.txt)
+All corpus-derived materials in this repository and its versioned GitHub Release
+assets — including the derived annotation projection (`data/`), archived Viet-4
+predictions, fresh LOLO-24 refit records and validation replay outputs
+(`lolo24_primary_refit/`), rendering-audit inputs and archived LLM outputs,
+masked-candidate ablation outputs, split manifests, threshold tables, confusion
+matrices, derived summary tables (`supplementary_tables/`), statistical figures
+(`figures_redesigned/`), the numeric feature cache release asset
+(`meta_classifier_feature_cache.raw_v1.json.gz`), and author-trained downstream
+MLP checkpoints (`author_trained_small_checkpoints.zip`) — are derived from
+L2-ARCTIC v5.0 (Zhao et al., Interspeech 2018;
+https://psi.engr.tamu.edu/l2-arctic-corpus-docs/) and are distributed strictly
+under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+
+No raw L2-ARCTIC WAV audio recordings, original TextGrid annotations, or
+third-party pretrained foundation-model weights are redistributed in this
+repository or its release assets; obtain those upstream resources directly from
+their original providers under their respective licenses.

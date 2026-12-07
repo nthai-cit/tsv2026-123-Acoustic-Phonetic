@@ -1,0 +1,78 @@
+{
+  "scope": "Replay validation; evidence for the original fresh refit only when fresh_test_verified is true",
+  "original_manifest_sha256": "4c471926d97f82f7d00a3978cfd8c65656889d1402ebb26ac0dceda06cf87e4a",
+  "replay_producer_sha256": "d7c7caab2e8dba64d97d96c2a2bfe5bf909025941dd5f91ea25d118471130318",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.2.6",
+    "sklearn": "1.8.0"
+  },
+  "folds": [
+    {
+      "test_speaker": "ABA",
+      "validation_speaker": "SKA",
+      "validation_file": "fold_ABA_validation.csv.gz",
+      "validation_rows": 5069,
+      "validation_sha256": "f5ad288798c3f6bf0c6b6f43319f6b37f1977e2963713b762ba417580e1726c1",
+      "archived_fresh_test_sha256": "e4b5d4fbc9f18fb0eff9637bd1ca460b009a27dc3b8e92d006f449a8249c17a4",
+      "fresh_test_csv_byte_match": false,
+      "fresh_test_max_score_difference": {
+        "stage1_score": 0.0,
+        "stage2_score": 0.09441580517056403
+      },
+      "fresh_test_other_column_differences": {
+        "stage2_threshold": 5062,
+        "p4b_route": 106,
+        "stage2_label": 19
+      },
+      "fresh_test_verified": false,
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.6,
+      "replay_lr_iterations": 265
+    },
+    {
+      "test_speaker": "HQTV",
+      "validation_speaker": "PNV",
+      "validation_file": "fold_HQTV_validation.csv.gz",
+      "validation_rows": 5159,
+      "validation_sha256": "d8a2acb7c159e65dc9a77262a050e42c5244253e7f0e1dfe4fa71c241687e510",
+      "archived_fresh_test_sha256": "f319408d6fce9cfcd71b57fab8125ced6a481f9d5f6dddc85c62c80e95c15969",
+      "fresh_test_csv_byte_match": false,
+      "fresh_test_max_score_difference": {
+        "stage1_score": 0.0,
+        "stage2_score": 0.042692113839314816
+      },
+      "fresh_test_other_column_differences": {
+        "p4b_route": 3,
+        "stage2_label": 9
+      },
+      "fresh_test_verified": false,
+      "stage1_threshold": 0.5,
+      "p4b_threshold": 0.3,
+      "replay_lr_iterations": 261
+    },
+    {
+      "test_speaker": "PNV",
+      "validation_speaker": "HQTV",
+      "validation_file": "fold_PNV_validation.csv.gz",
+      "validation_rows": 5162,
+      "validation_sha256": "d1890efe93fcdf78f05bf90ed83f8aaf92835f3577ef701414d27cab4d1097fb",
+      "archived_fresh_test_sha256": "60b39bd69f2b4952c3628db8c60df6d85e75839d506fbe3bce3346ed5a105bd8",
+      "fresh_test_csv_byte_match": false,
+      "fresh_test_max_score_difference": {
+        "stage1_score": 0.0,
+        "stage2_score": 0.030894984758896182
+      },
+      "fresh_test_other_column_differences": {
+        "stage2_threshold": 5159,
+        "p4b_route": 117,
+        "stage2_label": 9
+      },
+      "fresh_test_verified": false,
+      "stage1_threshold": 0.6,
+      "p4b_threshold": 0.5,
+      "replay_lr_iterations": 261
+    }
+  ]
+}

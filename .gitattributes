@@ -1,0 +1,2 @@
+# Preserve exact file bytes on checkout and release archive export so SHA256SUMS.txt verifies identically across OSes.
+* -text

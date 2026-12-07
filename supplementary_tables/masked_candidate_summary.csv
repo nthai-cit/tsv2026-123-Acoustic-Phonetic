@@ -1,0 +1,6 @@
+metric,n_pairs,archived_n,masked_n,archived_only_n,masked_only_n,masked_minus_archived_pp,paired_item_ci95_lo_pp,paired_item_ci95_hi_pp,paired_speaker_ci95_lo_pp,paired_speaker_ci95_hi_pp,exact_p_nominal
+selected_route_lexical_or_structured_label_flag,40,3,0,3,0,-7.5,-17.5,0.0,-13.63636364,-2.27272727,0.25
+joint_structured_and_selected_lexical_compliance,40,37,40,0,3,7.5,0.0,17.5,2.27272727,13.63636364,0.25
+structured_field_routing_compliance,40,40,40,0,0,0.0,0.0,0.0,0.0,0.0,1.0
+uncertainty_marker,40,39,37,3,1,-5.0,-15.0,5.0,-11.36363636,0.0,0.625
+strict_json_validity,40,40,40,0,0,0.0,0.0,0.0,0.0,0.0,1.0

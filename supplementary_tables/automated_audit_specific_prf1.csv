@@ -1,0 +1,5 @@
+pipeline,n_items,n_ref_errors,specific_claims,claim_coverage_pct,abstentions,abstention_rate_pct,correct_specific,specific_precision_pct,specific_recall_pct,specific_f1_pct
+F-TXT,120,80,0,0.0,120,100.0,0,,0.0,0.0
+F-CTC,120,80,51,42.5,0,0.0,9,17.65,11.25,13.74
+F-STR,120,80,60,50.0,40,33.33,40,66.67,50.0,57.14
+F-DET,120,80,60,50.0,40,33.33,40,66.67,50.0,57.14

@@ -1,0 +1,5 @@
+pipeline,n_items,prompt_exact_fields_ok,prompt_exact_step_count_ok,prompt_diagnosis_word_cap_ok,prompt_step_word_cap_ok,prompt_fields_steps_word_caps_ok
+F-TXT,120,120,114,120,120,114
+F-CTC,120,119,120,120,120,119
+F-STR,120,119,120,117,120,117
+F-DET,120,120,120,120,120,120

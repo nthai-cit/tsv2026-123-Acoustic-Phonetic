@@ -1,0 +1,27 @@
+benchmark,scope,pipeline,ref_errors,pred_errors,tr_tp,cd,gate_acc_pct,p_diag_pct,r_diag_pct,f1_diag_pct,f1_diag_ci95_lo,f1_diag_ci95_hi
+Vietnamese-4 (archived C3 gate),all_target_phones,Raw CTC gate + Raw CTC label,5061,6333,2724,662,24.3,10.45,13.08,11.62,,
+Vietnamese-4 (archived C3 gate),all_target_phones,C3 gate + Raw CTC label,5061,6414,3573,584,16.34,9.11,11.54,10.18,,
+Vietnamese-4 (archived C3 gate),all_target_phones,C3 gate + Target prior,5061,6414,3573,1605,44.92,25.02,31.71,27.97,,
+Vietnamese-4 (archived C3 gate),all_target_phones,C3 gate + C3 MLP (CPU refit),5061,6414,3573,1906,53.34,29.72,37.66,33.22,,
+Vietnamese-4 (archived C3 gate),all_target_phones,C3 gate + LogReg-C3,5061,6414,3573,2037,57.01,31.76,40.25,35.5,,
+Vietnamese-4 (archived C3 gate),consonants,Raw CTC gate + Raw CTC label,3604,2613,1748,453,25.92,17.34,12.57,14.57,,
+Vietnamese-4 (archived C3 gate),consonants,C3 gate + Raw CTC label,3604,4443,2812,401,14.26,9.03,11.13,9.97,,
+Vietnamese-4 (archived C3 gate),consonants,C3 gate + Target prior,3604,4443,2812,1254,44.59,28.22,34.79,31.17,,
+Vietnamese-4 (archived C3 gate),consonants,C3 gate + C3 MLP (CPU refit),3604,4443,2812,1443,51.32,32.48,40.04,35.86,,
+Vietnamese-4 (archived C3 gate),consonants,C3 gate + LogReg-C3,3604,4443,2812,1580,56.19,35.56,43.84,39.27,,
+LOLO-24,all_target_phones,Raw CTC gate + Raw CTC label,18427,32484,7805,2230,28.57,6.86,12.1,8.76,7.42,10.06
+LOLO-24,all_target_phones,C3 gate + Raw CTC label,18427,26283,11189,2010,17.96,7.65,10.91,8.99,7.48,10.53
+LOLO-24,all_target_phones,C3 gate + Target prior,18427,26283,11189,6241,55.78,23.75,33.87,27.92,24.98,30.55
+LOLO-24,all_target_phones,C3 gate + C3 MLP,18427,26283,11189,7178,64.15,27.31,38.95,32.11,29.81,34.19
+LOLO-24,all_target_phones,C3 gate + LogReg-C3,18427,26283,11189,7352,65.71,27.97,39.9,32.89,30.29,35.14
+LOLO-24,all_target_phones,"Single-Stage MLP (unw., val-F1)",18427,24415,10385,6729,64.8,27.56,36.52,31.41,27.73,34.72
+LOLO-24,all_target_phones,"Single-Stage MLP (sqrt-w., val-F1)",18427,27734,11242,8162,72.6,29.43,44.29,35.36,32.35,37.86
+LOLO-24,all_target_phones,"Single-Stage LogReg (unw., val-F1)",18427,25962,11194,8381,74.87,32.28,45.48,37.76,34.37,40.75
+LOLO-24,consonants,Raw CTC gate + Raw CTC label,12795,10671,4392,1411,32.13,13.22,11.03,12.03,10.0,13.91
+LOLO-24,consonants,C3 gate + Raw CTC label,12795,19439,9008,1480,16.43,7.61,11.57,9.18,7.37,11.07
+LOLO-24,consonants,C3 gate + Target prior,12795,19439,9008,5291,58.74,27.22,41.35,32.83,28.79,36.71
+LOLO-24,consonants,C3 gate + C3 MLP,12795,19439,9008,5948,66.03,30.6,46.49,36.91,33.9,39.82
+LOLO-24,consonants,C3 gate + LogReg-C3,12795,19439,9008,6123,67.97,31.5,47.85,37.99,34.8,40.89
+LOLO-24,consonants,"Single-Stage MLP (unw., val-F1)",12795,17951,8428,5711,67.76,31.81,44.63,37.15,32.35,41.47
+LOLO-24,consonants,"Single-Stage MLP (sqrt-w., val-F1)",12795,19437,8812,6518,73.97,33.53,50.94,40.44,36.75,43.68
+LOLO-24,consonants,"Single-Stage LogReg (unw., val-F1)",12795,18833,8833,6801,77.0,36.11,53.15,43.01,38.93,46.66

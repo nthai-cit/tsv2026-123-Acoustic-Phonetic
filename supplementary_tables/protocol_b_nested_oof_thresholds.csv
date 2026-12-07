@@ -1,0 +1,7 @@
+held_out_l1,nested_oof_records,nested_oof_errors,t_zs_global_f1_std,t_zs_global_mcc_std,t_zs_global_f1_wide
+Arabic,102052,16384,0.65,0.65,0.65
+Chinese,102007,15279,0.6,0.6,0.6
+Hindi,102032,15406,0.65,0.65,0.65
+Korean,102078,16527,0.6,0.65,0.6
+Spanish,101721,15173,0.65,0.65,0.65
+Vietnamese,101665,13366,0.65,0.7,0.65

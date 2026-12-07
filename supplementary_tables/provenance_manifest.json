@@ -1,0 +1,822 @@
+{
+  "manuscript_id": "MTAP_TSV2026-123",
+  "software_versions": {
+    "python": "3.11.0",
+    "numpy": "2.2.6",
+    "torch": "2.14.1+cu130",
+    "torchaudio": "2.11.0+cu130",
+    "transformers": "5.3.0",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "soundfile": "0.13.1",
+    "matplotlib": "3.10.8",
+    "python-docx": "1.2.0",
+    "pandas": "3.0.0"
+  },
+  "pretrained_encoders_local_sha256_and_reproduction": {
+    "verification_scope_note": "These are the archived local checkpoint digests. The release audit replayed the original TLV classifier from its cached features in the full working bundle. Raw waveform re-extraction and independent encoder-weight digest verification were outside that audit.",
+    "facebook-wav2vec2-lv-60-espeak-cv-ft": {
+      "extracted_layer": "AutoModelForCTC output logits softmax projected to 42 broad phones",
+      "files": {
+        "pytorch_model.bin": {
+          "bytes": 1263535127,
+          "sha256": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e"
+        },
+        "config.json": {
+          "bytes": 1856,
+          "sha256": "4609fb49b7e1d28aecb2840da1926c40bd915bc6f1120a940afacf7159bbfb13"
+        },
+        "vocab.json": {
+          "bytes": 4637,
+          "sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0"
+        },
+        "preprocessor_config.json": {
+          "bytes": 212,
+          "sha256": "a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335"
+        }
+      }
+    },
+    "microsoft-wavlm-large": {
+      "extracted_layer": "AutoModel final hidden state (last_hidden_state, Layer 24, 1024-dim L2-norm ratio)",
+      "files": {
+        "pytorch_model.bin": {
+          "bytes": 1261990257,
+          "sha256": "fdee460e529396ddb2f8c8e8ce0ad74cfb747b726bc6f612e666c7c1e1963c9d"
+        },
+        "config.json": {
+          "bytes": 2222,
+          "sha256": "a3d8fe831aaf63d725b54a8ac36f3549cd4365c5086774b2c89cabbc6f9e129d"
+        },
+        "preprocessor_config.json": {
+          "bytes": 214,
+          "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+        }
+      }
+    },
+    "mostafaashahin-SA_US_Adult": {
+      "extracted_layer": "AutoModelForCTC paired p_a / (p_a + n_a) frame softmax probability ratio across 30 speech attributes",
+      "files": {
+        "model.safetensors": {
+          "bytes": 1262057580,
+          "sha256": "7dc086b53c1c1dc0b4aea03a1074c9b22ca3b193f6a6723e2491f69a5b945c93"
+        },
+        "config.json": {
+          "bytes": 2137,
+          "sha256": "451f00a8d95bdfca22cbc8e8e1c82b59e16b185b5ba2f43ef4f9f253b3a1e895"
+        },
+        "vocab.json": {
+          "bytes": 1140,
+          "sha256": "719cfba91b641ff438be3aebbafe69cb833b1717c00b0b2460a4c9f0fd4fde3c"
+        },
+        "preprocessor_config.json": {
+          "bytes": 257,
+          "sha256": "617bd0950f8cc9ac4062e8c73a7be60305ca5790a243df55fa6f44fb671b55b1"
+        }
+      }
+    }
+  },
+  "stage2_vietnamese_accuracy_provenance": {
+    "53.34_pct_Tables_11_13_24": {
+      "stage1_gate_id": "G_arch (Archived CPU Stage 1 C3, data/models/)",
+      "flagged_true_errors": 3573,
+      "stage2_model_id": "CPU-refitted Stage 2 C3 MLP (evidence/stage2/c3_refit/, 26_train_stage2_observed_phone_classifier.py)",
+      "oracle_correct_of_5061": 2588,
+      "oracle_acc_pct": 51.14,
+      "fixed_gate_correct": 1906,
+      "fixed_gate_acc_pct": 53.34,
+      "source_csv": "evidence/stage2/matched_results/stage2_ablation_shared_c3_gate.csv"
+    },
+    "53.62_pct_Tables_10_21": {
+      "stage1_gate_id": "G_arch (Archived CPU Stage 1 C3, data/models/)",
+      "flagged_true_errors": 3573,
+      "stage2_model_id": "Unified CUDA Stage 2 C3 MLP (run_revision_experiments.py / run_p0_p2_final_audit.py)",
+      "oracle_correct_of_5061": 2607,
+      "oracle_acc_pct": 51.51,
+      "fixed_gate_correct": 1916,
+      "fixed_gate_acc_pct": 53.62,
+      "source_csv": "evidence/revision_experiments/viet_stage2_extended_summary.csv"
+    },
+    "53.66_pct_Tables_15_17": {
+      "stage1_gate_id": "G_cuda (CUDA LOLO-24 Stage 1 C3, run_revision_experiments.py)",
+      "flagged_true_errors": 3552,
+      "stage2_model_id": "SAME Unified CUDA Stage 2 C3 MLP (identical Oracle 2,607/5,061 = 51.51%)",
+      "oracle_correct_of_5061": 2607,
+      "oracle_acc_pct": 51.51,
+      "fixed_gate_correct": 1906,
+      "fixed_gate_acc_pct": 53.66,
+      "source_csv": "evidence/revision_experiments/lolo24_stage2_by_l1.csv"
+    }
+  },
+  "protocol_b_zero_shot_verification": {
+    "stage1_training_early_stopping": "None (fixed 80 epochs on 20 source-L1 speakers only)",
+    "target_l1_touch_during_training_or_standardization": false,
+    "schema_invariant_across_all_6_training_pools": true,
+    "max_prob_diff_standalone_vs_protocolA_stage1": 0.0
+  },
+  "ordered_42_phone_inventory": [
+    "AX",
+    "ERR",
+    "aj",
+    "aw",
+    "b",
+    "d",
+    "dʒ",
+    "ej",
+    "err",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "ow",
+    "p",
+    "r",
+    "s",
+    "t",
+    "tʃ",
+    "u",
+    "v",
+    "w",
+    "z",
+    "æ",
+    "ð",
+    "ŋ",
+    "ɑ",
+    "ɔ",
+    "ɔj",
+    "ə",
+    "ɛ",
+    "ɪ",
+    "ɾ",
+    "ʃ",
+    "ʊ",
+    "ʒ",
+    "θ"
+  ],
+  "ordered_30_speech_attributes": [
+    "affricates",
+    "alveolar",
+    "approximant",
+    "back",
+    "bilabial",
+    "central",
+    "consonant",
+    "dental",
+    "diphthong",
+    "fricative",
+    "front",
+    "glotal",
+    "high",
+    "labial",
+    "labiodental",
+    "long",
+    "low",
+    "mid",
+    "monophthong",
+    "nasal",
+    "palatal",
+    "plosive",
+    "postalveolar",
+    "rhotic",
+    "round",
+    "semivowel",
+    "short",
+    "velar",
+    "voiced",
+    "vowel"
+  ],
+  "ordered_40_stage2_observed_classes": [
+    "<delete>",
+    "aj",
+    "aw",
+    "b",
+    "d",
+    "dʒ",
+    "ej",
+    "err",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "ow",
+    "p",
+    "r",
+    "s",
+    "t",
+    "tʃ",
+    "u",
+    "v",
+    "w",
+    "z",
+    "æ",
+    "ð",
+    "ŋ",
+    "ɑ",
+    "ɔ",
+    "ɔj",
+    "ə",
+    "ɛ",
+    "ɪ",
+    "ʃ",
+    "ʊ",
+    "ʒ",
+    "θ"
+  ],
+  "malformed_textgrid_labels": [
+    {
+      "speaker_id": "ABA",
+      "l1": "Arabic",
+      "sample_id": "arctic_a0025",
+      "token_index": "21",
+      "human_op": "match",
+      "raw_expected": "er)",
+      "raw_observed": "er)",
+      "raw_text": "ER)",
+      "exp_norm": "er)",
+      "obs_norm": "er)",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    },
+    {
+      "speaker_id": "BWC",
+      "l1": "Chinese",
+      "sample_id": "arctic_a0434",
+      "token_index": "29",
+      "human_op": "match",
+      "raw_expected": "d_",
+      "raw_observed": "d_",
+      "raw_text": "D_",
+      "exp_norm": "d_",
+      "obs_norm": "d_",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    },
+    {
+      "speaker_id": "ERMS",
+      "l1": "Spanish",
+      "sample_id": "arctic_a0097",
+      "token_index": "3",
+      "human_op": "match",
+      "raw_expected": "y_",
+      "raw_observed": "y_",
+      "raw_text": "Y_",
+      "exp_norm": "y_",
+      "obs_norm": "y_",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    },
+    {
+      "speaker_id": "HJK",
+      "l1": "Korean",
+      "sample_id": "arctic_a0104",
+      "token_index": "4",
+      "human_op": "match",
+      "raw_expected": "z_",
+      "raw_observed": "z_",
+      "raw_text": "Z_",
+      "exp_norm": "z_",
+      "obs_norm": "z_",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    },
+    {
+      "speaker_id": "TXHC",
+      "l1": "Chinese",
+      "sample_id": "arctic_b0418",
+      "token_index": "37",
+      "human_op": "match",
+      "raw_expected": "w`",
+      "raw_observed": "w`",
+      "raw_text": "W`",
+      "exp_norm": "w`",
+      "obs_norm": "w`",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    },
+    {
+      "speaker_id": "TXHC",
+      "l1": "Chinese",
+      "sample_id": "arctic_b0488",
+      "token_index": "38",
+      "human_op": "match",
+      "raw_expected": "v``",
+      "raw_observed": "v``",
+      "raw_text": "V``",
+      "exp_norm": "v``",
+      "obs_norm": "v``",
+      "canonical_onehot_sum": "0.0",
+      "posterior_expected": "0.0",
+      "enters_stage1_denominator": "True",
+      "enters_stage2_denominator": "False"
+    }
+  ],
+  "forced_alignment_versions": {
+    "corpus_l2arctic_v5_textgrid": {
+      "tool": "Montreal Forced Aligner",
+      "version": "1.0.0",
+      "dictionary": "CMUdict (corpus-distributed)",
+      "source": "Zhao et al., Interspeech 2018"
+    },
+    "runtime_prototype": {
+      "tool": "Montreal Forced Aligner",
+      "version": "3.3.9",
+      "acoustic_model": "english_mfa v3.1.0 (gmm-hmm, trained 2024-06-12)",
+      "dictionary": "custom_mfa.dict (prompt-derived)"
+    },
+    "versions_identical": false
+  },
+  "gate_provenance": {
+    "G_Viet_arch": {
+      "description": "Archived CPU Vietnamese 4-fold C3 Stage 1 MLP gate (Tables 6-9, 15 Viet rows, 18)",
+      "scope": "Vietnamese 4 speakers (20,646 records, 5,061 errors)",
+      "total_flagged": 6414,
+      "true_errors_flagged": 3573,
+      "false_positives": 2841,
+      "stage1_f1_pct": 62.27
+    },
+    "G_Viet_cuda": {
+      "description": "Unified CUDA LOLO-24 C3 Stage 1 MLP gate restricted to the 4 Vietnamese test speakers (Table 13 Viet slice)",
+      "scope": "Vietnamese 4 speakers inside LOLO-24 (20,646 records, 5,061 errors)",
+      "total_flagged": 6370,
+      "true_errors_flagged": 3552,
+      "false_positives": 2818,
+      "stage1_f1_pct": 62.15
+    },
+    "G_LOLO_primary": {
+      "description": "Unified primary LOLO-24 C3 Stage 1 MLP gate across all 24 speakers using alphabetical speaker stacking order (Tables 10-15, 17, 20)",
+      "scope": "All 24 L2-ARCTIC speakers across 6 L1s (122,311 records, 18,427 errors)",
+      "speaker_stacking_order": "sorted(corpus.speakers.keys())",
+      "total_flagged": 26283,
+      "true_errors_flagged": 11189,
+      "false_positives": 15094,
+      "false_negatives": 7238,
+      "true_negatives": 88790,
+      "stage1_f1_pct": 50.05,
+      "stage1_mcc": 0.4023,
+      "stage2_gated_accuracies_pct": {
+        "MLP-Bal": 64.15,
+        "MLP-Unw": 73.06,
+        "LR-Bal": 65.71,
+        "LR-Unw": 73.59
+      }
+    }
+  },
+  "table27_fp_trace_pnv_a0006_23": {
+    "speaker_id": "PNV",
+    "l1": "Vietnamese",
+    "sample_id": "arctic_a0006",
+    "token_index": 23,
+    "target_phone": "DH",
+    "human_label": "match",
+    "y_err": 0,
+    "stage1_prob": 0.95,
+    "stage1_threshold": 0.6,
+    "stage1_decision": "false_positive_flag",
+    "stage2_cuda_predictions": {
+      "MLP-Bal": {
+        "pred_label": "n",
+        "arpabet": "N",
+        "confidence": 0.507,
+        "route_P3": "articulatory_hint",
+        "route_P4a_0.50": "articulatory_hint"
+      },
+      "LR-Bal": {
+        "pred_label": "n",
+        "arpabet": "N",
+        "confidence": 0.607,
+        "route_P3": "articulatory_hint",
+        "route_P4a_0.50": "articulatory_hint"
+      },
+      "MLP-Unw": {
+        "pred_label": "d",
+        "arpabet": "D",
+        "confidence": 0.419,
+        "route_P3": "articulatory_hint",
+        "route_P4a_0.50": "cautious_hint"
+      },
+      "LR-Unw": {
+        "pred_label": "d",
+        "arpabet": "D",
+        "confidence": 0.312,
+        "route_P3": "articulatory_hint",
+        "route_P4a_0.50": "cautious_hint"
+      }
+    },
+    "note": "Exact runtime Stage 2 outputs on the false-positive segment; illustrates how Stage 2 confidence gating (P4) diverts low-confidence false-positive misdiagnoses (LR-Unw conf 0.312 < 0.50) to cautious_hint."
+  },
+  "encoder_computational_profile_rtx4050": {
+    "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU (6 GB VRAM), PyTorch 2.14.1+cu130, FP32",
+    "methodology": "batch_size=1, 3 warm-up utterances excluded, model loading excluded, per-utterance torch.cuda.synchronize(), sequential per-encoder peak allocated VRAM (encoder extraction only; excludes MFA, routing, and LLM latency)",
+    "supersedes_earlier_unsynced_run": "Supersedes an earlier draft profiling run (49.74 / 102.54 / 164.53 ms/utt) that ran without per-utterance CUDA synchronization and included warm-up/post-training GPU contention; relative overhead ratios remain consistent (+57.3% latency for WavLM; -36.4% when omitted).",
+    "benchmark_set": "100 real TLV utterances (398.0 s total audio)",
+    "configs": [
+      {
+        "config": "C0 / C1 (CTC only)",
+        "encoders": "wav2vec2-eSpeak",
+        "batch_size": 1,
+        "warmup_excluded_utts": 3,
+        "model_loading_excluded": true,
+        "cuda_sync_per_utt": true,
+        "total_params_M": 315.84,
+        "ms_per_utt_mean": 32.93,
+        "ms_per_utt_sd": 8.86,
+        "ms_per_utt_median": 35.81,
+        "ms_per_utt_p25": 26.78,
+        "ms_per_utt_p75": 37.1,
+        "sec_100utts": 3.293,
+        "rtf": 0.0083,
+        "seq_peak_vram_mb": 1363.3,
+        "lolo24_s1_f1": 49.08,
+        "lolo24_s2_bal": 56.53
+      },
+      {
+        "config": "C1+SA (no WavLM)",
+        "encoders": "wav2vec2 + SA_US_Adult",
+        "batch_size": 1,
+        "warmup_excluded_utts": 3,
+        "model_loading_excluded": true,
+        "cuda_sync_per_utt": true,
+        "total_params_M": 631.34,
+        "ms_per_utt_mean": 65.74,
+        "ms_per_utt_sd": 17.78,
+        "ms_per_utt_median": 71.7,
+        "ms_per_utt_p25": 53.65,
+        "ms_per_utt_p75": 74.16,
+        "sec_100utts": 6.574,
+        "rtf": 0.0165,
+        "seq_peak_vram_mb": 1393.2,
+        "lolo24_s1_f1": 49.66,
+        "lolo24_s2_bal": 64.46
+      },
+      {
+        "config": "C3 (full w/ WavLM)",
+        "encoders": "wav2vec2 + SA_US_Adult + wavlm-large",
+        "batch_size": 1,
+        "warmup_excluded_utts": 3,
+        "model_loading_excluded": true,
+        "cuda_sync_per_utt": true,
+        "total_params_M": 946.79,
+        "ms_per_utt_mean": 103.38,
+        "ms_per_utt_sd": 26.6,
+        "ms_per_utt_median": 110.95,
+        "ms_per_utt_p25": 84.09,
+        "ms_per_utt_p75": 116.54,
+        "sec_100utts": 10.338,
+        "rtf": 0.026,
+        "seq_peak_vram_mb": 1426.6,
+        "lolo24_s1_f1": 50.05,
+        "lolo24_s2_bal": 64.15
+      }
+    ]
+  },
+  "speaker_overlap_verification_summary": {
+    "total_splits_checked": 71,
+    "breakdown": "24 LOLO-24 Protocol A + 4 Vietnamese 4-fold + 7 automatic-MFA LOSO + 6 Protocol B outer + 30 Protocol B inner folds",
+    "all_strictly_speaker_disjoint": true,
+    "note": "Speaker-disjoint across train/val/test in all 71/71 splits, but NOT prompt-disjoint because L2-ARCTIC speakers read shared CMU ARCTIC prompts.",
+    "source_csv": "supplementary_tables/speaker_overlap_verification.csv"
+  },
+  "p4b_threshold_selection_spec": {
+    "grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "step_size": 0.1,
+    "objective": "validation selective specific-diagnosis F1 with fold Stage 1 threshold t_f fixed and same-symbol/generic-err guards active",
+    "tie_breaking": "strict_gt_lowest_threshold_wins",
+    "coverage_hard_floor": null,
+    "lr_unw_tau_summary": {
+      "min": 0.3,
+      "median": 0.5,
+      "max": 0.7,
+      "mean": 0.529
+    },
+    "mlp_bal_tau_summary": {
+      "min": 0.3,
+      "median": 0.4,
+      "max": 0.6,
+      "mean": 0.412
+    },
+    "source_csv": "supplementary_tables/all_selected_thresholds_complete.csv"
+  },
+  "raw_mfa_7spk_stage2_vocab_audit": {
+    "total_unique_stage2_classes_across_7spk": 40,
+    "vocabulary_construction": "Fold-specific training-error vocabulary (id2l = sorted(train_error_labels)); zero zero-support class weights.",
+    "folds_covering_all_40_classes": [
+      "HQTV",
+      "PNV",
+      "TXHC",
+      "YDCK",
+      "YKWK"
+    ],
+    "folds_covering_39_classes": [
+      "THV (val=TLV, missing /OY/)",
+      "TLV (val=THV, missing /OY/)"
+    ],
+    "validation_oov_handling": "In the THV fold (val=TLV), the single unseen validation /OY/ token is mapped to an extra out-of-vocabulary index (n_classes + i) and retained inside validation macro-F1 as a zero-F1 class during checkpoint selection (never dropped).",
+    "total_test_errors": 5922,
+    "total_unseen_test_errors": 1,
+    "unseen_test_error_rate_pct": 0.017,
+    "unseen_test_error_detail": "Single /OY/ (IPA ɔj) token in test speaker TLV; retained in the test accuracy denominator and scored as incorrect (never dropped)."
+  },
+  "encoder_convolutional_strides": {
+    "source": "Verified directly from local pretrained/*/config.json for all three frozen encoders",
+    "sample_rate_hz": 16000,
+    "facebook-wav2vec2-lv-60-espeak-cv-ft": {
+      "conv_stride": [
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "conv_kernel": [
+        10,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "product_samples": 320,
+      "nominal_frame_spacing_ms": 20.0
+    },
+    "microsoft-wavlm-large": {
+      "conv_stride": [
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "conv_kernel": [
+        10,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "product_samples": 320,
+      "nominal_frame_spacing_ms": 20.0
+    },
+    "mostafaashahin-SA_US_Adult": {
+      "conv_stride": [
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "conv_kernel": [
+        10,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "product_samples": 320,
+      "nominal_frame_spacing_ms": 20.0
+    },
+    "interval_to_frame_mapping_note": "Equation (3) uses proportional index mapping floor(t_s / T * L) to ceil(t_e / T * L) over output length L, which approximates exact receptive-field centers without subtracting the initial convolutional kernel receptive-field offset."
+  },
+  "rms_energy_formula": {
+    "source": "code/run_boundary_perturbation.py:232-235 & code/run_raw_mfa_train_test_audit.py:335",
+    "rms_definition": "RMS(x) = sqrt(mean(x^2) + 1e-12) for non-empty waveform slice x, and 0.0 if empty",
+    "utterance_relative_energy_ratio": "e_i = RMS(A[t_s:t_e]) / max(RMS(A), 1e-8)",
+    "training_mean_normalization": "e_i_norm = e_i / max(mu_energy(p_i), 1e-6) computed strictly from training speakers"
+  },
+  "malformed_labels_routing_audit": {
+    "gate": "G_LOLO_primary (26,283 flagged / 11,189 true errors across 122,311 records)",
+    "stage2_model": "LR-Unw",
+    "total_malformed_match_records": 6,
+    "stage1_flagged_count": 4,
+    "specific_routes_under_P4a_P4b": 3,
+    "specific_route_breakdown": "2 basic_deletion (BWC a0434 #29 'd_', TXHC b0488 #38 'v``') and 1 articulatory (ERMS a0097 #3 'y_' -> dʒ); HJK a0104 #4 'z_' diverted to cautious_hint under P4a/P4b (conf 0.4689 < 0.50); ABA a0025 #21 'er)' -> cautious_hint; TXHC b0418 #37 'w`' -> none.",
+    "canonical_validity_guard_impact_P4b": "Adding a simple canonical-validity guard (p_i not in P -> cautious_hint) removes all 3 invalid specific routes while shifting P4b valid specific diagnostic precision by +0.005 pp (35.72% -> 35.73%), with zero change to coverage (39.47%) or review reach (66.36%).",
+    "source_csv": "supplementary_tables/malformed_labels_routing_audit.csv"
+  },
+  "controlled_automated_llm_feedback_audit": {
+    "section": "Sections 4.4 and 5.8 (Tables 22-23, Figure 8)",
+    "frozen_llm": "Qwen/Qwen2.5-3B-Instruct",
+    "hf_commit_sha": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "quantization": "bitsandbytes_nf4_4bit_double_quant_bf16_compute (1,969.3 MB VRAM on RTX 4050)",
+    "decoding": "deterministic greedy (do_sample=False, max_new_tokens=260)",
+    "deterministic_baseline": "F-DET (rule-based Python template renderer consuming the identical 120 P4b records; no LLM)",
+    "sample": "120 real held-out LOLO-24 records from 120 distinct utterances across 7 speakers / 3 L1s (seed=2026; Vietnamese=80, Korean=26, Chinese=14; 0/120 malformed canonical targets; 0/360 prompt ground-truth key leaks; 6 predefined diagnostic-outcome strata x 20: S1 correct sub, S2 correct del, S3 wrong/guarded error, S4 Stage 1 FP match, S5 missed/borderline error, S6 Stage 1 TN match)",
+    "total_evaluated_outputs": 480,
+    "llm_generations": 360,
+    "fdet_template_outputs": 120,
+    "pipelines": {
+      "F-TXT": "C1_Transcript_Only (Transcript-only LLM negative control)",
+      "F-CTC": "C2_Raw_Phone_CTC (Raw Phone CTC LLM)",
+      "F-STR": "C3_Structured_Evidence_P4b (Structured Evidence E* + P4b LLM)",
+      "F-DET": "F-DET_Template_P4b (Deterministic template baseline, no LLM)"
+    },
+    "key_verified_metrics": {
+      "strict_json_and_schema_pct": {
+        "F-TXT": 100.0,
+        "F-CTC": 100.0,
+        "F-STR": 100.0,
+        "F-DET": 100.0
+      },
+      "target_phone_correctness_pct": {
+        "F-TXT": 100.0,
+        "F-CTC": 99.2,
+        "F-STR": 99.2,
+        "F-DET": 100.0
+      },
+      "specific_diagnostic_precision_pct": {
+        "F-TXT": null,
+        "F-CTC": 17.65,
+        "F-STR": 66.67,
+        "F-DET": 66.67
+      },
+      "exact_ref_label_recall_err80_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 11.2,
+        "F-STR": 50.0,
+        "F-DET": 50.0,
+        "F_STR_minus_F_CTC_p_holm": 1e-06
+      },
+      "specific_diagnostic_f1_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 13.7,
+        "F-STR": 57.1,
+        "F-DET": 57.1
+      },
+      "s1_sub_exact_ref_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 25.0,
+        "F-STR": 100.0,
+        "F-DET": 100.0
+      },
+      "s2_del_exact_ref_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 0.0,
+        "F-STR": 100.0,
+        "F-DET": 100.0
+      },
+      "three_way_errtype_120_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 35.0,
+        "F-STR": 47.5,
+        "F-DET": 47.5,
+        "F_STR_minus_F_CTC_p_holm": 0.0864
+      },
+      "structured_field_evidence_consistency_pct": {
+        "F-TXT": 100.0,
+        "F-CTC": 99.2,
+        "F-STR": 99.2,
+        "F-DET": 100.0
+      },
+      "unsupported_phone_json_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 0.0,
+        "F-STR": 0.0,
+        "F-DET": 0.0
+      },
+      "route_inconsistent_phone_diag_plus_steps_all120_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 0.0,
+        "F-STR": 2.5,
+        "F-DET": 0.0,
+        "F_STR_items": [
+          "AUDIT_041",
+          "AUDIT_047",
+          "AUDIT_109"
+        ],
+        "in_diagnosis": 3,
+        "in_correction_steps": 2
+      },
+      "route_inconsistent_phone_cautious40_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 0.0,
+        "F-STR": 7.5,
+        "F-DET": 0.0
+      },
+      "match_false_error_s4_s6_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 40.0,
+        "F-STR": 25.0,
+        "F-DET": 25.0
+      },
+      "match_any_intervention_s4_s6_pct": {
+        "F-TXT": 2.5,
+        "F-CTC": 40.0,
+        "F-STR": 75.0,
+        "F-DET": 75.0
+      },
+      "match_false_error_s4_fp_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 40.0,
+        "F-STR": 50.0,
+        "F-DET": 50.0
+      },
+      "match_false_error_s6_tn_pct": {
+        "F-TXT": 0.0,
+        "F-CTC": 40.0,
+        "F-STR": 0.0,
+        "F-DET": 0.0,
+        "F_STR_minus_F_CTC_p_holm": 0.0234
+      },
+      "s5_missed_error_reach_pct": {
+        "F-TXT": 15.0,
+        "F-CTC": 30.0,
+        "F-STR": 50.0,
+        "F-DET": 50.0
+      },
+      "structured_field_routing_compliance_pct": {
+        "F-TXT": 95.0,
+        "F-CTC": 99.2,
+        "F-STR": 99.2,
+        "F-DET": 100.0
+      },
+      "joint_structured_plus_lexical_compliance_pct": {
+        "F-TXT": 95.0,
+        "F-CTC": 99.2,
+        "F-STR": 96.7,
+        "F-DET": 100.0
+      }
+    },
+    "scope_qualification": "Exploratory automated audit evaluating reproducible reference-based and lexical consistency/compliance only; does NOT establish phonetic soundness of all free-text explanations (cf. Table 23 failure excerpts), pedagogical usefulness, or learning gains.",
+    "source_files": [
+      "supplementary_tables/audit_120_records_manifest.csv",
+      "supplementary_tables/option_b_v2_120_outputs.jsonl",
+      "supplementary_tables/option_b_v2_120_outputs.csv",
+      "supplementary_tables/option_b_v2_120_run_metadata.json",
+      "supplementary_tables/fdet_120_deterministic_outputs.jsonl",
+      "supplementary_tables/automated_audit_12metrics_summary.csv",
+      "supplementary_tables/automated_audit_specific_prf1.csv",
+      "supplementary_tables/automated_audit_conditional_m11_m12.csv",
+      "supplementary_tables/automated_audit_pairwise_stats.csv",
+      "supplementary_tables/automated_audit_stratified_6strata.csv",
+      "supplementary_tables/automated_audit_per_item_flags.csv",
+      "supplementary_tables/per_speaker_automated_audit.csv",
+      "supplementary_tables/failure_case_examples.json"
+    ],
+    "definitions_and_new_validation": "See automated_audit_sample_integrity.json, automated_audit_prompt_contract.csv and automated_audit_pairwise_stats.csv for release evaluator details."
+  },
+  "release_environment": {
+    "python": "3.11.0",
+    "numpy": "2.2.6",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "torch_full_working_bundle": "2.14.1+cu130",
+    "masked_ablation_inference": "masked_candidate_40_provenance.json"
+  },
+  "release_scope": {
+    "esm_cached_audits": [
+      "Viet-4 predictions and matched diagnosis",
+      "120-record feedback output evaluation",
+      "source-CSV figures",
+      "Raw CTC normalized flag sensitivity",
+      "Table 10 replay from archived LOLO-24 speaker counts and Table 20 arithmetic from archived route counts",
+      "Primary Protocol A comparison from 122311 fresh records and 24 fold manifests in lolo24_primary_refit/",
+      "40-case post-hoc masked-candidate paired replay"
+    ],
+    "checkpoint_replay": "Full working bundle only.",
+    "speaker_split_scope": "Protocol assignments do not independently attest membership of every historical training run.",
+    "threshold_ties": "Relevant Stage 1 choose_threshold compares validation F1 rounded to four decimals in ascending grid order. P4b routing uses a separate 0.30 to 0.70 grid and the fold-specific fixed Stage 1 gate. P4b compares selective F1 rounded to six decimals; ties select the first (lowest) cutoff.",
+    "operating_point_entries": {
+      "total": 1116,
+      "numeric_thresholds": 1020,
+      "native_argmax": 96,
+      "p4b_numeric_subset": 48
+    },
+    "lolo24_learned_record_level": "Historical learned per-record LOLO-24 outputs and actual historical training-membership manifests were not located. Raw CTC decisions are included at record level. The separate fresh C3+LR-Unw refit has row-level predictions and partition membership hashes. See lolo24_primary_refit/fold_manifest.json and primary_refit_summary.json.",
+    "logistic_regression_configurations": "logistic_regression_configurations.csv lists the script-level solver, weighting, regularization, maximum iterations and random state by experiment."
+  }
+}

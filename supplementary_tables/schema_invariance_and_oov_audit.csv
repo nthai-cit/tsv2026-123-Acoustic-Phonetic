@@ -1,0 +1,7 @@
+held_out_l1,train_posterior_vocab_size,matches_global_42_phones,train_sa_vocab_size,matches_global_30_sa,train_stage2_classes,test_stage2_oov_error_count
+Arabic,42,True,30,True,40,0
+Chinese,42,True,30,True,40,0
+Hindi,42,True,30,True,40,0
+Korean,42,True,30,True,40,0
+Spanish,42,True,30,True,40,0
+Vietnamese,42,True,30,True,40,0

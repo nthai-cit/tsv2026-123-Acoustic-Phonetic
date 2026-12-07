@@ -1,0 +1,27 @@
+{
+  "design": "Post-hoc exploratory, paired against the archived 40 F-STR cautious controls",
+  "changed_field": "acoustic_phonetic_evidence.ctc_top3_posteriors (removed)",
+  "baseline_sha256": "4334b50b5bc67d32532a3c73c3d43fa0bec7a67ab48e257ef8ba6da420f900ce",
+  "baseline_metadata_sha256": "96e178eeb2345ebe58eab9e9a5cc5b45e4816bb5762768518d23ac3de871d461",
+  "masked_sha256": "06ecc39d77130f58f60836618d988808a8ef489867a41600ff0e2ae93364171f",
+  "system_prompt_sha256": "a04f855cdc2d2d5ff624a89adc046b250ed0cd2e391640a5b386fd36b7eeaa2d",
+  "historical_control_prompt_token_counts_matched": 40,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "do_sample": false,
+  "max_new_tokens": 260,
+  "quantization": "bitsandbytes_nf4_4bit_double_quant_bf16_compute",
+  "package_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.3.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.13.0"
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "tokenizer_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "tokenizer_class": "Qwen2Tokenizer",
+  "chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+  "generation_config_sha256": "0aab5b5a2cf6840b9c3092ecdc43402281f2451346ee4ab59bb5254fa1188ea9",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cuda_version": "13.0",
+  "compute_dtype": "torch.bfloat16"
+}

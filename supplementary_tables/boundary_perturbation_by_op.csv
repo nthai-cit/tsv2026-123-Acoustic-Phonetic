@@ -1,0 +1,15 @@
+condition,scope,operation,n_errors,s1_recall_pct,s2_oracle_pct,s2_gated_pct,s2_e2e_pct
+0ms_annotation_reproduced,full_600_utts,substitute,3485,66.2,59.28,61.64,40.8
+0ms_annotation_reproduced,full_600_utts,delete,1576,80.33,33.12,38.23,30.71
+jitter_pm_10ms,full_600_utts,substitute,3485,66.19,58.8,60.77,40.22
+jitter_pm_10ms,full_600_utts,delete,1576,80.58,33.95,39.48,31.81
+jitter_pm_20ms,full_600_utts,substitute,3485,66.85,56.93,58.07,38.82
+jitter_pm_20ms,full_600_utts,delete,1576,80.7,34.45,40.35,32.56
+jitter_pm_40ms,full_600_utts,substitute,3485,69.13,51.09,50.51,34.92
+jitter_pm_40ms,full_600_utts,delete,1576,81.14,34.71,41.15,33.39
+shift_pm_20ms,full_600_utts,substitute,3485,66.42,57.13,58.71,38.99
+shift_pm_20ms,full_600_utts,delete,1576,80.94,33.11,38.16,30.89
+human_annotation_528utts,matched_528,substitute,2977,66.34,59.49,61.47,40.78
+human_annotation_528utts,matched_528,delete,1380,79.78,32.61,38.06,30.36
+raw_mfa_textgrid_528utts,matched_528,substitute,2977,66.61,58.28,60.16,40.07
+raw_mfa_textgrid_528utts,matched_528,delete,1380,79.64,32.9,38.22,30.43

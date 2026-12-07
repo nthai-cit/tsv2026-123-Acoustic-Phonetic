@@ -1,0 +1,5 @@
+# Install the appropriate PyTorch CUDA wheel separately.
+# The recorded run used torch==2.14.1+cu130 on Windows.
+transformers==5.3.0
+bitsandbytes==0.50.2
+accelerate==1.13.0
