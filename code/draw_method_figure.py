@@ -176,8 +176,8 @@ def save_method_figure(*paths, font_family=None):
             path.parent.mkdir(parents=True, exist_ok=True)
             format_options = {
                 ".pdf": {"metadata": {"CreationDate": None, "ModDate": None}},
-                ".png": {"dpi": 600},
-                ".jpg": {"dpi": 350, "pil_kwargs": {"quality": 96, "subsampling": 0}},
+                ".png": {"dpi": 720},
+                ".jpg": {"dpi": 720, "pil_kwargs": {"quality": 96, "subsampling": 0}},
             }
             fig.savefig(path, **format_options[path.suffix])
         plt.close(fig)

@@ -396,9 +396,9 @@ def main():
     for filename, build in FIGURES.items():
         fig = build()
         fig.savefig(args.output_dir / f"{filename}.pdf", metadata={"CreationDate": None, "ModDate": None})
-        fig.savefig(args.output_dir / f"{filename}.png", dpi=600)
+        fig.savefig(args.output_dir / f"{filename}.png", dpi=720)
         plt.close(fig)
-        print(f"{filename}: PDF + PNG (600 dpi)")
+        print(f"{filename}: PDF + PNG (720 dpi)")
 
 
 if __name__ == "__main__":

@@ -113,7 +113,7 @@ def legend_below(ax, **kwargs):
 def save_fig(fig, out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     is_jpg = out_path.suffix.lower() in (".jpg", ".jpeg")
-    kwargs = {"dpi": 350 if is_jpg else 400, "bbox_inches": "tight", "facecolor": "white", "pad_inches": 0.06}
+    kwargs = {"dpi": 720 if is_jpg else 400, "bbox_inches": "tight", "facecolor": "white", "pad_inches": 0.06}
     if is_jpg:
         kwargs["pil_kwargs"] = {"quality": 96, "subsampling": 0}
     fig.savefig(out_path, **kwargs)
@@ -188,7 +188,7 @@ def make_input_preprocessing() -> None:
     draw_arrow(ax, 5.86, 3.67, 6.26, 3.67, color=C_NAVY)
 
     draw_box(ax, 6.26, 2.94, 2.38, 1.46, "Prepared Waveform",
-             "$A = \\{a_1, a_2, \\ldots, a_L\\}$\n($f_s = 16$ kHz, float32)",
+             "$A = (a_1, a_2, \\ldots, a_L)$\n($f_s = 16$ kHz, float32)",
              fc="#FFFFFF", ec=C_NAVY, title_size=9.0, sub_size=8.1)
 
     draw_box(ax, 0.14, 0.34, 2.00, 1.46, "Prompt Text $T$",
@@ -197,7 +197,7 @@ def make_input_preprocessing() -> None:
     draw_arrow(ax, 2.14, 1.07, 2.54, 1.07, color=C_NAVY)
 
     draw_box(ax, 2.54, 0.34, 3.32, 1.46, "Tokenization & Lexicon",
-             "$T = \\{w_1, \\ldots, w_M\\} \\rightarrow$ CMUdict / G2P\n42-phone inventory + ER split",
+             "$T = (w_1, \\ldots, w_M) \\rightarrow$ CMUdict / G2P\n42-phone inventory + ER split",
              fc="#EEF6F4", ec=C_TEAL, title_size=9.2, sub_size=8.1)
     draw_arrow(ax, 5.86, 1.07, 6.26, 1.07, color=C_NAVY)
 
@@ -205,14 +205,14 @@ def make_input_preprocessing() -> None:
              "$\\mathbf{p} = (p_1, p_2, \\ldots, p_N)$\n(stress & '*' stripped)",
              fc="#FFFFFF", ec=C_NAVY, title_size=9.2, sub_size=8.1)
 
-    draw_box(ax, 9.02, 0.88, 1.64, 2.96, "Downstream\nModules",
+    draw_box(ax, 9.13, 0.88, 1.59, 2.96, "Downstream\nModules",
              "MFA\nwav2vec 2.0\nWavLM\nSA Model",
              fc="#EDF3F8", ec=C_STEEL, lw=1.15, title_size=9.1, sub_size=8.3)
 
-    ax.plot([8.64, 8.83], [3.67, 3.67], color=C_NAVY, lw=1.2, zorder=4)
-    ax.plot([8.64, 8.83], [1.07, 1.07], color=C_NAVY, lw=1.2, zorder=4)
-    ax.plot([8.83, 8.83], [1.07, 3.67], color=C_NAVY, lw=1.2, zorder=4)
-    draw_arrow(ax, 8.83, 2.36, 9.02, 2.36, color=C_NAVY)
+    ax.plot([8.64, 8.78], [3.67, 3.67], color=C_NAVY, lw=1.2, zorder=4)
+    ax.plot([8.64, 8.78], [1.07, 1.07], color=C_NAVY, lw=1.2, zorder=4)
+    ax.plot([8.78, 8.78], [1.07, 3.67], color=C_NAVY, lw=1.2, zorder=4)
+    draw_arrow(ax, 8.78, 2.36, 9.13, 2.36, color=C_NAVY, start_gap=0)
 
     ax.text(4.20, 2.44, "Acoustic preprocessing stream", ha="center", va="center",
             fontsize=8.3, style="italic", color=C_MUTED)
@@ -902,7 +902,7 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, help="Write into paper/ and supplementary_figures/ under this directory.")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--cached-only", action="store_true", help="Regenerate non-audio figures from archived sources.")
-    mode.add_argument("--waveform-only", action="store_true", help="Regenerate Figure 2 from the real WAV and TextGrid.")
+    mode.add_argument("--waveform-only", action="store_true", help="Regenerate manuscript Figure 3 from the corpus WAV and TextGrid.")
     args = parser.parse_args()
     if args.output_dir:
         PAPER = args.output_dir / "paper"
@@ -910,7 +910,7 @@ def main() -> None:
 
     if args.waveform_only:
         if not REAL_WAV.is_file():
-            parser.error(f"Figure 2 requires the L2-ARCTIC recording: {REAL_WAV}")
+            parser.error(f"Figure 3 requires the L2-ARCTIC recording: {REAL_WAV}")
         make_mfa_alignment()
         return
 
